@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Cozy Island Vocab — Vũ Trụ 18 Thế Giới, Slang/Idioms & Boss 45s</title>
+    <title>Lexicon Lab Studio — 23 Giao Diện Màu & 13 Bố Cục Sáng Tạo</title>
     <style>
         :root {
             --sidebar-bg: #5a6d56;
@@ -22,47 +22,234 @@
             --accent-sky: #4e89a8;
             --border: #e6decb;
             --shadow: 0 6px 18px rgba(84, 74, 54, 0.08);
+            --radius: 18px;
             --base-font: 15px;
         }
 
-        /* THEME 2: MIDNIGHT RAIN & LANTERN */
+        /* ================= 5 MÀU GỐC ================= */
         body[data-theme="midnight"] {
-            --sidebar-bg: #171c2c;
-            --sidebar-card: #222940;
-            --page-bg: #121624;
-            --page-grad: #1c2237;
-            --card-bg: #1d2336;
-            --sub-card: #252c44;
-            --ink: #ece8dd;
-            --title-ink: #ffd166;
-            --muted: #a6aec4;
-            --accent-green: #eab308;
-            --accent-leaf: #2d3552;
-            --accent-amber: #f59e0b;
-            --accent-amber-soft: #332b1e;
-            --accent-sky: #38bdf8;
-            --border: #313a58;
+            --sidebar-bg: #171c2c; --sidebar-card: #222940;
+            --page-bg: #121624; --page-grad: #1c2237;
+            --card-bg: #1d2336; --sub-card: #252c44;
+            --ink: #ece8dd; --title-ink: #ffd166; --muted: #a6aec4;
+            --accent-green: #eab308; --accent-leaf: #2d3552;
+            --accent-amber: #f59e0b; --accent-amber-soft: #332b1e;
+            --accent-sky: #38bdf8; --border: #313a58;
             --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
         }
-
-        /* THEME 3: SAKURA & MIST */
         body[data-theme="sakura"] {
-            --sidebar-bg: #8c5a6c;
-            --sidebar-card: #9e6b7d;
-            --page-bg: #fbf4f6;
-            --page-grad: #f4e3e8;
-            --card-bg: #ffffff;
-            --sub-card: #fdf7f9;
-            --ink: #47333b;
-            --title-ink: #7a3e54;
-            --muted: #8c6d78;
-            --accent-green: #c06c84;
-            --accent-leaf: #fae8ee;
-            --accent-amber: #d97757;
-            --accent-amber-soft: #fdf0eb;
-            --accent-sky: #6c8ebf;
-            --border: #edd5de;
+            --sidebar-bg: #8c5a6c; --sidebar-card: #9e6b7d;
+            --page-bg: #fbf4f6; --page-grad: #f4e3e8;
+            --card-bg: #ffffff; --sub-card: #fdf7f9;
+            --ink: #47333b; --title-ink: #7a3e54; --muted: #8c6d78;
+            --accent-green: #c06c84; --accent-leaf: #fae8ee;
+            --accent-amber: #d97757; --accent-amber-soft: #fdf0eb;
+            --accent-sky: #6c8ebf; --border: #edd5de;
             --shadow: 0 6px 18px rgba(140, 90, 108, 0.09);
+        }
+        body[data-theme="ocean"] {
+            --sidebar-bg: #1b4965; --sidebar-card: #255c7d;
+            --page-bg: #eef7fa; --page-grad: #d8eef5;
+            --card-bg: #ffffff; --sub-card: #f2f9fc;
+            --ink: #1e3542; --title-ink: #143d59; --muted: #5c7c8e;
+            --accent-green: #0e7c86; --accent-leaf: #dff2f3;
+            --accent-amber: #e07a38; --accent-amber-soft: #fff0e5;
+            --accent-sky: #2b7bba; --border: #cce2eb;
+            --shadow: 0 6px 20px rgba(27, 73, 101, 0.09);
+        }
+        body[data-theme="sunset"] {
+            --sidebar-bg: #5c374c; --sidebar-card: #73445e;
+            --page-bg: #fdf3ed; --page-grad: #fae2d6;
+            --card-bg: #fffcfb; --sub-card: #fcf3ee;
+            --ink: #3c2732; --title-ink: #6e2d48; --muted: #84626e;
+            --accent-green: #d96b43; --accent-leaf: #fde8df;
+            --accent-amber: #b45309; --accent-amber-soft: #fef3c7;
+            --accent-sky: #7c5896; --border: #f0d3c7;
+            --shadow: 0 6px 20px rgba(92, 55, 76, 0.1);
+        }
+
+        /* ================= 8 MÀU NGỌT NGÀO & TƯƠI MÁT ================= */
+        body[data-theme="strawberry-milk"] {
+            --sidebar-bg: #e15b7c; --sidebar-card: #ec7290;
+            --page-bg: #fff0f5; --page-grad: #ffe0eb;
+            --card-bg: #ffffff; --sub-card: #fff6f9;
+            --ink: #4a2532; --title-ink: #be123c; --muted: #966575;
+            --accent-green: #f43f5e; --accent-leaf: #ffe4e6;
+            --accent-amber: #16a34a; --accent-amber-soft: #dcfce7;
+            --accent-sky: #ec4899; --border: #fecdd3;
+            --shadow: 0 6px 20px rgba(244, 63, 94, 0.1);
+        }
+        body[data-theme="peach-sorbet"] {
+            --sidebar-bg: #e87a5d; --sidebar-card: #f08e73;
+            --page-bg: #fff4ed; --page-grad: #ffe6d5;
+            --card-bg: #fffdfb; --sub-card: #fff7f2;
+            --ink: #4a2e22; --title-ink: #c2410c; --muted: #946b5a;
+            --accent-green: #fb7185; --accent-leaf: #ffe4e6;
+            --accent-amber: #d97706; --accent-amber-soft: #fef3c7;
+            --accent-sky: #f97316; --border: #fed7aa;
+            --shadow: 0 6px 20px rgba(251, 113, 133, 0.1);
+        }
+        body[data-theme="blueberry-cream"] {
+            --sidebar-bg: #4f7cac; --sidebar-card: #638ec0;
+            --page-bg: #eff6ff; --page-grad: #dbeafe;
+            --card-bg: #ffffff; --sub-card: #f5f9ff;
+            --ink: #1e3a5f; --title-ink: #1d4ed8; --muted: #647c9c;
+            --accent-green: #3b82f6; --accent-leaf: #dbeafe;
+            --accent-amber: #8b5cf6; --accent-amber-soft: #ede9fe;
+            --accent-sky: #0284c7; --border: #bfdbfe;
+            --shadow: 0 6px 20px rgba(59, 130, 246, 0.1);
+        }
+        body[data-theme="watermelon-pop"] {
+            --sidebar-bg: #158062; --sidebar-card: #1d9674;
+            --page-bg: #ecfdf5; --page-grad: #d1fae5;
+            --card-bg: #ffffff; --sub-card: #f3fcf8;
+            --ink: #1b3b32; --title-ink: #065f46; --muted: #588074;
+            --accent-green: #ff4d6d; --accent-leaf: #ffe5ec;
+            --accent-amber: #059669; --accent-amber-soft: #d1fae5;
+            --accent-sky: #10b981; --border: #a7f3d0;
+            --shadow: 0 6px 20px rgba(16, 185, 129, 0.11);
+        }
+        body[data-theme="mango-fizz"] {
+            --sidebar-bg: #d97706; --sidebar-card: #e68a1e;
+            --page-bg: #fefce8; --page-grad: #fef08a;
+            --card-bg: #ffffff; --sub-card: #fefdf2;
+            --ink: #422d0b; --title-ink: #a16207; --muted: #8a7243;
+            --accent-green: #eab308; --accent-leaf: #fef9c3;
+            --accent-amber: #ea580c; --accent-amber-soft: #ffedd5;
+            --accent-sky: #f59e0b; --border: #fde047;
+            --shadow: 0 6px 20px rgba(234, 179, 8, 0.12);
+        }
+        body[data-theme="cotton-candy"] {
+            --sidebar-bg: #9d65c9; --sidebar-card: #b07ad9;
+            --page-bg: #fdf2f8; --page-grad: #e0f2fe;
+            --card-bg: #ffffff; --sub-card: #faf5ff;
+            --ink: #3b274a; --title-ink: #86198f; --muted: #7f6694;
+            --accent-green: #ec4899; --accent-leaf: #fce7f3;
+            --accent-amber: #0ea5e9; --accent-amber-soft: #e0f2fe;
+            --accent-sky: #a855f7; --border: #f5d0fe;
+            --shadow: 0 6px 22px rgba(236, 72, 153, 0.11);
+        }
+        body[data-theme="pina-colada"] {
+            --sidebar-bg: #0d9488; --sidebar-card: #14a89b;
+            --page-bg: #fafaf5; --page-grad: #fef9c3;
+            --card-bg: #ffffff; --sub-card: #f7fcfb;
+            --ink: #243b38; --title-ink: #0f766e; --muted: #64827e;
+            --accent-green: #14b8a6; --accent-leaf: #ccfbf1;
+            --accent-amber: #ca8a04; --accent-amber-soft: #fef9c3;
+            --accent-sky: #0284c7; --border: #99f6e4;
+            --shadow: 0 6px 20px rgba(20, 184, 166, 0.1);
+        }
+        body[data-theme="green-grape"] {
+            --sidebar-bg: #4d7c0f; --sidebar-card: #5f9417;
+            --page-bg: #f4fce8; --page-grad: #dcfce7;
+            --card-bg: #ffffff; --sub-card: #f7fee7;
+            --ink: #273b14; --title-ink: #3f6212; --muted: #65804b;
+            --accent-green: #65a30d; --accent-leaf: #ecfccb;
+            --accent-amber: #0891b2; --accent-amber-soft: #cffafe;
+            --accent-sky: #059669; --border: #bef264;
+            --shadow: 0 6px 20px rgba(101, 163, 13, 0.11);
+        }
+
+        /* ================= 10 MÀU MỞ RỘNG ĐA PHONG CÁCH ================= */
+        body[data-theme="matcha"] {
+            --sidebar-bg: #3a5a40; --sidebar-card: #4a7051;
+            --page-bg: #f5f7f0; --page-grad: #e6ecd9;
+            --card-bg: #fcfdf9; --sub-card: #f2f5eb;
+            --ink: #2b3828; --title-ink: #344e41; --muted: #6b7d67;
+            --accent-green: #588157; --accent-leaf: #e3ecd8;
+            --accent-amber: #bc6c25; --accent-amber-soft: #faedcd;
+            --accent-sky: #457b9d; --border: #d5dfc9;
+            --shadow: 0 6px 18px rgba(58, 90, 64, 0.08);
+        }
+        body[data-theme="cyber"] {
+            --sidebar-bg: #090a10; --sidebar-card: #141726;
+            --page-bg: #0d0f18; --page-grad: #171a2b;
+            --card-bg: #151828; --sub-card: #1d2136;
+            --ink: #f1f5f9; --title-ink: #00f5d4; --muted: #94a3b8;
+            --accent-green: #ff2a85; --accent-leaf: #2e152b;
+            --accent-amber: #facc15; --accent-amber-soft: #2e2813;
+            --accent-sky: #00f5d4; --border: #2b3152;
+            --shadow: 0 8px 28px rgba(0, 245, 212, 0.12);
+        }
+        body[data-theme="sepia"] {
+            --sidebar-bg: #5c4738; --sidebar-card: #6e5645;
+            --page-bg: #f4ecd8; --page-grad: #e8dcc0;
+            --card-bg: #fbf6ea; --sub-card: #f2e8d2;
+            --ink: #3b2f2f; --title-ink: #5e3023; --muted: #7a6658;
+            --accent-green: #9e3f28; --accent-leaf: #efe0d6;
+            --accent-amber: #b5651d; --accent-amber-soft: #f5e6cc;
+            --accent-sky: #4a6fa5; --border: #dccba9;
+            --shadow: 0 6px 18px rgba(59, 47, 47, 0.09);
+        }
+        body[data-theme="lavender"] {
+            --sidebar-bg: #5b4b8a; --sidebar-card: #6e5ca3;
+            --page-bg: #f3f0fa; --page-grad: #e5def7;
+            --card-bg: #ffffff; --sub-card: #f8f6fc;
+            --ink: #32294a; --title-ink: #4c3575; --muted: #756994;
+            --accent-green: #7c5dfa; --accent-leaf: #ebe6ff;
+            --accent-amber: #38b2ac; --accent-amber-soft: #e6fffa;
+            --accent-sky: #667eea; --border: #ddd5f3;
+            --shadow: 0 6px 20px rgba(124, 93, 250, 0.09);
+        }
+        body[data-theme="forest"] {
+            --sidebar-bg: #0f1c17; --sidebar-card: #182b23;
+            --page-bg: #13221c; --page-grad: #1c332a;
+            --card-bg: #1b3028; --sub-card: #233d33;
+            --ink: #e8efe9; --title-ink: #e0a943; --muted: #98b0a3;
+            --accent-green: #52b788; --accent-leaf: #223f33;
+            --accent-amber: #e0a943; --accent-amber-soft: #362d1c;
+            --accent-sky: #74c69d; --border: #2d4c3f;
+            --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+        body[data-theme="coffee"] {
+            --sidebar-bg: #4a2e1b; --sidebar-card: #5e3c25;
+            --page-bg: #efe6dd; --page-grad: #e3d3c3;
+            --card-bg: #faf6f2; --sub-card: #f3ebe3;
+            --ink: #382214; --title-ink: #5c3a21; --muted: #7d6250;
+            --accent-green: #8c5230; --accent-leaf: #ebd9cc;
+            --accent-amber: #c87d4b; --accent-amber-soft: #f7e6d7;
+            --accent-sky: #6f4e37; --border: #dcc8b6;
+            --shadow: 0 6px 18px rgba(74, 46, 27, 0.09);
+        }
+        body[data-theme="nordic"] {
+            --sidebar-bg: #2e3440; --sidebar-card: #3b4252;
+            --page-bg: #eceff4; --page-grad: #e5e9f0;
+            --card-bg: #ffffff; --sub-card: #f4f6f9;
+            --ink: #2e3440; --title-ink: #3b4252; --muted: #677285;
+            --accent-green: #5e81ac; --accent-leaf: #e3eaf2;
+            --accent-amber: #d08770; --accent-amber-soft: #f7ebe7;
+            --accent-sky: #81a1c1; --border: #d8dee9;
+            --shadow: 0 6px 18px rgba(46, 52, 64, 0.07);
+        }
+        body[data-theme="mint"] {
+            --sidebar-bg: #115e59; --sidebar-card: #17756f;
+            --page-bg: #edf9f5; --page-grad: #d7f3ea;
+            --card-bg: #ffffff; --sub-card: #f2fbf8;
+            --ink: #1c3b36; --title-ink: #0f766e; --muted: #577d76;
+            --accent-green: #10b981; --accent-leaf: #d1fae5;
+            --accent-amber: #eab308; --accent-amber-soft: #fef9c3;
+            --accent-sky: #06b6d4; --border: #bce8dc;
+            --shadow: 0 6px 18px rgba(16, 185, 129, 0.09);
+        }
+        body[data-theme="monochrome"] {
+            --sidebar-bg: #18181b; --sidebar-card: #27272a;
+            --page-bg: #fafafa; --page-grad: #f4f4f5;
+            --card-bg: #ffffff; --sub-card: #f4f4f5;
+            --ink: #18181b; --title-ink: #09090b; --muted: #71717a;
+            --accent-green: #3f3f46; --accent-leaf: #e4e4e7;
+            --accent-amber: #52525b; --accent-amber-soft: #f4f4f5;
+            --accent-sky: #27272a; --border: #d4d4d8;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        body[data-theme="galaxy"] {
+            --sidebar-bg: #110d21; --sidebar-card: #1b1533;
+            --page-bg: #161229; --page-grad: #231c42;
+            --card-bg: #211b3b; --sub-card: #2b234d;
+            --ink: #f3e8ff; --title-ink: #facc15; --muted: #b5a3d4;
+            --accent-green: #d946ef; --accent-leaf: #381e4a;
+            --accent-amber: #facc15; --accent-amber-soft: #383019;
+            --accent-sky: #818cf8; --border: #3b3066;
+            --shadow: 0 8px 26px rgba(0, 0, 0, 0.4);
         }
 
         * { box-sizing: border-box; }
@@ -73,134 +260,247 @@
             background: var(--page-bg);
             color: var(--ink);
             min-height: 100vh;
-            transition: background 0.3s ease, color 0.3s ease;
+            transition: background 0.25s ease, color 0.25s ease;
         }
 
-        /* HIỆU ỨNG MƯA NHẸ CHO MIDNIGHT THEME */
-        #rain-layer {
-            display: none;
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 1;
-            background-image: radial-gradient(rgba(255, 219, 130, 0.14) 1px, transparent 1px),
-                              linear-gradient(180deg, rgba(148, 187, 233, 0.06) 0%, transparent 100%);
-            background-size: 36px 36px, 100% 100%;
-            animation: rainFall 1.8s linear infinite;
-        }
-        body[data-theme="midnight"] #rain-layer { display: block; }
-        @keyframes rainFall {
-            0% { background-position: 0 0, 0 0; }
-            100% { background-position: -18px 72px, 0 0; }
-        }
-
-        .cozy-layout {
-            position: relative;
-            z-index: 2;
+        /* ================= 13 KIỂU BỐ CỤC & BỐ TRÍ ================= */
+        .app-layout {
             display: grid;
-            grid-template-columns: 260px 1fr;
+            grid-template-columns: 265px 1fr;
             min-height: 100vh;
-            max-width: 1340px;
+            max-width: 1420px;
             margin: 0 auto;
         }
-        body.compact-mode .cozy-layout { grid-template-columns: 225px 1fr; }
-        @media (max-width: 880px) {
-            .cozy-layout, body.compact-mode .cozy-layout { grid-template-columns: 1fr; }
+        .right-aside { display: none; }
+
+        /* 2. Topbar Ngang */
+        body[data-layout="topbar"] .app-layout { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+        body[data-layout="topbar"] .sidebar { flex-direction: row; align-items: center; flex-wrap: wrap; padding: 11px 18px; border-bottom: 1px solid rgba(255,255,255,0.16); }
+        body[data-layout="topbar"] .brand-box { text-align: left; padding-bottom: 0; border-bottom: none; margin-right: 8px; }
+        body[data-layout="topbar"] .brand-box h1 { font-size: 18px; }
+        body[data-layout="topbar"] .brand-box .small-cap, body[data-layout="topbar"] .brand-box .sub-cap { display: none; }
+        body[data-layout="topbar"] .nav-list { flex-direction: row; flex-wrap: wrap; gap: 4px; flex: 1; }
+        body[data-layout="topbar"] .nav-item { width: auto; padding: 6px 10px; font-size: 12.5px; }
+        body[data-layout="topbar"] .sidebar-stats-card { margin-top: 0; padding: 6px 12px; }
+
+        /* 3. Cột Phải (Editorial) */
+        body[data-layout="editorial"] .app-layout { grid-template-columns: 1fr 275px; }
+        body[data-layout="editorial"] .sidebar { order: 2; }
+        body[data-layout="editorial"] .main-area { order: 1; }
+
+        /* 4. Tập Trung Đơn Cột (Zen Focus) */
+        body[data-layout="zen-focus"] .app-layout { grid-template-columns: 1fr; max-width: 840px; }
+        body[data-layout="zen-focus"] .sidebar { flex-direction: row; flex-wrap: wrap; align-items: center; border-radius: 0 0 18px 18px; padding: 12px 16px; }
+        body[data-layout="zen-focus"] .brand-box { border: none; padding: 0; text-align: left; }
+        body[data-layout="zen-focus"] .brand-box .small-cap, body[data-layout="zen-focus"] .brand-box .sub-cap { display: none; }
+        body[data-layout="zen-focus"] .nav-list { flex-direction: row; flex-wrap: wrap; gap: 4px; }
+        body[data-layout="zen-focus"] .nav-item { width: auto; padding: 6px 9px; font-size: 12px; }
+        body[data-layout="zen-focus"] .sidebar-stats-card { display: none; }
+        body[data-layout="zen-focus"] .bento-grid,
+        body[data-layout="zen-focus"] .island-zones-grid,
+        body[data-layout="zen-focus"] .quests-grid { grid-template-columns: 1fr; }
+
+        /* 5. Dock Nổi Phía Dưới (Bottom Dock) */
+        body[data-layout="bottom-dock"] .app-layout { grid-template-columns: 1fr; padding-bottom: 84px; }
+        body[data-layout="bottom-dock"] .sidebar {
+            position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%);
+            width: min(96vw, 1120px); z-index: 900;
+            flex-direction: row; align-items: center; justify-content: space-between;
+            padding: 8px 14px; border-radius: 20px;
+            box-shadow: 0 14px 36px rgba(0,0,0,0.28);
+            border: 1px solid rgba(255,255,255,0.22);
+        }
+        body[data-layout="bottom-dock"] .brand-box,
+        body[data-layout="bottom-dock"] .sidebar-stats-card { display: none; }
+        body[data-layout="bottom-dock"] .nav-list { flex-direction: row; flex-wrap: wrap; gap: 4px; justify-content: center; flex: 1; }
+        body[data-layout="bottom-dock"] .nav-item { width: auto; padding: 7px 10px; font-size: 12px; }
+
+        /* 6. Thanh Biểu Tượng Thu Gọn (Icon Rail) */
+        body[data-layout="icon-rail"] .app-layout { grid-template-columns: 76px 1fr; }
+        body[data-layout="icon-rail"] .sidebar { padding: 14px 8px; align-items: center; }
+        body[data-layout="icon-rail"] .brand-box h1 { font-size: 13px; }
+        body[data-layout="icon-rail"] .brand-box .small-cap,
+        body[data-layout="icon-rail"] .brand-box .sub-cap,
+        body[data-layout="icon-rail"] .panel-label,
+        body[data-layout="icon-rail"] .sidebar-stats-card { display: none; }
+        body[data-layout="icon-rail"] .nav-item { justify-content: center; padding: 10px 4px; font-size: 18px; overflow: hidden; white-space: nowrap; }
+        body[data-layout="icon-rail"] .nav-item span.nav-txt { display: none; }
+        body[data-layout="icon-rail"] .side-select { padding: 4px 2px; font-size: 11px; }
+
+        /* 7. Chia Đôi Màn Hình (Split Screen) */
+        body[data-layout="split-screen"] #nhap-du-lieu {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start;
+        }
+        body[data-layout="split-screen"] .bento-grid { grid-template-columns: 1fr; }
+        body[data-layout="split-screen"] .island-zones-grid { grid-template-columns: 1fr 1fr; }
+
+        /* 8. Lưới Gạch Bento Bất Đối Xứng (Bento Mosaic) */
+        body[data-layout="bento-mosaic"] .bento-grid {
+            grid-template-columns: repeat(4, 1fr);
+        }
+        body[data-layout="bento-mosaic"] .bento-grid > section:nth-child(1) { grid-column: span 2; }
+        body[data-layout="bento-mosaic"] .bento-grid > section:nth-child(2) { grid-column: span 2; }
+        body[data-layout="bento-mosaic"] .bento-grid > section:nth-child(3) { grid-column: span 4; }
+
+        /* 9. Thẻ Vuông Góc Kiểu Báo Chí (Sharp Grid) */
+        body[data-layout="sharp-grid"] { --radius: 2px; }
+        body[data-layout="sharp-grid"] .cozy-card,
+        body[data-layout="sharp-grid"] .flash-card,
+        body[data-layout="sharp-grid"] .cosmos-banner,
+        body[data-layout="sharp-grid"] .zone-card,
+        body[data-layout="sharp-grid"] .world-chip,
+        body[data-layout="sharp-grid"] button,
+        body[data-layout="sharp-grid"] input,
+        body[data-layout="sharp-grid"] textarea { border-radius: 2px !important; }
+        body[data-layout="sharp-grid"] .cozy-card { box-shadow: none; border-width: 1.5px; }
+
+        /* 10. Kính Mờ Hiện Đại (Glassmorphism) */
+        body[data-layout="glassmorphism"] .main-area {
+            background: radial-gradient(circle at 12% 18%, var(--accent-leaf) 0%, transparent 45%),
+                        radial-gradient(circle at 88% 22%, var(--accent-amber-soft) 0%, transparent 48%),
+                        var(--page-bg);
+        }
+        body[data-layout="glassmorphism"] .cozy-card,
+        body[data-layout="glassmorphism"] .flash-card,
+        body[data-layout="glassmorphism"] .meta-pill-box,
+        body[data-layout="glassmorphism"] .right-aside {
+            background: color-mix(in srgb, var(--card-bg) 74%, transparent);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
         }
 
-        /* SIDEBAR */
+        /* 11. Bảng Điều Khiển 3 Cột (Three Column) */
+        body[data-layout="three-column"] .app-layout {
+            grid-template-columns: 245px 1fr 270px;
+            max-width: 1560px;
+        }
+        body[data-layout="three-column"] .right-aside {
+            display: flex; flex-direction: column; gap: 12px;
+            padding: 18px 14px;
+            border-left: 1px solid var(--border);
+            background: var(--sub-card);
+        }
+
+        /* 12. Thẻ Nổi 3D (Elevated Cards) */
+        body[data-layout="elevated-cards"] .cozy-card,
+        body[data-layout="elevated-cards"] .flash-card,
+        body[data-layout="elevated-cards"] .zone-card,
+        body[data-layout="elevated-cards"] .world-chip {
+            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.11), 0 2px 6px rgba(0, 0, 0, 0.06);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        body[data-layout="elevated-cards"] .cozy-card:hover,
+        body[data-layout="elevated-cards"] .zone-card:hover,
+        body[data-layout="elevated-cards"] .world-chip:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 16px 32px rgba(0, 0, 0, 0.15);
+        }
+
+        /* 13. Danh Sách Dọc Tối Giản (Compact List) */
+        body[data-layout="compact-list"] .worlds-wrap,
+        body[data-layout="compact-list"] .island-zones-grid {
+            grid-template-columns: 1fr;
+            gap: 6px;
+        }
+        body[data-layout="compact-list"] .world-chip,
+        body[data-layout="compact-list"] .zone-card {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 8px 13px;
+        }
+        body[data-layout="compact-list"] .world-chip span,
+        body[data-layout="compact-list"] .zone-desc { margin-top: 0; }
+
+        body.compact-mode .main-area { padding: 12px 14px 32px; }
+        body.compact-mode .cozy-card { padding: 11px 13px; margin-bottom: 10px; }
+
+        @media (max-width: 960px) {
+            .app-layout,
+            body[data-layout="topbar"] .app-layout,
+            body[data-layout="editorial"] .app-layout,
+            body[data-layout="three-column"] .app-layout,
+            body[data-layout="icon-rail"] .app-layout {
+                grid-template-columns: 1fr !important;
+                grid-template-rows: auto auto;
+            }
+            body[data-layout="editorial"] .sidebar { order: 1; }
+            body[data-layout="editorial"] .main-area { order: 2; }
+            body[data-layout="three-column"] .right-aside { display: none; }
+            body[data-layout="split-screen"] #nhap-du-lieu,
+            body[data-layout="bento-mosaic"] .bento-grid { grid-template-columns: 1fr; }
+            body[data-layout="bento-mosaic"] .bento-grid > section { grid-column: span 1 !important; }
+        }
+
         .sidebar {
             background: var(--sidebar-bg);
             color: #f7f5ee;
-            padding: 18px 14px;
+            padding: 16px 14px;
             display: flex;
             flex-direction: column;
-            gap: 12px;
+            gap: 11px;
         }
-        .island-brand {
+        .brand-box {
             text-align: center;
             padding-bottom: 10px;
             border-bottom: 1px solid rgba(255,255,255,0.16);
         }
-        .island-brand .small-cap { font-size: 11px; letter-spacing: 0.9px; opacity: 0.85; text-transform: uppercase; }
-        .island-brand h1 { margin: 2px 0; font-size: 22px; font-weight: 800; }
-        .island-brand .sub-cap { font-size: 12px; opacity: 0.85; }
+        .brand-box .small-cap { font-size: 11px; letter-spacing: 0.9px; opacity: 0.85; text-transform: uppercase; }
+        .brand-box h1 { margin: 2px 0; font-size: 21px; font-weight: 800; }
+        .brand-box .sub-cap { font-size: 12px; opacity: 0.85; }
 
-        .theme-switcher {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 5px;
-            background: rgba(0,0,0,0.2);
-            padding: 4px;
-            border-radius: 12px;
+        .panel-label {
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            opacity: 0.84;
+            margin-bottom: 4px;
         }
-        .theme-btn {
-            padding: 6px 4px;
-            font-size: 11.5px;
-            background: transparent;
-            color: #f3f0e6;
-            border-radius: 8px;
+
+        .side-select {
+            width: 100%;
+            padding: 7px 9px;
+            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.24);
+            background: rgba(0,0,0,0.24);
+            color: #fff;
+            font-size: 12.5px;
+            font-weight: 700;
+            outline: none;
+            cursor: pointer;
         }
-        .theme-btn.active { background: var(--card-bg); color: var(--ink); font-weight: 800; }
+        .side-select option, .side-select optgroup {
+            background: #1f2430;
+            color: #f8fafc;
+        }
 
         .nav-list { display: flex; flex-direction: column; gap: 4px; }
         .nav-item {
             display: flex; align-items: center; gap: 9px;
-            padding: 9px 11px; border-radius: 11px;
+            padding: 8px 11px; border-radius: 11px;
             background: transparent; color: #f3f0e6;
             font-size: 13.5px; font-weight: 700; text-align: left;
             width: 100%; cursor: pointer; border: none;
         }
-        .nav-item:hover { background: rgba(255,255,255,0.12); }
+        .nav-item:hover { background: rgba(255,255,255,0.13); }
         .nav-item.active { background: var(--card-bg); color: var(--ink); box-shadow: 0 3px 10px rgba(0,0,0,0.14); }
 
-        .ambient-box {
-            background: rgba(255,255,255,0.1);
-            border-radius: 12px;
-            padding: 9px 10px;
-            font-size: 12px;
-        }
-        .ambient-row { display: flex; gap: 4px; margin-top: 6px; flex-wrap: wrap; }
-        .amb-btn {
-            flex: 1; padding: 5px 6px; font-size: 11px;
-            background: rgba(0,0,0,0.22); color: #fff; border-radius: 8px;
-        }
-        .amb-btn.active { background: #fde047; color: #2b261d; font-weight: 800; }
-
-        .pet-sidebar-card {
+        .sidebar-stats-card {
             margin-top: auto;
             background: var(--sidebar-card);
             border: 1px solid rgba(255,255,255,0.18);
-            border-radius: 16px;
-            padding: 12px;
-            text-align: center;
+            border-radius: 15px;
+            padding: 11px 12px;
+            font-size: 12px;
         }
-        .pet-stage-wrap {
-            position: relative;
-            display: inline-block;
-            font-size: 42px;
-            line-height: 1.1;
-            transition: transform 0.25s ease;
-        }
-        .pet-stage-wrap.bounce { transform: scale(1.18) rotate(-4deg); }
-        .pet-acc { position: absolute; top: -12px; right: -12px; font-size: 20px; }
-        .pet-mood { position: absolute; bottom: -4px; left: -14px; font-size: 18px; }
-        .pet-name-txt { font-size: 14px; font-weight: 800; margin-top: 6px; color: #fff; }
-        .pet-lvl-txt { font-size: 11.5px; color: #e6efe2; margin-top: 2px; }
-        .xp-track { height: 8px; background: rgba(0,0,0,0.25); border-radius: 999px; overflow: hidden; margin: 8px 0 6px; }
+        .stat-line { display: flex; justify-content: space-between; margin-bottom: 5px; font-weight: 700; }
+        .stat-line:last-child { margin-bottom: 0; }
+        .xp-track { height: 7px; background: rgba(0,0,0,0.25); border-radius: 999px; overflow: hidden; margin: 6px 0 8px; }
         .xp-fill { height: 100%; background: #fde047; width: 0%; transition: width 0.3s; }
-        .tip-bubble {
-            background: rgba(255,255,255,0.12);
-            border-radius: 10px; padding: 8px;
-            font-size: 11.5px; line-height: 1.4; color: #f6f4ec;
-        }
 
-        /* MAIN WORKSPACE */
         .main-area {
             padding: 18px 22px 44px;
-            background: linear-gradient(180deg, var(--page-grad) 0%, var(--page-bg) 170px);
+            background: linear-gradient(180deg, var(--page-grad) 0%, var(--page-bg) 180px);
         }
-        body.compact-mode .main-area { padding: 12px 14px 32px; }
         @media (max-width: 600px) { .main-area { padding: 14px 10px 36px; } }
 
         .top-banner {
@@ -227,12 +527,11 @@
         .cozy-card {
             background: var(--card-bg);
             border: 1.5px solid var(--border);
-            border-radius: 18px;
+            border-radius: var(--radius);
             padding: 15px 17px;
             box-shadow: var(--shadow);
             margin-bottom: 14px;
         }
-        body.compact-mode .cozy-card { padding: 12px 13px; margin-bottom: 10px; }
         .card-header-row {
             display: flex; justify-content: space-between; align-items: center;
             margin-bottom: 10px; gap: 8px; flex-wrap: wrap;
@@ -240,11 +539,10 @@
         .card-header-row h2 { margin: 0; font-size: 15.5px; font-weight: 800; color: var(--ink); }
         .mini-link { font-size: 11.5px; color: var(--accent-green); font-weight: 800; background: var(--accent-leaf); padding: 4px 10px; border-radius: 999px; }
 
-        /* COSMOS BANNER */
         .cosmos-banner {
-            background: linear-gradient(135deg, #3c3163, #5c4d8c);
+            background: linear-gradient(135deg, var(--sidebar-bg), var(--accent-green));
             color: #fff;
-            border-radius: 18px;
+            border-radius: var(--radius);
             padding: 15px 18px;
             margin-bottom: 14px;
             box-shadow: var(--shadow);
@@ -255,13 +553,12 @@
             flex-wrap: wrap;
         }
         .cosmos-banner h2 { margin: 0; font-size: 17px; font-weight: 800; }
-        .cosmos-banner p { margin: 4px 0 0; font-size: 12.5px; opacity: 0.92; line-height: 1.4; }
+        .cosmos-banner p { margin: 4px 0 0; font-size: 12.5px; opacity: 0.94; line-height: 1.4; }
         .btn-cosmos {
-            background: #ffd166; color: #2c2349;
+            background: #fde047; color: #241e14;
             padding: 11px 16px; font-size: 13.5px; font-weight: 800;
         }
 
-        /* ISLAND ZONES & DAILY QUESTS */
         .island-zones-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
@@ -273,12 +570,15 @@
             border: 1.5px solid var(--border);
             border-radius: 14px;
             padding: 11px 12px;
-            position: relative;
+            text-align: left;
+            color: var(--ink);
+            width: 100%;
         }
         .zone-card.unlocked { border-color: var(--accent-green); background: var(--accent-leaf); }
-        .zone-card.locked { opacity: 0.72; }
-        .zone-title { font-weight: 800; font-size: 13.5px; display: flex; justify-content: space-between; }
-        .zone-desc { font-size: 11.5px; color: var(--muted); margin-top: 4px; line-height: 1.35; }
+        .zone-card.unlocked:hover { filter: brightness(0.98); }
+        .zone-card.locked { opacity: 0.75; }
+        .zone-title { font-weight: 800; font-size: 13.5px; display: flex; justify-content: space-between; gap: 6px; }
+        .zone-desc { font-size: 11.5px; color: var(--muted); margin-top: 4px; line-height: 1.35; font-weight: 500; }
 
         .quests-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
         @media (max-width: 760px) { .quests-grid { grid-template-columns: 1fr; } }
@@ -293,19 +593,19 @@
         .quest-bar { height: 6px; background: rgba(128,128,128,0.2); border-radius: 99px; overflow: hidden; margin-top: 6px; }
         .quest-fill { height: 100%; background: var(--accent-green); transition: width 0.3s; }
 
-        /* BENTO GRID */
         .bento-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 14px;
         }
-        @media (max-width: 980px) { .bento-grid { grid-template-columns: 1fr 1fr; } }
-        @media (max-width: 640px) { .bento-grid { grid-template-columns: 1fr; } }
+        body[data-layout="editorial"] .bento-grid { grid-template-columns: 1fr 1fr; }
+        @media (max-width: 980px) { .bento-grid, body[data-layout="editorial"] .bento-grid { grid-template-columns: 1fr 1fr; } }
+        @media (max-width: 640px) { .bento-grid, body[data-layout="editorial"] .bento-grid { grid-template-columns: 1fr; } }
 
         .scenario-btn {
             width: 100%; text-align: left;
             background: var(--accent-amber-soft);
-            border: 1.5px solid #f0d79c;
+            border: 1.5px solid var(--border);
             border-radius: 13px; padding: 10px 12px;
             color: var(--ink); margin-bottom: 7px;
         }
@@ -314,32 +614,31 @@
 
         .btn-slang-inf {
             width: 100%; text-align: center;
-            background: #7c4d06; color: #fff;
+            background: var(--sidebar-bg); color: #fff;
             padding: 10px 12px; font-size: 13px; margin-top: 3px;
         }
 
-        .inf-sys-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
-        @media (max-width: 520px) { .inf-sys-grid { grid-template-columns: 1fr; } }
-        .inf-btn {
-            padding: 10px 11px; text-align: left;
+        .mode-action-card {
+            width: 100%; text-align: left;
             background: var(--sub-card); border: 1.5px solid var(--border);
-            border-radius: 12px; color: var(--ink);
+            border-radius: 12px; padding: 11px 12px; color: var(--ink);
+            margin-bottom: 9px;
         }
-        .inf-btn:hover { background: var(--accent-leaf); border-color: var(--accent-green); }
-        .inf-btn strong { display: block; font-size: 12.8px; }
-        .inf-btn span { display: block; font-size: 11px; color: var(--muted); font-weight: 500; margin-top: 2px; }
+        .mode-action-card:hover { background: var(--accent-leaf); border-color: var(--accent-green); }
+        .mode-action-card strong { display: block; font-size: 13px; }
+        .mode-action-card span { display: block; font-size: 11.5px; color: var(--muted); font-weight: 500; margin-top: 2px; }
 
-        .topic-row { display: flex; gap: 7px; flex-wrap: wrap; }
+        .topic-row { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 6px; }
         .topic-input {
-            flex: 1; min-width: 160px;
-            padding: 9px 12px; font-size: 15px;
+            flex: 1; min-width: 150px;
+            padding: 9px 12px; font-size: 14.5px;
             border: 1.5px solid var(--border); border-radius: 11px;
             background: var(--card-bg); color: var(--ink); outline: none;
         }
         .btn-cozy-green { padding: 9px 13px; background: var(--accent-green); color: #fff; font-size: 13px; }
 
         .boss-card-box {
-            background: linear-gradient(145deg, #3b4638, #273025);
+            background: linear-gradient(145deg, #2b2738, #1c1926);
             color: #fff; border-radius: 15px; padding: 13px;
             display: flex; flex-direction: column; gap: 9px;
         }
@@ -348,13 +647,11 @@
             background: #e07a38; color: #fff; font-size: 13.5px;
         }
 
-        /* 18 WORLDS WITH BLOOMING PROGRESS */
         .worlds-wrap { display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 9px; }
         .world-chip {
             padding: 10px 12px; text-align: left;
             background: var(--sub-card); border: 1.5px solid var(--border);
             border-radius: 13px; color: var(--ink);
-            position: relative;
         }
         .world-chip.bloomed {
             border-color: var(--accent-green);
@@ -369,13 +666,12 @@
             background: var(--card-bg); color: var(--ink); margin-bottom: 9px; outline: none;
         }
 
-        /* BOSS ARENA — BOSS FORGE STYLE */
         #boss-arena {
             display: none;
             background: linear-gradient(160deg, #1f1b24, #2d2436);
             color: #f8f5f0;
             border: 2.5px solid #f59e0b;
-            border-radius: 18px;
+            border-radius: var(--radius);
             padding: 18px 20px;
             margin-bottom: 16px;
             box-shadow: 0 12px 30px rgba(0,0,0,0.35);
@@ -410,7 +706,6 @@
         }
         .boss-opt:hover { background: rgba(251, 191, 36, 0.2); border-color: #fbbf24; }
 
-        /* STUDY WORKSPACE */
         #hoc-khu-vuc { display: none; }
         .study-top-bar {
             display: flex; justify-content: space-between; align-items: center;
@@ -420,7 +715,7 @@
             background: var(--card-bg); border: 1px solid var(--border); color: var(--ink);
             padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 700;
         }
-        .pill-streak { background: var(--accent-amber-soft); border-color: #f0d79c; color: var(--accent-amber); }
+        .pill-streak { background: var(--accent-amber-soft); border-color: var(--border); color: var(--accent-amber); }
 
         .mode-switch {
             display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
@@ -442,7 +737,7 @@
             background: var(--card-bg);
             border: 1.5px solid var(--border);
             border-left: 6px solid var(--accent-green);
-            border-radius: 18px;
+            border-radius: var(--radius);
             padding: 18px;
             box-shadow: var(--shadow);
             margin-bottom: 12px;
@@ -456,25 +751,28 @@
         .voice-sel { padding: 5px 9px; border-radius: 9px; border: 1px solid var(--border); background: var(--card-bg); font-size: 12px; font-weight: 600; color: var(--ink); }
 
         .question-line { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
-        #cau-hoi { font-size: 20px; font-weight: 800; color: var(--title-ink); line-height: 1.45; flex: 1; min-width: 220px; }
+        #cau-hoi { font-size: 19px; font-weight: 800; color: var(--title-ink); line-height: 1.45; flex: 1; min-width: 220px; }
 
         .btn-row { display: flex; gap: 6px; flex-wrap: wrap; }
         .btn-audio { padding: 8px 12px; background: var(--accent-sky); color: #fff; font-size: 12.5px; }
         .btn-slow { padding: 8px 10px; background: var(--sub-card); border: 1px solid var(--border); color: var(--ink); font-size: 12.5px; }
         .btn-prev { padding: 8px 10px; background: var(--sub-card); border: 1px solid var(--border); color: var(--ink); font-size: 12.5px; }
         .btn-prev:disabled { opacity: 0.45; cursor: not-allowed; }
-        .btn-flip { padding: 8px 11px; background: var(--accent-amber-soft); border: 1px solid #f0d79c; color: var(--accent-amber); font-size: 12.5px; }
+        .btn-flip { padding: 8px 11px; background: var(--accent-amber-soft); border: 1px solid var(--border); color: var(--accent-amber); font-size: 12.5px; }
 
-        /* INTERACTIVE IPA BOX */
         .ipa-box {
             margin-top: 11px; background: rgba(124, 58, 237, 0.08); border: 1px solid rgba(124, 58, 237, 0.25);
             border-radius: 12px; padding: 9px 13px;
             display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
         }
         .ipa-badge { background: rgba(124, 58, 237, 0.18); color: #6d28d9; font-size: 11.5px; font-weight: 800; padding: 3px 8px; border-radius: 6px; }
-        body[data-theme="midnight"] .ipa-badge { color: #d8b4fe; }
-        .ipa-text { font-family: 'Lucida Sans Unicode', 'Arial Unicode MS', sans-serif; font-size: 18px; font-weight: 700; color: #5b21b6; }
-        body[data-theme="midnight"] .ipa-text { color: #e9d5ff; }
+        body[data-theme="midnight"] .ipa-badge,
+        body[data-theme="cyber"] .ipa-badge,
+        body[data-theme="galaxy"] .ipa-badge { color: #d8b4fe; }
+        .ipa-text { font-family: 'Lucida Sans Unicode', 'Arial Unicode MS', sans-serif; font-size: 17px; font-weight: 700; color: #5b21b6; }
+        body[data-theme="midnight"] .ipa-text,
+        body[data-theme="cyber"] .ipa-text,
+        body[data-theme="galaxy"] .ipa-text { color: #e9d5ff; }
         .ipa-guide-chips { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 7px; }
         .ipa-chip {
             padding: 3px 8px; font-size: 12px; border-radius: 7px;
@@ -486,7 +784,6 @@
             font-size: 12.5px; line-height: 1.45;
         }
 
-        /* MULTIPLE CHOICE FOR REVERSE / NUANCE MODES */
         .choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 12px; }
         @media (max-width: 640px) { .choice-grid { grid-template-columns: 1fr; } }
         .choice-btn {
@@ -497,6 +794,12 @@
         .choice-btn:hover { border-color: var(--accent-green); background: var(--accent-leaf); }
         .choice-btn.ok { background: #dcfce7; border-color: #22c55e; color: #14532d; }
         .choice-btn.bad { background: #fee2e2; border-color: #ef4444; color: #7f1d1d; }
+
+        #nuance-explain {
+            display: none; margin-top: 10px; padding: 10px 12px;
+            border-radius: 11px; background: var(--accent-amber-soft);
+            border: 1px solid var(--border); font-size: 13px; line-height: 1.45;
+        }
 
         #goi-y-box { margin-top: 11px; padding-top: 11px; border-top: 1px dashed var(--border); font-size: 15.5px; line-height: 1.55; display: none; }
 
@@ -529,94 +832,131 @@
         .btn-next { padding: 10px 17px; background: #3a9259; color: #fff; font-size: 13.5px; }
         .shortcut-note { margin-top: 9px; font-size: 12px; color: var(--muted); text-align: right; }
 
-        /* MODAL */
-        .modal-bg { display: none; position: fixed; inset: 0; background: rgba(20, 20, 24, 0.6); z-index: 9999; padding: 14px 10px; overflow-y: auto; }
-        .modal-box { max-width: 820px; margin: 14px auto; background: var(--card-bg); color: var(--ink); border-radius: 18px; padding: 18px; border: 1.5px solid var(--border); box-shadow: 0 20px 45px rgba(0,0,0,0.28); }
+        .modal-bg { display: none; position: fixed; inset: 0; background: rgba(20, 20, 24, 0.62); z-index: 9999; padding: 14px 10px; overflow-y: auto; }
+        .modal-box { max-width: 920px; margin: 14px auto; background: var(--card-bg); color: var(--ink); border-radius: var(--radius); padding: 18px; border: 1.5px solid var(--border); box-shadow: 0 20px 45px rgba(0,0,0,0.3); }
         .modal-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 11px; margin-bottom: 13px; }
         .hist-row { background: var(--sub-card); border: 1px solid var(--border); border-left: 4px solid var(--accent-green); border-radius: 12px; padding: 11px 13px; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 9px; }
         .lb-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 13px; border-radius: 12px; background: var(--sub-card); border: 1px solid var(--border); margin-bottom: 8px; }
         .lb-me { background: var(--accent-amber-soft); border-color: var(--accent-amber); font-weight: 800; }
-        .tool-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-        @media (max-width: 640px) { .tool-grid { grid-template-columns: 1fr; } }
+        .tool-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 12px; }
+        @media (max-width: 720px) { .tool-grid { grid-template-columns: 1fr; } }
         .tool-box { background: var(--sub-card); border: 1px solid var(--border); border-radius: 13px; padding: 12px; }
+        .swatch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); gap: 6px; margin-bottom: 10px; }
+        .swatch-btn {
+            display: flex; align-items: center; gap: 6px;
+            padding: 6px 8px; font-size: 11.5px; text-align: left;
+            background: var(--card-bg); border: 1.5px solid var(--border); color: var(--ink);
+            border-radius: 9px;
+        }
+        .swatch-btn.active { border-color: var(--accent-green); background: var(--accent-leaf); font-weight: 800; }
+        .swatch-dot { width: 13px; height: 13px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(0,0,0,0.18); }
     </style>
 </head>
-<body data-theme="daylight">
-    <div id="rain-layer"></div>
-
-    <div class="cozy-layout">
-        <!-- SIDEBAR -->
+<body data-theme="strawberry-milk" data-layout="left">
+    <div class="app-layout">
         <aside class="sidebar">
-            <div class="island-brand">
-                <div class="small-cap">Cozy Island OS</div>
-                <h1>Cozy Island</h1>
-                <div class="sub-cap">Slang • Idioms • 18 Worlds</div>
+            <div class="brand-box">
+                <div class="small-cap">Vocab Studio</div>
+                <h1>Lexicon Lab</h1>
+                <div class="sub-cap">23 Themes • 13 Layouts</div>
             </div>
 
-            <!-- 3 THEMES -->
-            <div class="theme-switcher" title="Đổi không khí đảo">
-                <button class="theme-btn active" id="th-daylight" onclick="doiTheme('daylight')">☀️ Nắng nhẹ</button>
-                <button class="theme-btn" id="th-midnight" onclick="doiTheme('midnight')">🏮 Đêm mưa</button>
-                <button class="theme-btn" id="th-sakura" onclick="doiTheme('sakura')">🌸 Anh đào</button>
+            <div>
+                <div class="panel-label">🎨 Màu sắc (23 chủ đề)</div>
+                <select class="side-select" id="sel-theme" onchange="doiTheme(this.value)">
+                    <optgroup label="🍓 Ngọt ngào & Tươi mát">
+                        <option value="strawberry-milk">🍓 Dâu Tây Kem Sữa</option>
+                        <option value="peach-sorbet">🍑 Đào Tiên Mật Ong</option>
+                        <option value="blueberry-cream">🫐 Kem Việt Quất</option>
+                        <option value="watermelon-pop">🍉 Dưa Hấu Mùa Hè</option>
+                        <option value="mango-fizz">🥭 Xoài Chanh Dây</option>
+                        <option value="cotton-candy">🍭 Kẹo Bông Gòn</option>
+                        <option value="pina-colada">🍍 Sữa Dừa Dứa Non</option>
+                        <option value="green-grape">🍇 Nho Xanh Soda</option>
+                    </optgroup>
+                    <optgroup label="🌿 Thiên nhiên & Thư giãn">
+                        <option value="daylight">☀️ Nắng Nhẹ</option>
+                        <option value="sakura">🌸 Hoa Anh Đào</option>
+                        <option value="ocean">🌊 Đại Dương Xanh</option>
+                        <option value="sunset">🌅 Hoàng Hôn Ấm</option>
+                        <option value="matcha">🍵 Matcha Latte</option>
+                        <option value="mint">🍃 Chanh Bạc Hà</option>
+                        <option value="lavender">🪻 Oải Hương Bắc Âu</option>
+                        <option value="sepia">📜 Giấy Báo Cổ Điển</option>
+                        <option value="coffee">☕ Cà Phê Espresso</option>
+                        <option value="nordic">❄️ Tuyết Trắng Nordic</option>
+                        <option value="monochrome">🏁 Tối Giản Đơn Sắc</option>
+                    </optgroup>
+                    <optgroup label="🌙 Nền tối & Tương phản cao">
+                        <option value="midnight">🏮 Đêm Mưa Vàng</option>
+                        <option value="cyber">⚡ Cyber Neon</option>
+                        <option value="forest">🌲 Rừng Thông Sương</option>
+                        <option value="galaxy">🌌 Ngân Hà Tím Than</option>
+                    </optgroup>
+                </select>
+            </div>
+
+            <div>
+                <div class="panel-label">📐 Bố cục (13 kiểu)</div>
+                <select class="side-select" id="sel-layout" onchange="doiBoCuc(this.value)">
+                    <option value="left">⬅️ 1. Sidebar Trái Chuẩn</option>
+                    <option value="topbar">⬆️ 2. Thanh Ngang Trên Cùng</option>
+                    <option value="editorial">📰 3. Cột Phải Tạp Chí</option>
+                    <option value="zen-focus">🧘 4. Tập Trung Đơn Cột</option>
+                    <option value="bottom-dock">Dock 5. Thanh Nổi Phía Dưới</option>
+                    <option value="icon-rail">📏 6. Thanh Icon Thu Gọn</option>
+                    <option value="split-screen">🌓 7. Chia Đôi Màn Hình</option>
+                    <option value="bento-mosaic">🍱 8. Lưới Bento Bất Đối Xứng</option>
+                    <option value="sharp-grid">🗞️ 9. Thẻ Vuông Báo Chí</option>
+                    <option value="glassmorphism">🪟 10. Kính Mờ Hiện Đại</option>
+                    <option value="three-column">🏛️ 11. Bảng Điều Khiển 3 Cột</option>
+                    <option value="elevated-cards">🧊 12. Thẻ Nổi 3D</option>
+                    <option value="compact-list">📋 13. Danh Sách Dọc Gọn</option>
+                </select>
             </div>
 
             <nav class="nav-list">
-                <button class="nav-item active" id="nav-home" onclick="veTrangChu()">🏡 Trang tổng quan</button>
-                <button class="nav-item" id="nav-cosmos" onclick="batDauVuTruVoHan()">🌌 Vũ trụ 18 Thế giới</button>
-                <button class="nav-item" id="nav-scene" onclick="batDauMicroScene()">🎬 Hội thoại nối tiếp</button>
-                <button class="nav-item" id="nav-nuance" onclick="batDauSpotNuance()">🎯 Sửa lỗi sắc thái</button>
-                <button class="nav-item" id="nav-office" onclick="batDauKichBan('office')">🏢 Công sở</button>
-                <button class="nav-item" id="nav-hangout" onclick="batDauKichBan('hangout')">🍻 Tụ tập cuối tuần</button>
-                <button class="nav-item" id="nav-shopping" onclick="batDauKichBan('shopping')">🛍️ Mua sắm & Sale</button>
-                <button class="nav-item" id="nav-history" onclick="moModalLichSu()">📜 Sổ tay từ (<span id="side-hist-cnt">0</span>)</button>
-                <button class="nav-item" id="nav-rank" onclick="moModalXepHang()">🏆 Xếp hạng</button>
-                <button class="nav-item" id="nav-tools" onclick="moModalCongCu()">⚙️ Cá nhân hóa & Sao lưu</button>
+                <button class="nav-item active" id="nav-home" onclick="veTrangChu()">🏡 <span class="nav-txt">Tổng quan</span></button>
+                <button class="nav-item" id="nav-cosmos" onclick="batDauVuTruVoHan()">🌌 <span class="nav-txt">Vũ trụ 18 Thế giới</span></button>
+                <button class="nav-item" id="nav-scene" onclick="batDauMicroScene()">🎬 <span class="nav-txt">Hội thoại nối tiếp</span></button>
+                <button class="nav-item" id="nav-nuance" onclick="batDauSpotNuance()">🎯 <span class="nav-txt">Sửa lỗi sắc thái</span></button>
+                <button class="nav-item" id="nav-office" onclick="batDauKichBan('office')">🏢 <span class="nav-txt">Công sở</span></button>
+                <button class="nav-item" id="nav-hangout" onclick="batDauKichBan('hangout')">🍻 <span class="nav-txt">Tụ tập cuối tuần</span></button>
+                <button class="nav-item" id="nav-shopping" onclick="batDauKichBan('shopping')">🛍️ <span class="nav-txt">Mua sắm & Sale</span></button>
+                <button class="nav-item" id="nav-history" onclick="moModalLichSu()">📜 <span class="nav-txt">Sổ tay từ (<span id="side-hist-cnt">0</span>)</span></button>
+                <button class="nav-item" id="nav-rank" onclick="moModalXepHang()">🏆 <span class="nav-txt">Xếp hạng</span></button>
+                <button class="nav-item" id="nav-tools" onclick="moModalCongCu()">⚙️ <span class="nav-txt">Tùy chỉnh & Sao lưu</span></button>
             </nav>
 
-            <!-- AMBIENT SOUND (MẶC ĐỊNH TẮT) -->
-            <div class="ambient-box">
-                <div>🎧 <b>Âm thanh nền</b> (tắt mặc định)</div>
-                <div class="ambient-row">
-                    <button class="amb-btn active" id="amb-off" onclick="batAmbient('off')">Tắt</button>
-                    <button class="amb-btn" id="amb-rain" onclick="batAmbient('rain')">🌧️ Mưa</button>
-                    <button class="amb-btn" id="amb-wind" onclick="batAmbient('wind')">🍃 Gió</button>
-                    <button class="amb-btn" id="amb-keys" onclick="batAmbient('keys')">⌨️ Phím</button>
+            <div class="sidebar-stats-card">
+                <div class="stat-line">
+                    <span id="hud-lvl-title">🌱 Cấp 1/4</span>
+                    <span id="hud-xp-label">0 XP</span>
                 </div>
-            </div>
-
-            <!-- PET WITH EXPRESSIONS & ACCESSORIES -->
-            <div class="pet-sidebar-card">
-                <div class="pet-stage-wrap" id="pet-stage-wrap">
-                    <span id="hud-pet-icon">🥚</span>
-                    <span class="pet-acc" id="hud-pet-acc"></span>
-                    <span class="pet-mood" id="hud-pet-mood">✨</span>
-                </div>
-                <div class="pet-name-txt" id="hud-pet-name">Trứng ngôn ngữ</div>
-                <div class="pet-lvl-txt" id="hud-xp-text">0 XP • Cấp 1/4</div>
                 <div class="xp-track"><div class="xp-fill" id="hud-xp-bar"></div></div>
-                <div class="tip-bubble" id="hud-daily-tip">
-                    💡 <b>Nhịp đảo:</b> Gõ chuẩn nhanh thú cưng sẽ reo vui, chuỗi dài sẽ được đội phụ kiện!
+                <div class="stat-line">
+                    <span id="hud-streak-days">🔥 1 ngày</span>
+                    <span id="hud-badge-label">🥉 Tân binh</span>
                 </div>
             </div>
         </aside>
 
-        <!-- MAIN AREA -->
         <main class="main-area">
             <div class="top-banner">
                 <div>
-                    <h2 class="welcome-title">🌿 Chào mừng quay lại đảo!</h2>
-                    <p class="welcome-sub">18 thế giới nở hoa theo tiến độ, Slang & Idioms đa sắc thái, đấu Boss 45s.</p>
+                    <h2 class="welcome-title">✨ Không gian luyện từ & sắc thái</h2>
+                    <p class="welcome-sub">23 bảng màu ngọt ngào & hiện đại, 13 kiểu bố cục linh hoạt, 18 thế giới & Boss 45s.</p>
                 </div>
                 <div class="top-actions">
-                    <button class="pill-tag" onclick="moModalCongCu()">⚙️ Cỡ chữ & Tốc độ</button>
+                    <button class="pill-tag" onclick="ngauNhienGiaoDien()">🎲 Đổi ngẫu nhiên Màu & Bố cục</button>
+                    <button class="pill-tag" onclick="moModalCongCu()">🎨 Bảng chọn Màu & Bố cục</button>
                     <div class="meta-pill-box">
-                        <span id="hud-streak-days">🔥 Chuỗi ngày: 1 ngày</span>
-                        <span id="hud-badge-label">🥉 Tân binh đảo nhỏ</span>
+                        <span id="hud-top-meta">0 từ đã lưu • Bố cục: Sidebar Trái</span>
+                        <span id="hud-top-badge">🥉 Tân binh Slang & Idioms</span>
                     </div>
                 </div>
             </div>
 
-            <!-- VŨ TRỤ VÔ HẠN TOÀN DIỆN -->
             <section class="cosmos-banner">
                 <div>
                     <h2>🌌 VŨ TRỤ VÔ HẠN TOÀN DIỆN (TRỘN CẢ 18 THẾ GIỚI)</h2>
@@ -625,7 +965,7 @@
                 <button class="btn-cosmos" onclick="batDauVuTruVoHan()">🚀 Vào Vũ trụ 18 Thế giới</button>
             </section>
 
-            <!-- BOSS ARENA 45s (BOSS FORGE) -->
+            <!-- BOSS ARENA 45s -->
             <section id="boss-arena">
                 <div class="boss-forge-spark" id="boss-spark"></div>
                 <div class="boss-top">
@@ -645,7 +985,7 @@
                     </div>
                     <div class="hp-box">
                         <div style="display:flex; justify-content:space-between; font-size:13px; font-weight:700;">
-                            <span>🛡️ Bạn & Thú cưng</span>
+                            <span>🛡️ Người chơi</span>
                             <span id="player-hp-label">100 / 100 HP</span>
                         </div>
                         <div class="hp-bar-bg"><div class="hp-player-fill" id="player-hp-fill"></div></div>
@@ -657,26 +997,23 @@
 
             <!-- HOME DASHBOARD -->
             <div id="nhap-du-lieu">
-                <!-- KHÁM PHÁ ĐẢO & MỞ KHÓA VÙNG ĐẤT -->
                 <section class="cozy-card">
                     <div class="card-header-row">
-                        <h2>🏝️ Bản đồ Khám phá Đảo & Vùng đất Mở khóa</h2>
-                        <span class="mini-link" id="island-progress-pill">0 / 4 vùng đất đã sáng đèn</span>
+                        <h2>🏝️ Vùng đất chuyên đề (Bấm vào để học ngay)</h2>
+                        <span class="mini-link" id="zones-progress-pill">1 / 4 vùng đất đã mở</span>
                     </div>
-                    <div class="island-zones-grid" id="island-zones-grid"></div>
+                    <div class="island-zones-grid" id="zones-grid"></div>
                 </section>
 
-                <!-- NHIỆM VỤ NHỎ HẰNG NGÀY (DAILY COZY QUESTS) -->
                 <section class="cozy-card">
                     <div class="card-header-row">
-                        <h2>🌤️ Nhiệm vụ nhỏ hôm nay (Daily Cozy Quests)</h2>
-                        <span class="mini-link">Nhẹ nhàng • Không gò bó</span>
+                        <h2>🌤️ Nhiệm vụ nhỏ hôm nay</h2>
+                        <span class="mini-link">Cập nhật theo lượt học</span>
                     </div>
                     <div class="quests-grid" id="daily-quests-grid"></div>
                 </section>
 
                 <div class="bento-grid">
-                    <!-- CARD 1: 3 KỊCH BẢN + VÔ HẠN SLANG/IDIOMS -->
                     <section class="cozy-card">
                         <div class="card-header-row">
                             <h2>🔥 Slang & Idioms</h2>
@@ -695,72 +1032,59 @@
                             <span>break the bank • rip-off • window shopping • steal • impulse buy</span>
                         </button>
                         <button class="btn-slang-inf" onclick="batDauVoHanSlang('all')">
-                            ♾️ Slang & Idioms Vô hạn (Không bao giờ hết)
+                            ♾️ Slang & Idioms Vô hạn (Xoay vòng cả 15 cụm)
                         </button>
                     </section>
 
-                    <!-- CARD 2: CHẾ ĐỘ LUYỆN TẬP MỚI & VÔ HẠN -->
                     <section class="cozy-card">
                         <div class="card-header-row">
-                            <h2>✨ Chế độ Luyện mới & Vô hạn</h2>
-                            <span class="mini-link">Đa góc nhìn</span>
+                            <h2>✨ Chế độ Khác biệt</h2>
+                            <span class="mini-link">Không trùng lặp</span>
                         </div>
-                        <div class="inf-sys-grid">
-                            <button class="inf-btn" onclick="batDauMicroScene()">
-                                <strong>🎬 Hội thoại nối tiếp</strong>
-                                <span>Chuỗi 3–4 câu theo tình huống</span>
-                            </button>
-                            <button class="inf-btn" onclick="batDauSpotNuance()">
-                                <strong>🎯 Sửa lỗi sắc thái</strong>
-                                <span>Chỉnh câu lệch tông / sai giới từ</span>
-                            </button>
-                            <button class="inf-btn" onclick="batDauVoHanSlang('office')">
-                                <strong>💼 Công sở vô hạn</strong>
-                                <span>Xoay vòng cụm văn phòng</span>
-                            </button>
-                            <button class="inf-btn" onclick="batDauVoHanSlang('hangout_shopping')">
-                                <strong>🛍️ Bạn bè & Sale</strong>
-                                <span>Luyện slang tụ tập & giá</span>
-                            </button>
-                        </div>
+                        <button class="mode-action-card" onclick="batDauMicroScene()">
+                            <strong>🎬 Hội thoại nối tiếp</strong>
+                            <span>Luyện từng lượt theo mạch đối thoại thực tế</span>
+                        </button>
+                        <button class="mode-action-card" onclick="batDauSpotNuance()">
+                            <strong>🎯 Sửa lỗi sắc thái</strong>
+                            <span>Nhận diện câu lệch tông / dùng sai ngữ cảnh idiom & slang</span>
+                        </button>
+                        <div style="font-size:12px; font-weight:800; margin-top:4px;">🧩 Sinh câu theo chủ đề tự do</div>
                         <div class="topic-row">
-                            <input type="text" class="topic-input" id="o-chu-de-dong" placeholder="Chủ đề ngoại tuyến (VD: sân bay, cà phê)...">
+                            <input type="text" class="topic-input" id="o-chu-de-dong" placeholder="VD: phỏng vấn, trễ hẹn, săn sale...">
                             <button class="btn-cozy-green" onclick="batDauChuDeDong()">Sinh câu</button>
                         </div>
                     </section>
 
-                    <!-- CARD 3: ĐẤU BOSS 45s & TỔNG QUAN -->
                     <section class="cozy-card" style="display:flex; flex-direction:column; justify-content:space-between; gap:10px;">
                         <div>
                             <div class="card-header-row">
                                 <h2>⚔️ Thử thách Boss 45s</h2>
-                                <span class="mini-link">Boss Forge</span>
+                                <span class="mini-link">Kho câu hỏi mở rộng</span>
                             </div>
                             <div class="boss-card-box">
                                 <div style="font-size:13px; line-height:1.45;">
-                                    Có <b>45 giây</b> mỗi lượt để đọc kỹ và hạ gục Boss. Thắng Boss mở khóa <b>Tháp Đồng Hồ</b> và lên cấp vô hạn!
+                                    45s mỗi lượt • Trộn Slang/Idioms, 18 thế giới & từ bạn đã lưu, tránh lặp câu liên tiếp.
                                 </div>
                                 <button class="btn-boss-45" onclick="batDauBossBattle(1)">⚔️ Bắt đầu đấu Boss (45s)</button>
                             </div>
                         </div>
 
                         <div style="background:var(--sub-card); border:1px solid var(--border); border-radius:13px; padding:11px;">
-                            <div style="font-size:12.5px; font-weight:800; margin-bottom:3px;">📌 Trạng thái đảo hiện tại</div>
-                            <div style="font-size:12px; color:var(--muted);" id="home-summary-txt">Đã lưu 0 từ trong sổ tay • Đang ở Cấp 1/4</div>
+                            <div style="font-size:12.5px; font-weight:800; margin-bottom:3px;">📌 Trạng thái hiện tại</div>
+                            <div style="font-size:12px; color:var(--muted);" id="home-summary-txt">Đã lưu 0 từ trong sổ tay • 0 XP</div>
                         </div>
                     </section>
                 </div>
 
-                <!-- 18 THẾ GIỚI NỞ HOA THEO TIẾN ĐỘ -->
                 <section class="cozy-card">
                     <div class="card-header-row">
-                        <h2>🗺️ 18 Thế giới trên đảo (Hoàn thành 3 câu ở mảng nào sẽ nở hoa 🌸 góc đó)</h2>
+                        <h2>🗺️ 18 Thế giới chủ đề (Làm 3 câu ở thế giới nào sẽ đánh dấu hoàn thành 🌸)</h2>
                         <button class="btn-cozy-green" onclick="batDauVuTruVoHan()">🌌 Trộn cả 18 Thế giới</button>
                     </div>
                     <div class="worlds-wrap" id="worlds-grid"></div>
                 </section>
 
-                <!-- DANH SÁCH TỰ NHẬP -->
                 <section class="cozy-card">
                     <div class="card-header-row">
                         <h2>📝 Luyện danh sách riêng (2 cột Việt — Anh, cách nhau bằng Tab)</h2>
@@ -780,28 +1104,26 @@
                     <div style="display:flex; gap:7px; align-items:center; flex-wrap:wrap;">
                         <span class="pill-tag pill-streak" id="streak-text">🔥 Chuỗi đúng: 0</span>
                         <button class="pill-tag" onclick="moModalLichSu()">📜 Đã học: <span id="study-hist-cnt">0</span></button>
-                        <button class="btn-prev" onclick="veTrangChu()">⬅️ Về đảo</button>
+                        <button class="btn-prev" onclick="veTrangChu()">⬅️ Về tổng quan</button>
                     </div>
                 </div>
 
-                <!-- 4 CHẾ ĐỘ LUYỆN TẬP -->
                 <div class="mode-switch">
                     <button class="mode-btn active" id="btn-mode-de" onclick="doiCheDo('de')">💡 Việt / IPA → Gõ Anh</button>
                     <button class="mode-btn" id="btn-mode-reverse" onclick="doiCheDo('reverse')">🔄 Nghe / IPA → Chọn nghĩa Việt</button>
-                    <button class="mode-btn" id="btn-mode-nuance" onclick="doiCheDo('nuance')">🎯 Sửa sắc thái / Lệch tông</button>
+                    <button class="mode-btn" id="btn-mode-nuance" onclick="doiCheDo('nuance')">🎯 Sửa lỗi sắc thái</button>
                     <button class="mode-btn" id="btn-mode-mau" onclick="doiCheDo('mau')">⚡ Nhìn mẫu & gõ quen tay</button>
                 </div>
 
-                <!-- THANH CHỮA LÀNH & NHỊP ĐỘ -->
                 <div class="calm-bar">
                     <label style="display:flex; align-items:center; gap:7px; cursor:pointer; font-weight:700;">
                         <input type="checkbox" id="chk-calm-mode" onchange="toggleCalmMode(this.checked)">
-                        🌿 Chế độ Chữa lành (Tắt đếm chuỗi, tắt báo đỏ, chỉ tô sáng từ cần chú ý)
+                        🌿 Chế độ Chữa lành (Tắt đếm chuỗi, giảm áp lực báo đỏ)
                     </label>
                     <div style="display:flex; gap:6px; align-items:center;">
                         <span style="color:var(--muted); font-weight:700;">Nhịp độ:</span>
                         <select class="voice-sel" id="sel-pace" onchange="doiNhipDo(this.value)">
-                            <option value="gentle">🐢 Nhẹ nhàng (Hiện đầy đủ gợi ý)</option>
+                            <option value="gentle">🐢 Nhẹ nhàng (Mở sẵn gợi nhớ)</option>
                             <option value="balanced" selected>🌿 Cân bằng</option>
                             <option value="fast">⚡ Thử thách nhanh (Ẩn bớt gợi ý)</option>
                         </select>
@@ -836,7 +1158,6 @@
                         </div>
                     </div>
 
-                    <!-- HỘP CẨM NANG IPA ANH–ANH -->
                     <div class="ipa-box">
                         <div style="display:flex; align-items:center; gap:9px; flex-wrap:wrap; width:100%;">
                             <span class="ipa-badge">🗣️ IPA UK</span>
@@ -855,9 +1176,8 @@
                         <div class="ipa-tip-drawer" id="ipa-tip-drawer"></div>
                     </div>
 
-                    <!-- LỰA CHỌN CHO CHẾ ĐỘ ĐẢO NGƯỢC / SỬA LỖI SẮC THÁI -->
                     <div id="choice-zone" style="display:none;"></div>
-
+                    <div id="nuance-explain"></div>
                     <div id="goi-y-box"></div>
 
                     <div class="cue-card">
@@ -876,9 +1196,23 @@
                 <div class="shortcut-note">💡 <b>Enter</b>: Câu tiếp • <b>Ctrl + Space</b>: Nghe lại • <b>Alt + S</b>: Nghe chậm</div>
             </div>
         </main>
+
+        <!-- CỘT PHẢI CHO BỐ CỤC 3 CỘT -->
+        <aside class="right-aside">
+            <div style="font-weight:800; font-size:14px; color:var(--title-ink);">📌 Bảng theo dõi nhanh</div>
+            <div class="tool-box">
+                <div style="font-size:12px; font-weight:800; margin-bottom:4px;">🏆 Tiến độ hiện tại</div>
+                <div style="font-size:12px; color:var(--muted);" id="aside-progress-txt">0 XP • 0 từ đã lưu</div>
+            </div>
+            <div class="tool-box">
+                <div style="font-size:12px; font-weight:800; margin-bottom:6px;">🕒 Từ vừa học gần đây</div>
+                <div id="aside-recent-words" style="font-size:12px; color:var(--muted); line-height:1.45;">Chưa có từ nào trong phiên này.</div>
+            </div>
+            <button class="btn-cozy-green" style="width:100%;" onclick="moModalLichSu()">📜 Mở toàn bộ sổ tay</button>
+        </aside>
     </div>
 
-    <!-- MODAL SỔ TAY TỪ ĐÃ HỌC -->
+    <!-- MODALS -->
     <div class="modal-bg" id="modal-lich-su" onclick="if(event.target===this) dongModalLichSu()">
         <div class="modal-box">
             <div class="modal-head">
@@ -893,35 +1227,39 @@
         </div>
     </div>
 
-    <!-- MODAL BẢNG XẾP HẠNG -->
     <div class="modal-bg" id="modal-xep-hang" onclick="if(event.target===this) dongModalXepHang()">
         <div class="modal-box">
             <div class="modal-head">
-                <h3 style="margin:0;">🏆 Bảng Xếp Hạng Đảo</h3>
+                <h3 style="margin:0;">🏆 Bảng Xếp Hạng</h3>
                 <button class="btn-prev" onclick="dongModalXepHang()">✖ Đóng</button>
             </div>
             <div id="leaderboard-content"></div>
         </div>
     </div>
 
-    <!-- MODAL HỘP CÔNG CỤ CÁ NHÂN HÓA & SAO LƯU -->
     <div class="modal-bg" id="modal-cong-cu" onclick="if(event.target===this) dongModalCongCu()">
         <div class="modal-box">
             <div class="modal-head">
-                <h3 style="margin:0;">⚙️ Hộp công cụ Cá nhân hóa & Đồng bộ Thiết bị</h3>
+                <h3 style="margin:0;">🎨 Studio Giao Diện (23 Màu & 13 Bố Cục) & Sao Lưu</h3>
                 <button class="btn-prev" onclick="dongModalCongCu()">✖ Đóng</button>
             </div>
             <div class="tool-grid">
                 <div class="tool-box">
-                    <div style="font-weight:800; margin-bottom:8px;">🔠 Cỡ chữ & Bố cục hiển thị</div>
-                    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px;">
+                    <div style="font-weight:800; margin-bottom:6px;">🍓 Chọn trực tiếp 1 trong 23 bảng màu</div>
+                    <div class="swatch-grid" id="modal-swatch-grid"></div>
+
+                    <div style="font-weight:800; margin:10px 0 6px;">📐 Chọn 1 trong 13 kiểu bố cục</div>
+                    <div class="swatch-grid" id="modal-layout-grid"></div>
+
+                    <div style="font-weight:800; margin:10px 0 6px;">🔠 Cỡ chữ & Mật độ</div>
+                    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
                         <button class="btn-prev" onclick="doiCoChu('14px')">Nhỏ (14px)</button>
                         <button class="btn-prev" onclick="doiCoChu('15px')">Vừa (15px)</button>
                         <button class="btn-prev" onclick="doiCoChu('17px')">Lớn (17px)</button>
                     </div>
                     <label style="display:flex; align-items:center; gap:8px; cursor:pointer; font-size:13px; font-weight:700;">
                         <input type="checkbox" id="chk-compact" onchange="toggleCompact(this.checked)">
-                        📐 Bố cục gọn nhẹ (Compact Layout)
+                        📐 Bố cục gọn nhẹ (Compact Padding)
                     </label>
                 </div>
                 <div class="tool-box">
@@ -930,16 +1268,55 @@
                         <button class="btn-cozy-green" onclick="xuatDuLieu()">📤 Xuất mã lưu trữ</button>
                         <button class="btn-audio" onclick="nhapDuLieu()">📥 Nạp mã từ máy khác</button>
                     </div>
-                    <textarea id="backup-box" style="height:64px; font-size:12px;" placeholder="Bấm 'Xuất mã lưu trữ' để sao chép tiến độ sang iPhone/máy khác..."></textarea>
+                    <textarea id="backup-box" style="height:86px; font-size:12px;" placeholder="Bấm 'Xuất mã lưu trữ' để sao chép tiến độ sang máy khác..."></textarea>
                 </div>
             </div>
         </div>
     </div>
 
     <script>
-        // ============================================================
-        // 1. DỮ LIỆU SLANG/IDIOMS, TONE TAG, ĐA NGỮ CẢNH & NUANCE
-        // ============================================================
+        const ALL_THEMES = [
+            { id: "strawberry-milk", label: "🍓 Dâu Tây Kem Sữa", dot: "#f43f5e" },
+            { id: "peach-sorbet", label: "🍑 Đào Tiên Mật Ong", dot: "#fb7185" },
+            { id: "blueberry-cream", label: "🫐 Kem Việt Quất", dot: "#3b82f6" },
+            { id: "watermelon-pop", label: "🍉 Dưa Hấu Mùa Hè", dot: "#ff4d6d" },
+            { id: "mango-fizz", label: "🥭 Xoài Chanh Dây", dot: "#eab308" },
+            { id: "cotton-candy", label: "🍭 Kẹo Bông Gòn", dot: "#ec4899" },
+            { id: "pina-colada", label: "🍍 Sữa Dừa Dứa Non", dot: "#14b8a6" },
+            { id: "green-grape", label: "🍇 Nho Xanh Soda", dot: "#65a30d" },
+            { id: "daylight", label: "☀️ Nắng Nhẹ", dot: "#6d8b5e" },
+            { id: "sakura", label: "🌸 Hoa Anh Đào", dot: "#c06c84" },
+            { id: "ocean", label: "🌊 Đại Dương Xanh", dot: "#0e7c86" },
+            { id: "sunset", label: "🌅 Hoàng Hôn Ấm", dot: "#d96b43" },
+            { id: "matcha", label: "🍵 Matcha Latte", dot: "#588157" },
+            { id: "mint", label: "🍃 Chanh Bạc Hà", dot: "#10b981" },
+            { id: "lavender", label: "🪻 Oải Hương Bắc Âu", dot: "#7c5dfa" },
+            { id: "sepia", label: "📜 Giấy Báo Cổ Điển", dot: "#9e3f28" },
+            { id: "coffee", label: "☕ Cà Phê Espresso", dot: "#8c5230" },
+            { id: "nordic", label: "❄️ Tuyết Trắng Nordic", dot: "#5e81ac" },
+            { id: "monochrome", label: "🏁 Tối Giản Đơn Sắc", dot: "#3f3f46" },
+            { id: "midnight", label: "🏮 Đêm Mưa Vàng", dot: "#eab308" },
+            { id: "cyber", label: "⚡ Cyber Neon", dot: "#ff2a85" },
+            { id: "forest", label: "🌲 Rừng Thông Sương", dot: "#52b788" },
+            { id: "galaxy", label: "🌌 Ngân Hà Tím Than", dot: "#d946ef" }
+        ];
+
+        const ALL_LAYOUTS = [
+            { id: "left", label: "⬅️ Sidebar Trái" },
+            { id: "topbar", label: "⬆️ Thanh Ngang Trên" },
+            { id: "editorial", label: "📰 Cột Phải Tạp Chí" },
+            { id: "zen-focus", label: "🧘 Tập Trung Đơn Cột" },
+            { id: "bottom-dock", label: "Dock Nổi Phía Dưới" },
+            { id: "icon-rail", label: "📏 Thanh Icon Gọn" },
+            { id: "split-screen", label: "🌓 Chia Đôi Màn Hình" },
+            { id: "bento-mosaic", label: "🍱 Lưới Bento Đa Cỡ" },
+            { id: "sharp-grid", label: "🗞️ Thẻ Vuông Báo Chí" },
+            { id: "glassmorphism", label: "🪟 Kính Mờ Hiện Đại" },
+            { id: "three-column", label: "🏛️ Bảng 3 Cột" },
+            { id: "elevated-cards", label: "🧊 Thẻ Nổi 3D" },
+            { id: "compact-list", label: "📋 Danh Sách Dọc" }
+        ];
+
         const KICH_BAN_SLANG_IDIOMS = {
             office: {
                 ten: "🏢 Kịch bản 1: Sinh tồn nơi công sở",
@@ -951,7 +1328,7 @@
                         meaningVi: "Thức khuya làm việc / học bài.",
                         cue: "Đốt đèn dầu tới nửa đêm = thức khuya cày việc/học bài.",
                         extraEx: "She's been burning the midnight oil all week for finals.",
-                        collocations: "study late, pull an all-nighter (đồng nghĩa mạnh hơn)",
+                        collocations: "study late, pull an all-nighter",
                         nuanceBad: "I burned the midnight oil to take a quick afternoon nap.",
                         nuanceWhy: "'Burn the midnight oil' chỉ dùng khi thức khuya làm việc/học tập, không dùng cho việc ngủ.",
                         tip: "<b>Idiom:</b> <code>burn the midnight oil</code> = thức khuya làm việc/học bài."
@@ -1025,10 +1402,10 @@
                         term: "spill the tea", kind: "slang", tone: "😜 Đùa vui / Slang",
                         viet: "Cuối tuần gặp nhau kể chuyện hóng hớt đi, dạo này có tin gì hot không?",
                         anh: "Come spill the tea this weekend — what's been going on lately",
-                        meaningVi: "Kể chuyện hóng hớt, 'bóc phốt' hoặc chia sẻ bí mật.",
+                        meaningVi: "Kể chuyện hóng hớt hoặc chia sẻ bí mật.",
                         cue: "'Đổ trà' ra tám chuyện = kể chuyện hóng hớt, bí mật.",
                         extraEx: "Come on, spill the tea! How did the first date go?",
-                        collocations: "dish the dirt, share gossip (đời thường)",
+                        collocations: "dish the dirt, share gossip",
                         nuanceBad: "Dear Board of Directors, please spill the tea on Q4 audit compliance.",
                         nuanceWhy: "'Spill the tea' là slang suồng sã với bạn bè, không dùng trong văn bản trang trọng.",
                         tip: "<b>Slang:</b> <code>spill the tea</code> = kể chuyện hóng hớt hoặc chia sẻ bí mật."
@@ -1081,7 +1458,7 @@
                         meaningVi: "Tốn quá nhiều tiền, cháy túi.",
                         cue: "Làm vỡ cả ngân hàng = tốn quá nhiều tiền, cháy túi.",
                         extraEx: "You can decorate a cozy room without breaking the bank.",
-                        collocations: "cost a fortune, affordable (trái nghĩa)",
+                        collocations: "cost a fortune, affordable",
                         nuanceBad: "This free sample is going to break the bank.",
                         nuanceWhy: "'Break the bank' chỉ khoản chi tiêu quá lớn làm cạn ví.",
                         tip: "<b>Idiom:</b> <code>break the bank</code> = tốn quá nhiều tiền, cháy túi."
@@ -1093,7 +1470,7 @@
                         meaningVi: "Bị chém giá, món đồ đắt một cách vô lý.",
                         cue: "Bị 'xé' tiền vô lý = bị chém giá đắt một cách vô lý.",
                         extraEx: "Ten pounds for a tiny bottle of water is a daylight rip-off.",
-                        collocations: "a total rip-off, overpriced, bargain (trái nghĩa)",
+                        collocations: "a total rip-off, overpriced, bargain",
                         nuanceBad: "Getting a designer coat for 90% off is a total rip-off.",
                         nuanceWhy: "Giảm giá sâu là 'steal/bargain', còn 'rip-off' là bị hét giá quá đắt.",
                         tip: "<b>Slang:</b> <code>rip-off</code> = bị chém giá, món đồ đắt một cách vô lý."
@@ -1138,22 +1515,29 @@
             }
         };
 
-        // HỘI THOẠI NỐI TIẾP (MINI MICRO-SCENES)
         const MICRO_SCENES = [
             {
-                ten: "🎬 Tình huống 1: Đồng nghiệp rủ tăng ca & Chốt nghỉ ngơi",
+                ten: "🎬 Hội thoại 1: Kiểm tra tiến độ & Chốt nghỉ ngơi",
                 steps: [
-                    { viet: "Mình nhắn nhanh để xem tiến độ bản báo cáo hôm nay tới đâu rồi.", anh: "Just touching base to see how the report is moving today", term: "touch base", kind: "idiom", tone: "💼 Công sở", cue: "Bước 1: Hỏi thăm tiến độ ngắn gọn.", tip: "<b>Bước 1/3:</b> Mở đầu nhẹ nhàng bằng <code>touch base</code>." },
-                    { viet: "Để tránh lệch ý, hãy đảm bảo cả hai đang cùng chung quan điểm nhé.", anh: "Let's make sure we're on the same page before wrapping up", term: "on the same page", kind: "idiom", tone: "💼 Công sở", cue: "Bước 2: Xác nhận thống nhất đầu việc.", tip: "<b>Bước 2/3:</b> Chốt sự đồng thuận với <code>on the same page</code>." },
-                    { viet: "Xong phần này rồi thì kết thúc công việc hôm nay và nghỉ ngơi thôi.", anh: "Once this is done, let's call it a day and get some rest", term: "call it a day", kind: "idiom", tone: "😊 Thân mật", cue: "Bước 3: Đề nghị dừng làm việc để nghỉ.", tip: "<b>Bước 3/3:</b> Kết thúc nhịp làm việc bằng <code>call it a day</code>." }
+                    { viet: "Mình nhắn nhanh để xem tiến độ bản báo cáo hôm nay tới đâu rồi.", anh: "Just touching base to see how the report is moving today", term: "touch base", kind: "idiom", tone: "💼 Công sở", cue: "Bước 1: Hỏi thăm tiến độ ngắn gọn.", tip: "<b>Lượt 1/3:</b> Mở đầu nhẹ nhàng bằng <code>touch base</code>." },
+                    { viet: "Để tránh lệch ý, hãy đảm bảo cả hai đang cùng chung quan điểm nhé.", anh: "Let's make sure we're on the same page before wrapping up", term: "on the same page", kind: "idiom", tone: "💼 Công sở", cue: "Bước 2: Xác nhận thống nhất đầu việc.", tip: "<b>Lượt 2/3:</b> Chốt sự đồng thuận với <code>on the same page</code>." },
+                    { viet: "Xong phần này rồi thì kết thúc công việc hôm nay và nghỉ ngơi thôi.", anh: "Once this is done, let's call it a day and get some rest", term: "call it a day", kind: "idiom", tone: "😊 Thân mật", cue: "Bước 3: Đề nghị dừng làm việc để nghỉ.", tip: "<b>Lượt 3/3:</b> Kết thúc nhịp làm việc bằng <code>call it a day</code>." }
                 ]
             },
             {
-                ten: "🎬 Tình huống 2: Bạn rủ đi chơi cuối tuần & Từ chối khéo",
+                ten: "🎬 Hội thoại 2: Rủ đi chơi & Từ chối khéo",
                 steps: [
-                    { viet: "Cuối tuần gặp nhau kể chuyện hóng hớt đi, dạo này có gì mới không?", anh: "Come spill the tea this weekend — what's been going on lately", term: "spill the tea", kind: "slang", tone: "😜 Slang", cue: "Bước 1: Lời rủ rê thân mật.", tip: "<b>Bước 1/3:</b> Rủ bạn gặp mặt bằng <code>spill the tea</code>." },
-                    { viet: "Tối nay mình bận mất rồi, xin hẹn dịp khác nhé.", anh: "Something came up tonight, so can we take a rain check", term: "rain check", kind: "idiom", tone: "🌿 Khéo léo", cue: "Bước 2: Từ chối lịch sự, giữ thiện chí.", tip: "<b>Bước 2/3:</b> Hẹn lại khéo léo bằng <code>take a rain check</code>." },
-                    { viet: "Tuần sau ghé quán cà phê yên tĩnh gần nhà là lựa chọn quá dễ dàng luôn.", anh: "Picking that quiet cafe next week is a total no-brainer", term: "no-brainer", kind: "slang", tone: "😊 Thân mật", cue: "Bước 3: Chốt lại cuộc hẹn tuần sau.", tip: "<b>Bước 3/3:</b> Chốt kèo vui vẻ với <code>no-brainer</code>." }
+                    { viet: "Cuối tuần gặp nhau kể chuyện hóng hớt đi, dạo này có gì mới không?", anh: "Come spill the tea this weekend — what's been going on lately", term: "spill the tea", kind: "slang", tone: "😜 Slang", cue: "Bước 1: Lời rủ rê thân mật.", tip: "<b>Lượt 1/3:</b> Rủ bạn gặp mặt bằng <code>spill the tea</code>." },
+                    { viet: "Tối nay mình bận mất rồi, xin hẹn dịp khác nhé.", anh: "Something came up tonight, so can we take a rain check", term: "rain check", kind: "idiom", tone: "🌿 Khéo léo", cue: "Bước 2: Từ chối lịch sự, giữ thiện chí.", tip: "<b>Lượt 2/3:</b> Hẹn lại khéo léo bằng <code>take a rain check</code>." },
+                    { viet: "Tuần sau ghé quán cà phê yên tĩnh gần nhà là lựa chọn quá dễ dàng luôn.", anh: "Picking that quiet cafe next week is a total no-brainer", term: "no-brainer", kind: "slang", tone: "😊 Thân mật", cue: "Bước 3: Chốt lại cuộc hẹn tuần sau.", tip: "<b>Lượt 3/3:</b> Chốt kèo vui vẻ với <code>no-brainer</code>." }
+                ]
+            },
+            {
+                ten: "🎬 Hội thoại 3: Săn sale & Cân nhắc ngân sách",
+                steps: [
+                    { viet: "Chiều nay mình chỉ đi ngắm đồ cho vui mắt chứ không mua đâu.", anh: "I'm just doing some window shopping this afternoon, not buying anything", term: "window shopping", kind: "noun", tone: "😊 Đời thường", cue: "Bước 1: Nói rõ ý định dạo xem.", tip: "<b>Lượt 1/3:</b> Dùng <code>window shopping</code> khi chỉ đi ngắm." },
+                    { viet: "Săn được chiếc áo khoác tốt thế này với giá giảm sâu đúng là món hời.", anh: "Getting a jacket this good at half price is a real steal", term: "steal", kind: "slang", tone: "😊 Slang", cue: "Bước 2: Khen món đồ giảm giá tốt.", tip: "<b>Lượt 2/3:</b> Dùng <code>a real steal</code> cho món hời." },
+                    { viet: "Mình muốn mua món đồ tốt nhưng cũng không tốn quá nhiều tiền cháy túi.", anh: "I want something decent without breaking the bank", term: "break the bank", kind: "idiom", tone: "😊 Đời thường", cue: "Bước 3: Giữ mức chi tiêu hợp lý.", tip: "<b>Lượt 3/3:</b> Dùng <code>without breaking the bank</code> để giữ ngân sách." }
                 ]
             }
         ];
@@ -1200,15 +1584,14 @@
             18: { ten: "🩺 18. Sức khỏe & Đời sống", tone: "🌿 Cân bằng", khung: [{ v: "Duy trì {1} mỗi ngày giúp {2} rõ rệt.", e: "Keeping up {1} each day helps {2} noticeably", cue: "Keeping up + N + helps + V.", tip: "<b>Thế giới 18:</b> Thói quen lành mạnh." }], slots: [[["giấc ngủ đều đặn", "a steady sleep routine"], ["một cuốc đi bộ ngắn", "a short daily walk"]], [["tinh thần minh mẫn hơn", "clear your head"], ["giảm bớt căng thẳng", "ease tension"]]] }
         };
 
-        // CẨM NANG IPA UK NHANH
         const IPA_GUIDES = {
-            "əʊ": { title: "Nguyên âm đôi /əʊ/ (Anh–Anh)", ex: "go /ɡəʊ/, no-brainer /ˈnəʊ breɪnə/, cold /kəʊld/", tip: "Bắt đầu bằng âm /ə/ trung tính ở giữa miệng rồi khép môi tròn nhẹ sang /ʊ/ (khác với /oʊ/ của Anh–Mỹ)." },
-            "eə": { title: "Nguyên âm đôi /eə/ (Anh–Anh)", ex: "fair /feə/, there /ðeə/, nowhere /ˈnəʊweə/", tip: "Đọc rõ âm /e/ rồi lướt nhẹ về /ə/, không cong lưỡi chữ r ở cuối." },
-            "ɪə": { title: "Nguyên âm đôi /ɪə/ (Anh–Anh)", ex: "here /hɪə/, near /nɪə/, real /rɪəl/", tip: "Lướt nhanh từ /ɪ/ ngắn sang /ə/ thả lỏng, không uốn lưỡi âm r." },
-            "θ": { title: "Phụ âm vô thanh /θ/", ex: "thanks /θæŋks/, something /ˈsʌmθɪŋ/, earth /ɜːθ/", tip: "Đặt nhẹ đầu lưỡi chạm mép răng cửa trên và thổi luồng hơi ra, dây thanh quản không rung." },
-            "ð": { title: "Phụ âm hữu thanh /ð/", ex: "this /ðɪs/, though /ðəʊ/, weather /ˈweðə/", tip: "Vị trí lưỡi giống /θ/ nhưng làm rung dây thanh quản tạo tiếng vo nhẹ." },
-            "ɜː": { title: "Nguyên âm dài /ɜː/ (Anh–Anh)", ex: "burn /bɜːn/, circle /ˈsɜːkl/, work /wɜːk/", tip: "Môi thả lỏng tự nhiên, lưỡi ở giữa khoang miệng, kéo dài hơi và không cong lưỡi chữ r." },
-            "ɒ": { title: "Nguyên âm ngắn /ɒ/ (Anh–Anh)", ex: "got /ɡɒt/, hot /hɒt/, shopping /ˈʃɒpɪŋ/", tip: "Mở hàm vừa phải, môi hơi tròn nhẹ và phát âm dứt khoát (đặc trưng của giọng UK)." }
+            "əʊ": { title: "Nguyên âm đôi /əʊ/ (Anh–Anh)", ex: "go /ɡəʊ/, no-brainer /ˈnəʊ breɪnə/, cold /kəʊld/", tip: "Bắt đầu bằng âm /ə/ trung tính rồi khép môi tròn nhẹ sang /ʊ/." },
+            "eə": { title: "Nguyên âm đôi /eə/ (Anh–Anh)", ex: "fair /feə/, there /ðeə/, nowhere /ˈnəʊweə/", tip: "Đọc rõ âm /e/ rồi lướt nhẹ về /ə/, không cong lưỡi chữ r." },
+            "ɪə": { title: "Nguyên âm đôi /ɪə/ (Anh–Anh)", ex: "here /hɪə/, near /nɪə/, real /rɪəl/", tip: "Lướt nhanh từ /ɪ/ ngắn sang /ə/ thả lỏng." },
+            "θ": { title: "Phụ âm vô thanh /θ/", ex: "thanks /θæŋks/, something /ˈsʌmθɪŋ/, earth /ɜːθ/", tip: "Đặt nhẹ đầu lưỡi chạm mép răng cửa trên và thổi hơi, không rung thanh quản." },
+            "ð": { title: "Phụ âm hữu thanh /ð/", ex: "this /ðɪs/, though /ðəʊ/, weather /ˈweðə/", tip: "Vị trí lưỡi giống /θ/ nhưng rung thanh quản tạo tiếng vo nhẹ." },
+            "ɜː": { title: "Nguyên âm dài /ɜː/ (Anh–Anh)", ex: "burn /bɜːn/, circle /ˈsɜːkl/, work /wɜːk/", tip: "Môi thả lỏng, lưỡi ở giữa khoang miệng, kéo dài hơi." },
+            "ɒ": { title: "Nguyên âm ngắn /ɒ/ (Anh–Anh)", ex: "got /ɡɒt/, hot /hɒt/, shopping /ˈʃɒpɪŋ/", tip: "Mở hàm vừa phải, môi hơi tròn nhẹ và phát âm dứt khoát." }
         };
 
         function xemIPAGuide(sym) {
@@ -1219,9 +1602,6 @@
             box.innerHTML = `<b>${g.title}</b> • <i>Ví dụ:</i> ${g.ex}<br>👅 <b>Mẹo đặt lưỡi:</b> ${g.tip}`;
         }
 
-        // ============================================================
-        // 2. TỪ ĐIỂN IPA ANH–ANH OFFLINE + API DỰ PHÒNG
-        // ============================================================
         const TU_DIEN_IPA_UK = {
             "i": "aɪ", "you": "juː", "we": "wiː", "they": "ðeɪ", "he": "hiː", "she": "ʃiː", "it": "ɪt",
             "me": "miː", "us": "ʌs", "them": "ðem", "my": "maɪ", "your": "jɔː", "our": "aʊə", "their": "ðeə",
@@ -1316,32 +1696,12 @@
             return "/" + arr.join(" ") + "/";
         }
 
-        // ============================================================
-        // 3. HỆ THỐNG ÂM THANH CHUẨN IPHONE (iOS Safari/Chrome) + AMBIENT
-        // ============================================================
         let giongDaChon = localStorage.getItem("luyenGo_voiceEngine_uk") || "neural_sonia";
-        let currentAudio = null, unlockedIOS = false, audioCtx = null;
-        let ambientTimer = null, ambientType = "off";
-
-        function ensureAudioCtx() {
-            const AC = window.AudioContext || window.webkitAudioContext;
-            if (!AC) return null;
-            if (!audioCtx) audioCtx = new AC();
-            if (audioCtx.state === "suspended") audioCtx.resume().catch(() => {});
-            return audioCtx;
-        }
+        let currentAudio = null, unlockedIOS = false;
 
         function unlockIOS() {
             if (unlockedIOS) return;
             unlockedIOS = true;
-            try {
-                const ctx = ensureAudioCtx();
-                if (ctx) {
-                    const buf = ctx.createBuffer(1, 1, 22050);
-                    const src = ctx.createBufferSource();
-                    src.buffer = buf; src.connect(ctx.destination); src.start(0);
-                }
-            } catch (e) {}
             if ('speechSynthesis' in window) {
                 try {
                     window.speechSynthesis.getVoices();
@@ -1354,53 +1714,6 @@
         document.addEventListener("pointerdown", unlockIOS, { passive: true });
         document.addEventListener("touchstart", unlockIOS, { passive: true });
         document.addEventListener("keydown", unlockIOS, { passive: true });
-
-        function batAmbient(type) {
-            unlockIOS();
-            ambientType = type;
-            document.querySelectorAll(".amb-btn").forEach(b => b.classList.remove("active"));
-            const el = document.getElementById("amb-" + type);
-            if (el) el.classList.add("active");
-            if (ambientTimer) { clearInterval(ambientTimer); ambientTimer = null; }
-            if (type === "off") return;
-
-            const ctx = ensureAudioCtx();
-            if (!ctx) return;
-
-            if (type === "rain" || type === "wind") {
-                const playBurst = () => {
-                    if (ambientType !== type) return;
-                    const len = ctx.sampleRate * 1.6;
-                    const buf = ctx.createBuffer(1, len, ctx.sampleRate);
-                    const data = buf.getChannelData(0);
-                    for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * 0.035;
-                    const src = ctx.createBufferSource();
-                    src.buffer = buf;
-                    const filter = ctx.createBiquadFilter();
-                    filter.type = type === "rain" ? "bandpass" : "lowpass";
-                    filter.frequency.value = type === "rain" ? 1400 : 320;
-                    src.connect(filter); filter.connect(ctx.destination);
-                    src.start();
-                };
-                playBurst();
-                ambientTimer = setInterval(playBurst, 1500);
-            }
-        }
-
-        function playKeyClickSound() {
-            if (ambientType !== "keys") return;
-            const ctx = ensureAudioCtx();
-            if (!ctx) return;
-            const osc = ctx.createOscillator();
-            const gain = ctx.createGain();
-            osc.type = "triangle";
-            osc.frequency.setValueAtTime(520, ctx.currentTime);
-            osc.frequency.exponentialRampToValueAtTime(140, ctx.currentTime + 0.03);
-            gain.gain.setValueAtTime(0.06, ctx.currentTime);
-            gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.03);
-            osc.connect(gain); gain.connect(ctx.destination);
-            osc.start(); osc.stop(ctx.currentTime + 0.035);
-        }
 
         function doiGiongDocUK(v) {
             unlockIOS(); giongDaChon = v;
@@ -1457,7 +1770,6 @@
         async function phatAm(txt, slow = false) {
             if (!txt) return;
             unlockIOS();
-            if (slow) setPetReaction("yawn", "😴");
             stopAudio();
             if (giongDaChon === "ios_native") { playIOS(txt.trim(), slow); return; }
             if (giongDaChon === "youdao_uk") { try { await playYoudaoUK(txt.trim(), slow); } catch (e) { playIOS(txt.trim(), slow); } return; }
@@ -1465,28 +1777,25 @@
             catch (e1) { try { await playYoudaoUK(txt.trim(), slow); } catch (e2) { playIOS(txt.trim(), slow); } }
         }
 
-        // ============================================================
-        // 4. GAMIFICATION, ĐẢO MỞ KHÓA, DAILY QUESTS & THÚ CƯNG BIỂU CẢM
-        // ============================================================
-        const PET_STAGES = [
-            { min: 0, max: 60, name: "Trứng ngôn ngữ", icon: "🥚", lvl: "Cấp 1/4: Trứng" },
-            { min: 60, max: 150, name: "Gà con lanh lợi", icon: "🐥", lvl: "Cấp 2/4: Gà con" },
-            { min: 150, max: 300, name: "Rồng lửa từ vựng", icon: "🐉", lvl: "Cấp 3/4: Rồng lửa" },
-            { min: 300, max: 999999, name: "Thần thú ngôn ngữ", icon: "🦄", lvl: "Cấp 4/4: Thần thú" }
+        const LEVEL_STAGES = [
+            { min: 0, max: 60, title: "🌱 Cấp 1/4: Khởi động" },
+            { min: 60, max: 150, title: "🌿 Cấp 2/4: Linh hoạt" },
+            { min: 150, max: 300, title: "⚡ Cấp 3/4: Thành thạo" },
+            { min: 300, max: 999999, title: "👑 Cấp 4/4: Chuyên gia" }
         ];
 
-        const ISLAND_ZONES = [
-            { id: "garden", icon: "🌺", name: "Khu Vườn Hoa Cỏ", req: "Mở sẵn từ đầu", check: a => true },
-            { id: "harbor", icon: "⚓", name: "Bến Cảng Giao Tiếp", req: "Đạt 45 XP", check: a => (a.xp || 0) >= 45 },
-            { id: "teahouse", icon: "🍵", name: "Quán Trà Slang", req: "Lưu 5 cụm vào sổ tay", check: a => (a.history || []).length >= 5 },
-            { id: "clocktower", icon: "🕰️", name: "Tháp Đồng Hồ Boss", req: "Thắng 1 lượt Boss", check: a => (a.bossWins || 0) >= 1 }
+        const TOPIC_ZONES = [
+            { id: "garden", icon: "🌐", name: "Vũ trụ 18 Thế giới", req: "Mở sẵn từ đầu", check: a => true, action: () => batDauVuTruVoHan() },
+            { id: "harbor", icon: "🎬", name: "Hội thoại nối tiếp", req: "Đạt 45 XP", check: a => (a.xp || 0) >= 45, action: () => batDauMicroScene() },
+            { id: "teahouse", icon: "♾️", name: "Kho Slang & Idioms", req: "Lưu 5 cụm vào sổ tay", check: a => (a.history || []).length >= 5, action: () => batDauVoHanSlang('all') },
+            { id: "clocktower", icon: "⚔️", name: "Đấu trường Boss 45s", req: "Thắng 1 lượt Boss", check: a => (a.bossWins || 0) >= 1, action: () => batDauBossBattle(1) }
         ];
 
         let vocabApp = {
             xp: 0, dayStreak: 1, lastActiveDate: new Date().toISOString().slice(0, 10),
             bossWins: 0, history: [], worldCounts: {},
             daily: { date: new Date().toISOString().slice(0, 10), slangCount: 0, bossCount: 0, worldsSet: [] },
-            prefs: { theme: "daylight", fontSize: "15px", compact: false, calm: false, pace: "balanced" }
+            prefs: { theme: "strawberry-milk", layout: "left", fontSize: "15px", compact: false, calm: false, pace: "balanced" }
         };
 
         function luuApp() { try { localStorage.setItem("vocabApp", JSON.stringify(vocabApp)); } catch (e) {} capNhatHUD(); }
@@ -1518,21 +1827,58 @@
 
         function apDungPrefs() {
             const p = vocabApp.prefs;
-            document.body.setAttribute("data-theme", p.theme || "daylight");
-            document.querySelectorAll(".theme-btn").forEach(b => b.classList.remove("active"));
-            const tb = document.getElementById("th-" + (p.theme || "daylight"));
-            if (tb) tb.classList.add("active");
+            const th = ALL_THEMES.some(x => x.id === p.theme) ? p.theme : "strawberry-milk";
+            const ly = ALL_LAYOUTS.some(x => x.id === p.layout) ? p.layout : "left";
+
+            document.body.setAttribute("data-theme", th);
+            document.body.setAttribute("data-layout", ly);
+            document.getElementById("sel-theme").value = th;
+            document.getElementById("sel-layout").value = ly;
 
             document.documentElement.style.setProperty("--base-font", p.fontSize || "15px");
             document.body.classList.toggle("compact-mode", !!p.compact);
             document.getElementById("chk-compact").checked = !!p.compact;
             document.getElementById("chk-calm-mode").checked = !!p.calm;
             document.getElementById("sel-pace").value = p.pace || "balanced";
+            renderStudioSwatches();
         }
 
         function doiTheme(t) { vocabApp.prefs.theme = t; apDungPrefs(); luuApp(); }
+        function doiBoCuc(l) { vocabApp.prefs.layout = l; apDungPrefs(); luuApp(); }
         function doiCoChu(sz) { vocabApp.prefs.fontSize = sz; apDungPrefs(); luuApp(); }
         function toggleCompact(v) { vocabApp.prefs.compact = v; apDungPrefs(); luuApp(); }
+
+        function ngauNhienGiaoDien() {
+            const randTh = ALL_THEMES[Math.floor(Math.random() * ALL_THEMES.length)].id;
+            const randLy = ALL_LAYOUTS[Math.floor(Math.random() * ALL_LAYOUTS.length)].id;
+            vocabApp.prefs.theme = randTh;
+            vocabApp.prefs.layout = randLy;
+            apDungPrefs();
+            luuApp();
+        }
+
+        function renderStudioSwatches() {
+            const curTh = vocabApp.prefs.theme || "strawberry-milk";
+            const curLy = vocabApp.prefs.layout || "left";
+            const sGrid = document.getElementById("modal-swatch-grid");
+            const lGrid = document.getElementById("modal-layout-grid");
+            if (sGrid) {
+                sGrid.innerHTML = ALL_THEMES.map(t => `
+                    <button class="swatch-btn ${t.id === curTh ? "active" : ""}" onclick="doiTheme('${t.id}')">
+                        <span class="swatch-dot" style="background:${t.dot};"></span>
+                        <span>${esc(t.label)}</span>
+                    </button>
+                `).join("");
+            }
+            if (lGrid) {
+                lGrid.innerHTML = ALL_LAYOUTS.map(l => `
+                    <button class="swatch-btn ${l.id === curLy ? "active" : ""}" onclick="doiBoCuc('${l.id}')">
+                        <span>${esc(l.label)}</span>
+                    </button>
+                `).join("");
+            }
+        }
+
         function toggleCalmMode(v) {
             vocabApp.prefs.calm = v; luuApp();
             document.getElementById("streak-text").style.display = v ? "none" : "inline-block";
@@ -1544,67 +1890,78 @@
             if (document.getElementById("hoc-khu-vuc").style.display === "block") renderCau();
         }
 
-        function setPetReaction(type, emoji) {
-            const wrap = document.getElementById("pet-stage-wrap");
-            const mood = document.getElementById("hud-pet-mood");
-            if (mood) mood.innerText = emoji;
-            if (wrap) {
-                wrap.classList.remove("bounce");
-                void wrap.offsetWidth;
-                wrap.classList.add("bounce");
-            }
-        }
-
         function congXP(n) {
             vocabApp.xp = (vocabApp.xp || 0) + n;
             vocabApp.lastActiveDate = new Date().toISOString().slice(0, 10);
             luuApp();
         }
 
-        function layPet() {
+        function layCapDo() {
             const xp = vocabApp.xp || 0;
-            for (let i = PET_STAGES.length - 1; i >= 0; i--) {
-                if (xp >= PET_STAGES[i].min) {
-                    const s = PET_STAGES[i];
-                    const pct = i === PET_STAGES.length - 1 ? 100 : Math.min(100, Math.round(((xp - s.min) / Math.max(1, s.max - s.min)) * 100));
+            for (let i = LEVEL_STAGES.length - 1; i >= 0; i--) {
+                if (xp >= LEVEL_STAGES[i].min) {
+                    const s = LEVEL_STAGES[i];
+                    const pct = i === LEVEL_STAGES.length - 1 ? 100 : Math.min(100, Math.round(((xp - s.min) / Math.max(1, s.max - s.min)) * 100));
                     return { ...s, pct, xp };
                 }
             }
-            return { ...PET_STAGES[0], pct: 0, xp: 0 };
+            return { ...LEVEL_STAGES[0], pct: 0, xp: 0 };
+        }
+
+        function kichHoatVungDat(id) {
+            const z = TOPIC_ZONES.find(x => x.id === id);
+            if (!z) return;
+            if (!z.check(vocabApp)) {
+                alert(`🔒 "${z.name}" chưa mở khóa. Điều kiện: ${z.req}.`);
+                return;
+            }
+            z.action();
         }
 
         function capNhatHUD() {
-            const p = layPet();
-            document.getElementById("hud-pet-icon").innerText = p.icon;
-            document.getElementById("hud-pet-name").innerText = p.name;
-            document.getElementById("hud-xp-text").innerText = `${p.xp} XP • ${p.lvl}`;
-            document.getElementById("hud-xp-bar").style.width = `${p.pct}%`;
-            document.getElementById("hud-pet-acc").innerText = chuoiDung >= 5 ? "👑" : (chuoiDung >= 3 ? "🧣" : "");
-
-            document.getElementById("hud-streak-days").innerText = `🔥 Chuỗi ngày: ${vocabApp.dayStreak || 1} ngày`;
+            const lv = layCapDo();
             const c = (vocabApp.history || []).length;
             const w = vocabApp.bossWins || 0;
-            document.getElementById("hud-badge-label").innerText = (w >= 2 || c >= 25) ? "🥇 Bậc thầy đảo Slang" : ((c >= 8 || w >= 1) ? "🥈 Thợ săn Idioms" : "🥉 Tân binh đảo nhỏ");
+            const badgeShort = (w >= 2 || c >= 25) ? "🥇 Bậc thầy" : ((c >= 8 || w >= 1) ? "🥈 Thợ săn Idioms" : "🥉 Tân binh");
+            const badgeFull = (w >= 2 || c >= 25) ? "🥇 Bậc thầy Slang & Idioms" : ((c >= 8 || w >= 1) ? "🥈 Thợ săn Idioms" : "🥉 Tân binh Slang & Idioms");
+            const layObj = ALL_LAYOUTS.find(x => x.id === (vocabApp.prefs.layout || "left")) || ALL_LAYOUTS[0];
+
+            document.getElementById("hud-lvl-title").innerText = lv.title;
+            document.getElementById("hud-xp-label").innerText = `${lv.xp} XP`;
+            document.getElementById("hud-xp-bar").style.width = `${lv.pct}%`;
+            document.getElementById("hud-streak-days").innerText = `🔥 ${vocabApp.dayStreak || 1} ngày`;
+            document.getElementById("hud-badge-label").innerText = badgeShort;
+
+            document.getElementById("hud-top-meta").innerText = `${c} từ đã lưu • ${layObj.label}`;
+            document.getElementById("hud-top-badge").innerText = badgeFull;
 
             document.getElementById("side-hist-cnt").innerText = c;
             document.getElementById("study-hist-cnt").innerText = c;
-            document.getElementById("home-summary-txt").innerText = `Đã lưu ${c} từ trong sổ tay • ${p.lvl} (${p.pct}%)`;
+            document.getElementById("home-summary-txt").innerText = `Đã lưu ${c} từ trong sổ tay • ${lv.xp} XP (${lv.title})`;
 
-            // Render Island Zones
+            const asideProg = document.getElementById("aside-progress-txt");
+            if (asideProg) asideProg.innerText = `${lv.xp} XP • ${c} từ đã lưu • ${vocabApp.dayStreak || 1} ngày`;
+            const asideRecent = document.getElementById("aside-recent-words");
+            if (asideRecent) {
+                const top5 = (vocabApp.history || []).slice(0, 5);
+                asideRecent.innerHTML = top5.length
+                    ? top5.map(x => `<div style="margin-bottom:6px; padding-bottom:6px; border-bottom:1px dashed var(--border);"><b>${esc(x.term || x.anh)}</b><br><span>${esc(x.viet)}</span></div>`).join("")
+                    : "Chưa có từ nào trong sổ tay.";
+            }
+
             let unlockedCnt = 0;
-            document.getElementById("island-zones-grid").innerHTML = ISLAND_ZONES.map(z => {
+            document.getElementById("zones-grid").innerHTML = TOPIC_ZONES.map(z => {
                 const ok = z.check(vocabApp);
                 if (ok) unlockedCnt++;
                 return `
-                    <div class="zone-card ${ok ? "unlocked" : "locked"}">
-                        <div class="zone-title"><span>${z.icon} ${z.name}</span><span>${ok ? "✨" : "🔒"}</span></div>
-                        <div class="zone-desc">${ok ? "Đã mở khóa & sáng đèn trên đảo!" : "Điều kiện: " + z.req}</div>
-                    </div>
+                    <button class="zone-card ${ok ? "unlocked" : "locked"}" onclick="kichHoatVungDat('${z.id}')">
+                        <div class="zone-title"><span>${z.icon} ${z.name}</span><span>${ok ? "▶" : "🔒"}</span></div>
+                        <div class="zone-desc">${ok ? "Bấm để vào luyện ngay" : "Điều kiện: " + z.req}</div>
+                    </button>
                 `;
             }).join("");
-            document.getElementById("island-progress-pill").innerText = `${unlockedCnt} / 4 vùng đất đã sáng đèn`;
+            document.getElementById("zones-progress-pill").innerText = `${unlockedCnt} / 4 vùng đất đã mở`;
 
-            // Render Daily Quests
             const d = vocabApp.daily;
             const quests = [
                 { title: "🔥 Luyện 5 câu Slang / Giao tiếp", cur: Math.min(5, d.slangCount || 0), max: 5 },
@@ -1624,7 +1981,6 @@
                 `;
             }).join("");
 
-            // Render 18 Worlds with Blooming Flowers
             document.getElementById("worlds-grid").innerHTML = THE_GIOI_18.map(w => {
                 const cnt = (vocabApp.worldCounts || {})[w.id] || 0;
                 const bloomed = cnt >= 3;
@@ -1638,24 +1994,43 @@
         }
 
         // ============================================================
-        // 5. BOSS ARENA 45s (BOSS FORGE)
+        // BOSS ARENA 45s
         // ============================================================
         let bossLevel = 1, bossMaxHp = 100, bossHp = 100, playerHp = 100, bossTimer = null, bossLeft = 45.0, bossTarget = null, bossBusy = false;
+        let recentBossKeys = [];
 
         function layKhoBoss() {
             const slang = [...KICH_BAN_SLANG_IDIOMS.office.items, ...KICH_BAN_SLANG_IDIOMS.hangout.items, ...KICH_BAN_SLANG_IDIOMS.shopping.items];
-            const learned = (vocabApp.history || []).filter(x => x.term && x.viet && x.kind !== "18 thế giới").map(x => ({ term: x.term, kind: x.kind || "cụm từ", meaningVi: x.viet }));
-            return learned.length >= 3 ? [...learned, ...slang] : slang;
+            const worldSamples = [];
+            for (let id = 1; id <= 18; id++) {
+                const sample = sinhCauTheGioi(id);
+                worldSamples.push({
+                    term: sample.anh,
+                    kind: BO_SINH_CAU[id].ten,
+                    meaningVi: sample.viet,
+                    isSentence: true
+                });
+            }
+            const learned = (vocabApp.history || [])
+                .filter(x => x.viet && x.anh)
+                .map(x => ({
+                    term: x.term || x.anh,
+                    kind: x.kind || "Sổ tay",
+                    meaningVi: x.viet,
+                    isSentence: !x.term
+                }));
+            return [...slang, ...worldSamples, ...learned];
         }
 
         function batDauBossBattle(nextLv = 1) {
             unlockIOS();
             clearInterval(bossTimer); bossTimer = null; bossBusy = false;
+            recentBossKeys = [];
             bossLevel = nextLv;
-            bossMaxHp = 100 + (bossLevel - 1) * 30;
+            bossMaxHp = 100 + (bossLevel - 1) * 35;
             bossHp = bossMaxHp;
             playerHp = 100;
-            const bossNames = ["👹 Boss Idioms & Slang", "🐉 Rồng Phản Xạ Cụm Từ", "🧙‍♂️ Phù Thủy Vũ Trụ Từ Vựng", "👑 Chúa Tể Vô Hạn"];
+            const bossNames = ["👹 Boss Idioms & Slang", "🐉 Rồng 18 Thế Giới", "🧙‍♂️ Phù Thủy Sắc Thái", "👑 Chúa Tể Vô Hạn"];
             document.getElementById("boss-title-label").innerText = `⚔️ BOSS FORGE — CẤP ${bossLevel} (45 GIÂY / LƯỢT)`;
             document.getElementById("boss-name-tag").innerText = bossNames[(bossLevel - 1) % bossNames.length];
             capNhatHP();
@@ -1684,10 +2059,9 @@
                 vocabApp.bossWins = (vocabApp.bossWins || 0) + 1;
                 vocabApp.daily.bossCount = (vocabApp.daily.bossCount || 0) + 1;
                 congXP(45 + bossLevel * 10);
-                setPetReaction("win", "🥳");
                 qBox.innerHTML = `🎉 HẠ GỤC BOSS CẤP ${bossLevel}! Nhận +${45 + bossLevel * 10} XP!`;
                 oBox.innerHTML = `
-                    <button class="boss-opt" onclick="batDauBossBattle(${bossLevel + 1})">🔥 Đấu tiếp Boss Cấp ${bossLevel + 1} (Vô hạn)</button>
+                    <button class="boss-opt" onclick="batDauBossBattle(${bossLevel + 1})">🔥 Đấu tiếp Boss Cấp ${bossLevel + 1}</button>
                     <button class="boss-opt" onclick="thoatBossBattle()">🌿 Về học tiếp</button>
                 `;
                 document.getElementById("boss-timer").innerText = "🏆 CHIẾN THẮNG";
@@ -1704,20 +2078,26 @@
             }
 
             const pool = layKhoBoss();
-            const target = pool[Math.floor(Math.random() * pool.length)];
+            let candidates = pool.filter(x => !recentBossKeys.includes(x.term));
+            if (candidates.length < 4) candidates = pool;
+            const target = candidates[Math.floor(Math.random() * candidates.length)];
+            recentBossKeys.push(target.term);
+            if (recentBossKeys.length > 8) recentBossKeys.shift();
+
             bossTarget = target;
-            const askMeaning = Math.random() < 0.5;
+            const askMeaning = target.isSentence ? false : (Math.random() < 0.5);
             qBox.innerText = askMeaning
                 ? `Cụm "${target.term}" (${target.kind}) có nghĩa là gì?`
-                : `Cụm tiếng Anh nào diễn tả: "${target.meaningVi}"?`;
+                : `Cách diễn đạt tiếng Anh nào ứng với: "${target.meaningVi}"?`;
 
             const others = pool.filter(x => x.term !== target.term);
             shuffle(others);
-            const opts = [target, ...others.slice(0, 3)];
+            const distractors = others.slice(0, 3);
+            const opts = [target, ...distractors];
             shuffle(opts);
 
             oBox.innerHTML = opts.map((o, i) => {
-                const txt = askMeaning ? o.meaningVi : `${o.term} (${o.kind})`;
+                const txt = askMeaning ? o.meaningVi : o.term;
                 return `<button class="boss-opt" onclick="chonBoss(${o.term === target.term}, this)">${i + 1}. ${esc(txt)}</button>`;
             }).join("");
 
@@ -1759,11 +2139,11 @@
         }
 
         // ============================================================
-        // 6. LUỒNG HỌC CHÍNH & 4 CHẾ ĐỘ LUYỆN TẬP
+        // LUỒNG HỌC CHÍNH
         // ============================================================
         let danhSach = [], tenBaiHoc = "", cauHienTai = 0, dapAnChuan = "";
         let cheDoXem = "de", kieuCauHienTai = "", cheDoVoHan = false, heThongVoHan = "worlds";
-        let chuDeDong = "", stageSel = 0, chuoiDung = 0, dangChoEnter = false, lichSuPhien = [], startSentenceTime = Date.now();
+        let chuDeDong = "", stageSel = 0, chuoiDung = 0, dangChoEnter = false, lichSuPhien = [];
 
         function setNavActive(id) {
             document.querySelectorAll(".nav-item").forEach(n => n.classList.remove("active"));
@@ -1774,7 +2154,7 @@
         function veTrangChu() {
             stopAudio();
             document.getElementById("hoc-khu-vuc").style.display = "none";
-            document.getElementById("nhap-du-lieu").style.display = "block";
+            document.getElementById("nhap-du-lieu").style.display = "";
             setNavActive("nav-home");
             capNhatHUD();
         }
@@ -1800,20 +2180,20 @@
             capNhatModeUI(); moKhuHoc(); loadCau(false, true);
         }
 
+        function layPoolSlang(sub) {
+            if (sub === "office") return KICH_BAN_SLANG_IDIOMS.office.items;
+            if (sub === "hangout_shopping") return [...KICH_BAN_SLANG_IDIOMS.hangout.items, ...KICH_BAN_SLANG_IDIOMS.shopping.items];
+            return [...KICH_BAN_SLANG_IDIOMS.office.items, ...KICH_BAN_SLANG_IDIOMS.hangout.items, ...KICH_BAN_SLANG_IDIOMS.shopping.items];
+        }
+
         function batDauSpotNuance() {
             unlockIOS();
-            cheDoVoHan = false; lichSuPhien = []; tenBaiHoc = "🎯 Thử thách Sửa lỗi Sắc thái (Spot the Nuance)";
+            cheDoVoHan = false; lichSuPhien = []; tenBaiHoc = "🎯 Luyện Sửa lỗi Sắc thái";
             danhSach = layPoolSlang("all").map(x => ({ ...x, ipa: "" }));
             shuffle(danhSach);
             cauHienTai = 0; chuoiDung = 0; cheDoXem = "nuance";
             setNavActive("nav-nuance");
             capNhatModeUI(); moKhuHoc(); loadCau(false, true);
-        }
-
-        function layPoolSlang(sub) {
-            if (sub === "office") return KICH_BAN_SLANG_IDIOMS.office.items;
-            if (sub === "hangout_shopping") return [...KICH_BAN_SLANG_IDIOMS.hangout.items, ...KICH_BAN_SLANG_IDIOMS.shopping.items];
-            return [...KICH_BAN_SLANG_IDIOMS.office.items, ...KICH_BAN_SLANG_IDIOMS.hangout.items, ...KICH_BAN_SLANG_IDIOMS.shopping.items];
         }
 
         function sinhCauSlang(sub) {
@@ -1838,9 +2218,9 @@
         function batDauVoHanSlang(sub) {
             unlockIOS();
             cheDoVoHan = true;
-            heThongVoHan = sub === "office" ? "slang_office" : (sub === "hangout_shopping" ? "slang_fun" : "slang_all");
+            heThongVoHan = "slang_all";
             lichSuPhien = [];
-            tenBaiHoc = sub === "office" ? "♾️ Vô hạn Công sở" : (sub === "hangout_shopping" ? "♾️ Vô hạn Bạn bè & Sale" : "♾️ Vô hạn Slang & Idioms");
+            tenBaiHoc = "♾️ Slang & Idioms Vô hạn";
             danhSach = [sinhCauSlang(sub)];
             cauHienTai = 0; chuoiDung = 0; cheDoXem = "de";
             capNhatModeUI(); moKhuHoc(); loadCau(false, true);
@@ -1852,10 +2232,11 @@
             const w = THE_GIOI_18[Math.floor(Math.random() * THE_GIOI_18.length)];
             return {
                 ...pick,
-                viet: `Ở chủ đề "${topic}" (${w.name}), mình có thể dùng "${pick.term}" (${pick.meaningVi.toLowerCase()}).`,
-                anh: `When talking about ${topic}, I'd use ${pick.term} naturally`,
+                viet: `Khi nói về "${topic}", mình dùng "${pick.term}" để diễn đạt ý: ${pick.meaningVi.toLowerCase()}`,
+                anh: `When talking about ${topic}, I'd say ${pick.term} to mean ${pick.meaningVi.toLowerCase().replace(/\.$/, "")}`,
                 ipa: "",
-                tip: `<b>Chủ đề ngoại tuyến "${esc(topic)}":</b> <code>${pick.term}</code> (${pick.kind}) — ${pick.meaningVi}`
+                cue: `Gắn cụm "${pick.term}" vào ngữ cảnh "${topic}" (${w.name}).`,
+                tip: `<b>Chủ đề "${esc(topic)}":</b> Dùng <code>${pick.term}</code> (${pick.kind}) — ${pick.meaningVi}`
             };
         }
 
@@ -1863,7 +2244,7 @@
             unlockIOS();
             chuDeDong = document.getElementById("o-chu-de-dong").value.trim() || "giao tiếp đời sống";
             cheDoVoHan = true; heThongVoHan = "topic"; lichSuPhien = [];
-            tenBaiHoc = `♾️ Chủ đề: ${chuDeDong}`;
+            tenBaiHoc = `🧩 Chủ đề: ${chuDeDong}`;
             danhSach = [sinhCauChuDe(chuDeDong)];
             cauHienTai = 0; chuoiDung = 0; cheDoXem = "de";
             capNhatModeUI(); moKhuHoc(); loadCau(false, true);
@@ -1926,7 +2307,7 @@
 
         function doiCheDo(m) {
             unlockIOS();
-            if (cheDoXem === m || dangChoEnter) return;
+            if (dangChoEnter) return;
             cheDoXem = m; capNhatModeUI(); renderCau();
             const inp = document.getElementById("o-nhap");
             if (inp.style.display !== "none") { inp.value = ""; inp.className = ""; inp.focus(); }
@@ -1944,15 +2325,23 @@
             b.style.display = b.style.display === "block" ? "none" : "block";
         }
 
+        function layItemCoNuance(item) {
+            if (item.nuanceBad) return item;
+            const pool = layPoolSlang("all");
+            return pool[Math.floor(Math.random() * pool.length)];
+        }
+
         function renderChoiceMode(item) {
             const cZone = document.getElementById("choice-zone");
+            const nExplain = document.getElementById("nuance-explain");
             const inp = document.getElementById("o-nhap");
             cZone.style.display = "block";
+            nExplain.style.display = "none";
             inp.style.display = "none";
             const pool = layPoolSlang("all");
 
             if (cheDoXem === "reverse") {
-                document.getElementById("nhan-kieu-bai").innerText = "🔄 ĐẢO NGƯỢC GÓC NHÌN: NGHE / IPA → CHỌN NGHĨA VIỆT";
+                document.getElementById("nhan-kieu-bai").innerText = "🔄 NGHE / IPA → CHỌN NGHĨA VIỆT";
                 document.getElementById("cau-hoi").innerHTML = `<span style="color:var(--accent-sky);">🔊 Nghe câu UK & đọc IPA bên dưới, chọn nghĩa Việt sát sắc thái:</span>`;
                 document.getElementById("goi-y-box").style.display = "none";
                 const others = pool.filter(x => x.viet !== item.viet);
@@ -1960,30 +2349,44 @@
                 const opts = [item.viet, ...others.slice(0, 3).map(o => o.viet)];
                 shuffle(opts);
                 cZone.innerHTML = `<div class="choice-grid">${opts.map(opt => `
-                    <button class="choice-btn" onclick="chonDapAnTracNghiem(${opt === item.viet}, this)">🇻🇳 ${esc(opt)}</button>
+                    <button class="choice-btn" onclick="chonDapAnTracNghiem(${opt === item.viet}, this, '')">🇻🇳 ${esc(opt)}</button>
                 `).join("")}</div>`;
             } else {
-                document.getElementById("nhan-kieu-bai").innerText = "🎯 SPOT THE NUANCE: CHỌN CÂU TỰ NHIÊN & ĐÚNG SẮC THÁI";
-                const bad = item.nuanceBad || `Using "${item.term || 'this phrase'}" in the wrong context.`;
-                document.getElementById("cau-hoi").innerHTML = `<div style="font-size:15px; color:#dc2626;">⚠️ Câu lệch sắc thái: <i>"${esc(bad)}"</i></div><div style="margin-top:6px;">Chọn cách diễn đạt tự nhiên nhất:</div>`;
+                const nItem = layItemCoNuance(item);
+                dapAnChuan = nItem.anh;
+                document.getElementById("nhan-kieu-bai").innerText = `🎯 SỬA LỖI SẮC THÁI • ${nItem.term.toUpperCase()}`;
+                document.getElementById("cau-hoi").innerHTML = `
+                    <div style="font-size:15px; color:#dc2626;">⚠️ Câu lệch sắc thái: <i>"${esc(nItem.nuanceBad)}"</i></div>
+                    <div style="margin-top:6px;">Chọn câu dùng <b>${esc(nItem.term)}</b> đúng sắc thái:</div>
+                `;
                 document.getElementById("goi-y-box").style.display = "none";
-                const others = pool.filter(x => x.anh !== item.anh);
+                const others = pool.filter(x => x.anh !== nItem.anh);
                 shuffle(others);
-                const opts = [item.anh, bad, ...others.slice(0, 2).map(o => o.anh)];
+                const opts = [nItem.anh, ...others.slice(0, 3).map(o => o.anh)];
                 shuffle(opts);
                 cZone.innerHTML = `<div class="choice-grid">${opts.map(opt => `
-                    <button class="choice-btn" onclick="chonDapAnTracNghiem(${opt === item.anh}, this)">🇬🇧 ${esc(opt)}</button>
+                    <button class="choice-btn" onclick="chonDapAnTracNghiem(${opt === nItem.anh}, this, ${JSON.stringify(nItem.nuanceWhy)})">🇬🇧 ${esc(opt)}</button>
                 `).join("")}</div>`;
             }
         }
 
-        function chonDapAnTracNghiem(ok, btn) {
+        function chonDapAnTracNghiem(ok, btn, why) {
             if (dangChoEnter) return;
             if (ok) {
                 btn.classList.add("ok");
+                if (why) {
+                    const ex = document.getElementById("nuance-explain");
+                    ex.style.display = "block";
+                    ex.innerHTML = `💡 <b>Giải thích sắc thái:</b> ${esc(why)}`;
+                }
                 xongCau();
             } else {
                 btn.classList.add("bad");
+                if (why) {
+                    const ex = document.getElementById("nuance-explain");
+                    ex.style.display = "block";
+                    ex.innerHTML = `⚠️ <b>Gợi ý sửa lỗi:</b> ${esc(why)}`;
+                }
                 if (!vocabApp.prefs.calm) {
                     chuoiDung = 0;
                     document.getElementById("streak-text").innerText = "🔥 Chuỗi đúng: 0";
@@ -2002,7 +2405,10 @@
             const rev = document.getElementById("cue-reveal-box");
             const inp = document.getElementById("o-nhap");
             const cZone = document.getElementById("choice-zone");
+            const nExplain = document.getElementById("nuance-explain");
             const pace = vocabApp.prefs.pace || "balanced";
+
+            nExplain.style.display = "none";
 
             if (item.kind) { kBadge.style.display = "inline-block"; kBadge.innerText = `${item.kind.toUpperCase()}${item.term ? " • " + item.term : ""}`; }
             else kBadge.style.display = "none";
@@ -2010,7 +2416,7 @@
             if (item.tone) { tBadge.style.display = "inline-block"; tBadge.innerText = item.tone; }
             else tBadge.style.display = "none";
 
-            document.getElementById("tip-main-text").innerHTML = pace === "fast" ? "⚡ <b>Nhịp thử thách:</b> Bấm <i>Hồ sơ & Gợi nhớ</i> nếu cần trợ giúp." : (item.tip || "<b>Mẹo đảo nhỏ:</b> Gắn từ với tình huống quen thuộc.");
+            document.getElementById("tip-main-text").innerHTML = pace === "fast" ? "⚡ <b>Nhịp thử thách:</b> Bấm <i>Hồ sơ & Gợi nhớ</i> nếu cần trợ giúp." : (item.tip || "<b>Mẹo ghi nhớ:</b> Gắn từ với tình huống quen thuộc.");
 
             rev.style.display = pace === "gentle" ? "block" : "none";
             rev.innerHTML = `
@@ -2041,7 +2447,7 @@
             inp.style.display = "block";
 
             if (cheDoXem === "mau") {
-                nEl.innerText = "⚡ CHẾ ĐỘ: NHÌN MẪU & GÕ QUEN TAY";
+                nEl.innerText = "⚡ NHÌN MẪU & GÕ QUEN TAY";
                 cEl.innerText = item.viet;
                 gBox.style.display = "block";
                 gBox.innerHTML = `<div style="color:var(--accent-green); font-weight:800;">${esc(dapAnChuan)}</div>`;
@@ -2050,12 +2456,12 @@
             }
 
             if (kieuCauHienTai === "viet") {
-                nEl.innerText = "💡 THỬ THÁCH: NGHĨA TIẾNG VIỆT → TIẾNG ANH";
+                nEl.innerText = "💡 NGHĨA TIẾNG VIỆT → TIẾNG ANH";
                 cEl.innerText = item.viet;
                 gBox.style.display = "none";
                 inp.placeholder = "Gõ câu tiếng Anh tương ứng...";
             } else {
-                nEl.innerText = "🗣️ THỬ THÁCH: PHIÊN ÂM IPA UK → TIẾNG ANH";
+                nEl.innerText = "🗣️ PHIÊN ÂM IPA UK → TIẾNG ANH";
                 gBox.style.display = pace === "fast" ? "none" : "block";
                 gBox.innerHTML = `<span style="font-size:14.5px; color:var(--muted);">🇻🇳 Gợi ý: <b>${esc(item.viet)}</b></span>`;
                 cEl.innerHTML = item.ipa ? `<span style="color:#5b21b6;">${item.ipa}</span>` : "Đang tạo phiên âm IPA Anh–Anh...";
@@ -2069,15 +2475,12 @@
             if (dangChoEnter) return;
             dangChoEnter = true;
             const item = danhSach[cauHienTai];
-            const elapsedSec = (Date.now() - startSentenceTime) / 1000;
 
             if (!vocabApp.prefs.calm) {
                 chuoiDung++;
                 document.getElementById("streak-text").innerText = "🔥 Chuỗi đúng: " + chuoiDung;
             }
-            setPetReaction("happy", elapsedSec < 8 ? "🤩" : "😊");
 
-            // Cập nhật Daily Quests & World Blooms
             vocabApp.daily.slangCount = (vocabApp.daily.slangCount || 0) + 1;
             if (item.worldId) {
                 vocabApp.worldCounts[item.worldId] = (vocabApp.worldCounts[item.worldId] || 0) + 1;
@@ -2091,9 +2494,9 @@
             item.ipa = ipaFull;
             document.getElementById("ipa-fixed-text").innerText = ipaFull;
 
-            vocabApp.history = (vocabApp.history || []).filter(x => x.anh.toLowerCase() !== item.anh.toLowerCase());
+            vocabApp.history = (vocabApp.history || []).filter(x => x.anh.toLowerCase() !== dapAnChuan.toLowerCase());
             vocabApp.history.unshift({
-                viet: item.viet, anh: item.anh, term: item.term || "", kind: item.kind || "",
+                viet: item.viet, anh: dapAnChuan, term: item.term || "", kind: item.kind || "",
                 ipa: ipaFull, chuDe: tenBaiHoc,
                 thoiGian: new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })
             });
@@ -2135,15 +2538,12 @@
 
         function sinhVoHan() {
             if (heThongVoHan === "slang_all") return sinhCauSlang("all");
-            if (heThongVoHan === "slang_office") return sinhCauSlang("office");
-            if (heThongVoHan === "slang_fun") return sinhCauSlang("hangout_shopping");
             if (heThongVoHan === "topic") return sinhCauChuDe(chuDeDong);
             return sinhCauTheGioi(stageSel);
         }
 
         function loadCau(giuKieu = false, autoPlay = true) {
             dangChoEnter = false;
-            startSentenceTime = Date.now();
             document.getElementById("banner-enter").style.display = "none";
             document.getElementById("box-cau-hoi").classList.remove("done");
             document.getElementById("o-nhap").readOnly = false;
@@ -2180,7 +2580,6 @@
         function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } }
         function esc(s) { return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 
-        // MODALS
         function moModalLichSu() { document.getElementById("o-tim-lich-su").value = ""; renderLichSu(); document.getElementById("modal-lich-su").style.display = "block"; }
         function dongModalLichSu() { document.getElementById("modal-lich-su").style.display = "none"; }
         function xoaLichSu() { if (!vocabApp.history.length) return; if (confirm("Xóa toàn bộ lịch sử từ đã học?")) { vocabApp.history = []; luuApp(); renderLichSu(); } }
@@ -2205,16 +2604,15 @@
         }
 
         function moModalXepHang() {
-            const p = layPet();
             const rows = [
-                { name: "Minh Anh (UK)", xp: 340, icon: "🦄", streak: 9 },
-                { name: "Quang Huy", xp: 205, icon: "🐉", streak: 6 },
-                { name: "Lan Phương", xp: 110, icon: "🐥", streak: 4 },
-                { name: "✨ Bạn", xp: vocabApp.xp || 0, icon: p.icon, streak: vocabApp.dayStreak || 1, me: true }
+                { name: "Minh Anh (UK)", xp: 340, streak: 9 },
+                { name: "Quang Huy", xp: 205, streak: 6 },
+                { name: "Lan Phương", xp: 110, streak: 4 },
+                { name: "✨ Bạn", xp: vocabApp.xp || 0, streak: vocabApp.dayStreak || 1, me: true }
             ].sort((a, b) => b.xp - a.xp);
             document.getElementById("leaderboard-content").innerHTML = rows.map((r, i) => `
                 <div class="lb-row ${r.me ? "lb-me" : ""}">
-                    <div>#${i + 1} ${r.icon} ${esc(r.name)} <span style="font-size:12px; color:var(--muted);">• 🔥 ${r.streak} ngày</span></div>
+                    <div>#${i + 1} ${esc(r.name)} <span style="font-size:12px; color:var(--muted);">• 🔥 ${r.streak} ngày</span></div>
                     <div style="color:var(--accent-sky);">${r.xp} XP</div>
                 </div>
             `).join("");
@@ -2222,7 +2620,7 @@
         }
         function dongModalXepHang() { document.getElementById("modal-xep-hang").style.display = "none"; }
 
-        function moModalCongCu() { document.getElementById("modal-cong-cu").style.display = "block"; }
+        function moModalCongCu() { renderStudioSwatches(); document.getElementById("modal-cong-cu").style.display = "block"; }
         function dongModalCongCu() { document.getElementById("modal-cong-cu").style.display = "none"; }
         function xuatDuLieu() {
             const box = document.getElementById("backup-box");
@@ -2249,7 +2647,6 @@
         });
 
         document.getElementById("o-nhap").addEventListener("input", function() {
-            playKeyClickSound();
             if (dangChoEnter) return;
             const target = normCmp(dapAnChuan).trim();
             const typed = normCmp(this.value);
