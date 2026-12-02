@@ -3,693 +3,269 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Lexicon Lab Studio — 23 Giao Diện Màu & 13 Bố Cục Sáng Tạo</title>
+    <title>Lexicon Lab — Vô Hạn, Đa Phiên & Ôn Từ Đơn</title>
     <style>
         :root {
-            --sidebar-bg: #5a6d56;
-            --sidebar-card: #6b7f66;
-            --page-bg: #f6f2e9;
-            --page-grad: #e7efe2;
-            --card-bg: #fffdf8;
-            --sub-card: #faf7f0;
-            --ink: #3e3a32;
-            --title-ink: #364532;
-            --muted: #7c7467;
-            --accent-green: #6d8b5e;
-            --accent-leaf: #e8f0e2;
-            --accent-amber: #d99b26;
-            --accent-amber-soft: #fdf4df;
-            --accent-sky: #4e89a8;
-            --border: #e6decb;
-            --shadow: 0 6px 18px rgba(84, 74, 54, 0.08);
-            --radius: 18px;
             --base-font: 15px;
+            --bg: #fff5f7;
+            --card-bg: #ffffff;
+            --sub-card: #fff0f4;
+            --ink: #2b1d24;
+            --title-ink: #881337;
+            --muted: #7c5866;
+            --border: #f3c6d2;
+            --accent-green: #e11d48;
+            --accent-leaf: #ffe4e6;
+            --accent-sky: #db2777;
+            --accent-amber: #be123c;
+            --accent-amber-soft: #fff1f2;
+            --radius: 18px;
+            --shadow: 0 8px 24px rgba(136, 19, 55, 0.08);
         }
 
-        /* ================= 5 MÀU GỐC ================= */
-        body[data-theme="midnight"] {
-            --sidebar-bg: #171c2c; --sidebar-card: #222940;
-            --page-bg: #121624; --page-grad: #1c2237;
-            --card-bg: #1d2336; --sub-card: #252c44;
-            --ink: #ece8dd; --title-ink: #ffd166; --muted: #a6aec4;
-            --accent-green: #eab308; --accent-leaf: #2d3552;
-            --accent-amber: #f59e0b; --accent-amber-soft: #332b1e;
-            --accent-sky: #38bdf8; --border: #313a58;
-            --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-        }
-        body[data-theme="sakura"] {
-            --sidebar-bg: #8c5a6c; --sidebar-card: #9e6b7d;
-            --page-bg: #fbf4f6; --page-grad: #f4e3e8;
-            --card-bg: #ffffff; --sub-card: #fdf7f9;
-            --ink: #47333b; --title-ink: #7a3e54; --muted: #8c6d78;
-            --accent-green: #c06c84; --accent-leaf: #fae8ee;
-            --accent-amber: #d97757; --accent-amber-soft: #fdf0eb;
-            --accent-sky: #6c8ebf; --border: #edd5de;
-            --shadow: 0 6px 18px rgba(140, 90, 108, 0.09);
-        }
-        body[data-theme="ocean"] {
-            --sidebar-bg: #1b4965; --sidebar-card: #255c7d;
-            --page-bg: #eef7fa; --page-grad: #d8eef5;
-            --card-bg: #ffffff; --sub-card: #f2f9fc;
-            --ink: #1e3542; --title-ink: #143d59; --muted: #5c7c8e;
-            --accent-green: #0e7c86; --accent-leaf: #dff2f3;
-            --accent-amber: #e07a38; --accent-amber-soft: #fff0e5;
-            --accent-sky: #2b7bba; --border: #cce2eb;
-            --shadow: 0 6px 20px rgba(27, 73, 101, 0.09);
-        }
-        body[data-theme="sunset"] {
-            --sidebar-bg: #5c374c; --sidebar-card: #73445e;
-            --page-bg: #fdf3ed; --page-grad: #fae2d6;
-            --card-bg: #fffcfb; --sub-card: #fcf3ee;
-            --ink: #3c2732; --title-ink: #6e2d48; --muted: #84626e;
-            --accent-green: #d96b43; --accent-leaf: #fde8df;
-            --accent-amber: #b45309; --accent-amber-soft: #fef3c7;
-            --accent-sky: #7c5896; --border: #f0d3c7;
-            --shadow: 0 6px 20px rgba(92, 55, 76, 0.1);
-        }
-
-        /* ================= 8 MÀU NGỌT NGÀO & TƯƠI MÁT ================= */
-        body[data-theme="strawberry-milk"] {
-            --sidebar-bg: #e15b7c; --sidebar-card: #ec7290;
-            --page-bg: #fff0f5; --page-grad: #ffe0eb;
-            --card-bg: #ffffff; --sub-card: #fff6f9;
-            --ink: #4a2532; --title-ink: #be123c; --muted: #966575;
-            --accent-green: #f43f5e; --accent-leaf: #ffe4e6;
-            --accent-amber: #16a34a; --accent-amber-soft: #dcfce7;
-            --accent-sky: #ec4899; --border: #fecdd3;
-            --shadow: 0 6px 20px rgba(244, 63, 94, 0.1);
-        }
-        body[data-theme="peach-sorbet"] {
-            --sidebar-bg: #e87a5d; --sidebar-card: #f08e73;
-            --page-bg: #fff4ed; --page-grad: #ffe6d5;
-            --card-bg: #fffdfb; --sub-card: #fff7f2;
-            --ink: #4a2e22; --title-ink: #c2410c; --muted: #946b5a;
-            --accent-green: #fb7185; --accent-leaf: #ffe4e6;
-            --accent-amber: #d97706; --accent-amber-soft: #fef3c7;
-            --accent-sky: #f97316; --border: #fed7aa;
-            --shadow: 0 6px 20px rgba(251, 113, 133, 0.1);
-        }
-        body[data-theme="blueberry-cream"] {
-            --sidebar-bg: #4f7cac; --sidebar-card: #638ec0;
-            --page-bg: #eff6ff; --page-grad: #dbeafe;
-            --card-bg: #ffffff; --sub-card: #f5f9ff;
-            --ink: #1e3a5f; --title-ink: #1d4ed8; --muted: #647c9c;
-            --accent-green: #3b82f6; --accent-leaf: #dbeafe;
-            --accent-amber: #8b5cf6; --accent-amber-soft: #ede9fe;
-            --accent-sky: #0284c7; --border: #bfdbfe;
-            --shadow: 0 6px 20px rgba(59, 130, 246, 0.1);
-        }
-        body[data-theme="watermelon-pop"] {
-            --sidebar-bg: #158062; --sidebar-card: #1d9674;
-            --page-bg: #ecfdf5; --page-grad: #d1fae5;
-            --card-bg: #ffffff; --sub-card: #f3fcf8;
-            --ink: #1b3b32; --title-ink: #065f46; --muted: #588074;
-            --accent-green: #ff4d6d; --accent-leaf: #ffe5ec;
-            --accent-amber: #059669; --accent-amber-soft: #d1fae5;
-            --accent-sky: #10b981; --border: #a7f3d0;
-            --shadow: 0 6px 20px rgba(16, 185, 129, 0.11);
-        }
-        body[data-theme="mango-fizz"] {
-            --sidebar-bg: #d97706; --sidebar-card: #e68a1e;
-            --page-bg: #fefce8; --page-grad: #fef08a;
-            --card-bg: #ffffff; --sub-card: #fefdf2;
-            --ink: #422d0b; --title-ink: #a16207; --muted: #8a7243;
-            --accent-green: #eab308; --accent-leaf: #fef9c3;
-            --accent-amber: #ea580c; --accent-amber-soft: #ffedd5;
-            --accent-sky: #f59e0b; --border: #fde047;
-            --shadow: 0 6px 20px rgba(234, 179, 8, 0.12);
-        }
-        body[data-theme="cotton-candy"] {
-            --sidebar-bg: #9d65c9; --sidebar-card: #b07ad9;
-            --page-bg: #fdf2f8; --page-grad: #e0f2fe;
-            --card-bg: #ffffff; --sub-card: #faf5ff;
-            --ink: #3b274a; --title-ink: #86198f; --muted: #7f6694;
-            --accent-green: #ec4899; --accent-leaf: #fce7f3;
-            --accent-amber: #0ea5e9; --accent-amber-soft: #e0f2fe;
-            --accent-sky: #a855f7; --border: #f5d0fe;
-            --shadow: 0 6px 22px rgba(236, 72, 153, 0.11);
-        }
-        body[data-theme="pina-colada"] {
-            --sidebar-bg: #0d9488; --sidebar-card: #14a89b;
-            --page-bg: #fafaf5; --page-grad: #fef9c3;
-            --card-bg: #ffffff; --sub-card: #f7fcfb;
-            --ink: #243b38; --title-ink: #0f766e; --muted: #64827e;
-            --accent-green: #14b8a6; --accent-leaf: #ccfbf1;
-            --accent-amber: #ca8a04; --accent-amber-soft: #fef9c3;
-            --accent-sky: #0284c7; --border: #99f6e4;
-            --shadow: 0 6px 20px rgba(20, 184, 166, 0.1);
-        }
-        body[data-theme="green-grape"] {
-            --sidebar-bg: #4d7c0f; --sidebar-card: #5f9417;
-            --page-bg: #f4fce8; --page-grad: #dcfce7;
-            --card-bg: #ffffff; --sub-card: #f7fee7;
-            --ink: #273b14; --title-ink: #3f6212; --muted: #65804b;
-            --accent-green: #65a30d; --accent-leaf: #ecfccb;
-            --accent-amber: #0891b2; --accent-amber-soft: #cffafe;
-            --accent-sky: #059669; --border: #bef264;
-            --shadow: 0 6px 20px rgba(101, 163, 13, 0.11);
-        }
-
-        /* ================= 10 MÀU MỞ RỘNG ĐA PHONG CÁCH ================= */
-        body[data-theme="matcha"] {
-            --sidebar-bg: #3a5a40; --sidebar-card: #4a7051;
-            --page-bg: #f5f7f0; --page-grad: #e6ecd9;
-            --card-bg: #fcfdf9; --sub-card: #f2f5eb;
-            --ink: #2b3828; --title-ink: #344e41; --muted: #6b7d67;
-            --accent-green: #588157; --accent-leaf: #e3ecd8;
-            --accent-amber: #bc6c25; --accent-amber-soft: #faedcd;
-            --accent-sky: #457b9d; --border: #d5dfc9;
-            --shadow: 0 6px 18px rgba(58, 90, 64, 0.08);
-        }
-        body[data-theme="cyber"] {
-            --sidebar-bg: #090a10; --sidebar-card: #141726;
-            --page-bg: #0d0f18; --page-grad: #171a2b;
-            --card-bg: #151828; --sub-card: #1d2136;
-            --ink: #f1f5f9; --title-ink: #00f5d4; --muted: #94a3b8;
-            --accent-green: #ff2a85; --accent-leaf: #2e152b;
-            --accent-amber: #facc15; --accent-amber-soft: #2e2813;
-            --accent-sky: #00f5d4; --border: #2b3152;
-            --shadow: 0 8px 28px rgba(0, 245, 212, 0.12);
-        }
-        body[data-theme="sepia"] {
-            --sidebar-bg: #5c4738; --sidebar-card: #6e5645;
-            --page-bg: #f4ecd8; --page-grad: #e8dcc0;
-            --card-bg: #fbf6ea; --sub-card: #f2e8d2;
-            --ink: #3b2f2f; --title-ink: #5e3023; --muted: #7a6658;
-            --accent-green: #9e3f28; --accent-leaf: #efe0d6;
-            --accent-amber: #b5651d; --accent-amber-soft: #f5e6cc;
-            --accent-sky: #4a6fa5; --border: #dccba9;
-            --shadow: 0 6px 18px rgba(59, 47, 47, 0.09);
-        }
-        body[data-theme="lavender"] {
-            --sidebar-bg: #5b4b8a; --sidebar-card: #6e5ca3;
-            --page-bg: #f3f0fa; --page-grad: #e5def7;
-            --card-bg: #ffffff; --sub-card: #f8f6fc;
-            --ink: #32294a; --title-ink: #4c3575; --muted: #756994;
-            --accent-green: #7c5dfa; --accent-leaf: #ebe6ff;
-            --accent-amber: #38b2ac; --accent-amber-soft: #e6fffa;
-            --accent-sky: #667eea; --border: #ddd5f3;
-            --shadow: 0 6px 20px rgba(124, 93, 250, 0.09);
-        }
-        body[data-theme="forest"] {
-            --sidebar-bg: #0f1c17; --sidebar-card: #182b23;
-            --page-bg: #13221c; --page-grad: #1c332a;
-            --card-bg: #1b3028; --sub-card: #233d33;
-            --ink: #e8efe9; --title-ink: #e0a943; --muted: #98b0a3;
-            --accent-green: #52b788; --accent-leaf: #223f33;
-            --accent-amber: #e0a943; --accent-amber-soft: #362d1c;
-            --accent-sky: #74c69d; --border: #2d4c3f;
-            --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-        }
-        body[data-theme="coffee"] {
-            --sidebar-bg: #4a2e1b; --sidebar-card: #5e3c25;
-            --page-bg: #efe6dd; --page-grad: #e3d3c3;
-            --card-bg: #faf6f2; --sub-card: #f3ebe3;
-            --ink: #382214; --title-ink: #5c3a21; --muted: #7d6250;
-            --accent-green: #8c5230; --accent-leaf: #ebd9cc;
-            --accent-amber: #c87d4b; --accent-amber-soft: #f7e6d7;
-            --accent-sky: #6f4e37; --border: #dcc8b6;
-            --shadow: 0 6px 18px rgba(74, 46, 27, 0.09);
-        }
-        body[data-theme="nordic"] {
-            --sidebar-bg: #2e3440; --sidebar-card: #3b4252;
-            --page-bg: #eceff4; --page-grad: #e5e9f0;
-            --card-bg: #ffffff; --sub-card: #f4f6f9;
-            --ink: #2e3440; --title-ink: #3b4252; --muted: #677285;
-            --accent-green: #5e81ac; --accent-leaf: #e3eaf2;
-            --accent-amber: #d08770; --accent-amber-soft: #f7ebe7;
-            --accent-sky: #81a1c1; --border: #d8dee9;
-            --shadow: 0 6px 18px rgba(46, 52, 64, 0.07);
-        }
-        body[data-theme="mint"] {
-            --sidebar-bg: #115e59; --sidebar-card: #17756f;
-            --page-bg: #edf9f5; --page-grad: #d7f3ea;
-            --card-bg: #ffffff; --sub-card: #f2fbf8;
-            --ink: #1c3b36; --title-ink: #0f766e; --muted: #577d76;
-            --accent-green: #10b981; --accent-leaf: #d1fae5;
-            --accent-amber: #eab308; --accent-amber-soft: #fef9c3;
-            --accent-sky: #06b6d4; --border: #bce8dc;
-            --shadow: 0 6px 18px rgba(16, 185, 129, 0.09);
-        }
-        body[data-theme="monochrome"] {
-            --sidebar-bg: #18181b; --sidebar-card: #27272a;
-            --page-bg: #fafafa; --page-grad: #f4f4f5;
-            --card-bg: #ffffff; --sub-card: #f4f4f5;
-            --ink: #18181b; --title-ink: #09090b; --muted: #71717a;
-            --accent-green: #3f3f46; --accent-leaf: #e4e4e7;
-            --accent-amber: #52525b; --accent-amber-soft: #f4f4f5;
-            --accent-sky: #27272a; --border: #d4d4d8;
-            --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-        }
-        body[data-theme="galaxy"] {
-            --sidebar-bg: #110d21; --sidebar-card: #1b1533;
-            --page-bg: #161229; --page-grad: #231c42;
-            --card-bg: #211b3b; --sub-card: #2b234d;
-            --ink: #f3e8ff; --title-ink: #facc15; --muted: #b5a3d4;
-            --accent-green: #d946ef; --accent-leaf: #381e4a;
-            --accent-amber: #facc15; --accent-amber-soft: #383019;
-            --accent-sky: #818cf8; --border: #3b3066;
-            --shadow: 0 8px 26px rgba(0, 0, 0, 0.4);
-        }
+        body[data-theme="peach-sorbet"] { --bg: #fff7ed; --card-bg: #ffffff; --sub-card: #ffedd5; --ink: #2c1c14; --title-ink: #9a3412; --muted: #855842; --border: #fed7aa; --accent-green: #ea580c; --accent-leaf: #ffedd5; --accent-sky: #c2410c; --accent-amber: #b45309; --accent-amber-soft: #fef3c7; }
+        body[data-theme="blueberry-cream"] { --bg: #eff6ff; --card-bg: #ffffff; --sub-card: #dbeafe; --ink: #172554; --title-ink: #1e40af; --muted: #475569; --border: #bfdbfe; --accent-green: #2563eb; --accent-leaf: #dbeafe; --accent-sky: #1d4ed8; --accent-amber: #4338ca; --accent-amber-soft: #e0e7ff; }
+        body[data-theme="watermelon-pop"] { --bg: #fff1f2; --card-bg: #ffffff; --sub-card: #fce7f3; --ink: #1f2937; --title-ink: #be123c; --muted: #4b5563; --border: #fbcfe8; --accent-green: #16a34a; --accent-leaf: #dcfce7; --accent-sky: #e11d48; --accent-amber: #15803d; --accent-amber-soft: #f0fdf4; }
+        body[data-theme="mango-fizz"] { --bg: #fefce8; --card-bg: #ffffff; --sub-card: #fef9c3; --ink: #292524; --title-ink: #a16207; --muted: #78716c; --border: #fde047; --accent-green: #ca8a04; --accent-leaf: #fef08a; --accent-sky: #d97706; --accent-amber: #b45309; --accent-amber-soft: #ffedd5; }
+        body[data-theme="cotton-candy"] { --bg: #fdf4ff; --card-bg: #ffffff; --sub-card: #fae8ff; --ink: #2e1065; --title-ink: #86198f; --muted: #6b21a8; --border: #f5d0fe; --accent-green: #c026d3; --accent-leaf: #fae8ff; --accent-sky: #9333ea; --accent-amber: #a21caf; --accent-amber-soft: #fdf4ff; }
+        body[data-theme="pina-colada"] { --bg: #f0fdfa; --card-bg: #ffffff; --sub-card: #ccfbf1; --ink: #134e4a; --title-ink: #0f766e; --muted: #3f6212; --border: #99f6e4; --accent-green: #0d9488; --accent-leaf: #ccfbf1; --accent-sky: #0284c7; --accent-amber: #ca8a04; --accent-amber-soft: #fef9c3; }
+        body[data-theme="green-grape"] { --bg: #f7fee7; --card-bg: #ffffff; --sub-card: #ecfccb; --ink: #1a2e05; --title-ink: #3f6212; --muted: #4d7c0f; --border: #d9f99d; --accent-green: #65a30d; --accent-leaf: #ecfccb; --accent-sky: #059669; --accent-amber: #4d7c0f; --accent-amber-soft: #f7fee7; }
+        body[data-theme="daylight"] { --bg: #f7f8f3; --card-bg: #ffffff; --sub-card: #eef2e6; --ink: #242922; --title-ink: #38492e; --muted: #5c6656; --border: #d7decb; --accent-green: #5b7c4a; --accent-leaf: #e4ede0; --accent-sky: #3d7a8a; --accent-amber: #9a5b13; --accent-amber-soft: #fbf0dc; }
+        body[data-theme="sakura"] { --bg: #fff5f8; --card-bg: #ffffff; --sub-card: #fce8ef; --ink: #332028; --title-ink: #8a3153; --muted: #785563; --border: #f4cbd9; --accent-green: #c45c82; --accent-leaf: #fae3ec; --accent-sky: #56839e; --accent-amber: #a84b28; --accent-amber-soft: #fceede; }
+        body[data-theme="ocean"] { --bg: #eff8fa; --card-bg: #ffffff; --sub-card: #e0f1f5; --ink: #172b33; --title-ink: #145366; --muted: #4c6c78; --border: #c2e1e8; --accent-green: #147d8c; --accent-leaf: #d8eef2; --accent-sky: #23649e; --accent-amber: #9e591c; --accent-amber-soft: #faebd7; }
+        body[data-theme="sunset"] { --bg: #fff6f0; --card-bg: #ffffff; --sub-card: #fce9de; --ink: #30211b; --title-ink: #8f3b21; --muted: #785b4f; --border: #f5cbb8; --accent-green: #cf5e3a; --accent-leaf: #fae4dc; --accent-sky: #99547d; --accent-amber: #a65719; --accent-amber-soft: #faeadc; }
+        body[data-theme="matcha"] { --bg: #f4f7f2; --card-bg: #ffffff; --sub-card: #e8efe4; --ink: #212b20; --title-ink: #375736; --muted: #556654; --border: #cddbc9; --accent-green: #4f7c4d; --accent-leaf: #e1ede0; --accent-sky: #3f7378; --accent-amber: #8c5d23; --accent-amber-soft: #f7eedc; }
+        body[data-theme="mint"] { --bg: #f0fdf9; --card-bg: #ffffff; --sub-card: #dcfce7; --ink: #13382c; --title-ink: #0f6b52; --muted: #436b5d; --border: #bbf7d0; --accent-green: #0d9488; --accent-leaf: #ccfbf1; --accent-sky: #0284c7; --accent-amber: #b45309; --accent-amber-soft: #fef3c7; }
+        body[data-theme="lavender"] { --bg: #f6f5fc; --card-bg: #ffffff; --sub-card: #ece9fa; --ink: #242038; --title-ink: #49388c; --muted: #5d5678; --border: #d5cef2; --accent-green: #6b52c7; --accent-leaf: #e7e2fa; --accent-sky: #4a78ab; --accent-amber: #944e34; --accent-amber-soft: #fae8e1; }
+        body[data-theme="sepia"] { --bg: #f7f2e7; --card-bg: #fdfaf3; --sub-card: #efe7d6; --ink: #30271e; --title-ink: #6e3522; --muted: #6e5f50; --border: #dfd2ba; --accent-green: #8c3b2b; --accent-leaf: #ede0cb; --accent-sky: #476878; --accent-amber: #8f5619; --accent-amber-soft: #f7e9d2; }
+        body[data-theme="coffee"] { --bg: #f6f1ec; --card-bg: #fffdfb; --sub-card: #ebe2d8; --ink: #2b211b; --title-ink: #633922; --muted: #6e5d52; --border: #d8c8b8; --accent-green: #7d492d; --accent-leaf: #e8dcd0; --accent-sky: #4b6b7a; --accent-amber: #94581d; --accent-amber-soft: #f7ead9; }
+        body[data-theme="nordic"] { --bg: #f4f7fa; --card-bg: #ffffff; --sub-card: #e7eef5; --ink: #1e293b; --title-ink: #2f4868; --muted: #52637a; --border: #cbd8e6; --accent-green: #4c729c; --accent-leaf: #dfeaf5; --accent-sky: #3b7a8a; --accent-amber: #8f5c2b; --accent-amber-soft: #f7ebd9; }
+        body[data-theme="monochrome"] { --bg: #f5f5f5; --card-bg: #ffffff; --sub-card: #ebebeb; --ink: #1f1f1f; --title-ink: #171717; --muted: #595959; --border: #d4d4d4; --accent-green: #333333; --accent-leaf: #e5e5e5; --accent-sky: #4a4a4a; --accent-amber: #262626; --accent-amber-soft: #e6e6e6; }
+        body[data-theme="midnight"] { --bg: #12151c; --card-bg: #1b202b; --sub-card: #242b3a; --ink: #edf1f7; --title-ink: #f7c95c; --muted: #9aa5b8; --border: #323b4f; --accent-green: #4aa373; --accent-leaf: #20382c; --accent-sky: #58a6c4; --accent-amber: #f2bd49; --accent-amber-soft: #362e1c; }
+        body[data-theme="cyber"] { --bg: #0c0e1a; --card-bg: #15192e; --sub-card: #1d223d; --ink: #f1f5ff; --title-ink: #ff5ca8; --muted: #9ba5cc; --border: #2c345c; --accent-green: #22d3ee; --accent-leaf: #133442; --accent-sky: #a855f7; --accent-amber: #facc15; --accent-amber-soft: #332d14; }
+        body[data-theme="forest"] { --bg: #101a15; --card-bg: #18261f; --sub-card: #203329; --ink: #e8f2ec; --title-ink: #7ed1a4; --muted: #97b0a2; --border: #2d4538; --accent-green: #52b788; --accent-leaf: #1d382b; --accent-sky: #4ea8de; --accent-amber: #e9c46a; --accent-amber-soft: #332d1b; }
+        body[data-theme="galaxy"] { --bg: #131124; --card-bg: #1c1936; --sub-card: #262247; --ink: #f2efff; --title-ink: #e879f9; --muted: #a59ec9; --border: #383266; --accent-green: #38bdf8; --accent-leaf: #193247; --accent-sky: #c084fc; --accent-amber: #fbbf24; --accent-amber-soft: #362d1a; }
 
         * { box-sizing: border-box; }
         body {
-            margin: 0;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             font-size: var(--base-font);
-            background: var(--page-bg);
+            background-color: var(--bg);
             color: var(--ink);
-            min-height: 100vh;
-            transition: background 0.25s ease, color 0.25s ease;
+            margin: 0;
+            padding: 0;
+            line-height: 1.5;
+            transition: background-color 0.25s ease, color 0.25s ease;
         }
+        body.compact-mode .cozy-card,
+        body.compact-mode .flash-card { padding: 12px 14px; }
+        body.compact-mode .app-layout { gap: 12px; padding: 12px; }
 
-        /* ================= 13 KIỂU BỐ CỤC & BỐ TRÍ ================= */
         .app-layout {
             display: grid;
-            grid-template-columns: 265px 1fr;
+            grid-template-columns: 248px minmax(0, 1fr);
             min-height: 100vh;
             max-width: 1420px;
             margin: 0 auto;
+            gap: 18px;
+            padding: 18px;
         }
         .right-aside { display: none; }
 
-        /* 2. Topbar Ngang */
-        body[data-layout="topbar"] .app-layout { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
-        body[data-layout="topbar"] .sidebar { flex-direction: row; align-items: center; flex-wrap: wrap; padding: 11px 18px; border-bottom: 1px solid rgba(255,255,255,0.16); }
-        body[data-layout="topbar"] .brand-box { text-align: left; padding-bottom: 0; border-bottom: none; margin-right: 8px; }
-        body[data-layout="topbar"] .brand-box h1 { font-size: 18px; }
-        body[data-layout="topbar"] .brand-box .small-cap, body[data-layout="topbar"] .brand-box .sub-cap { display: none; }
-        body[data-layout="topbar"] .nav-list { flex-direction: row; flex-wrap: wrap; gap: 4px; flex: 1; }
-        body[data-layout="topbar"] .nav-item { width: auto; padding: 6px 10px; font-size: 12.5px; }
-        body[data-layout="topbar"] .sidebar-stats-card { margin-top: 0; padding: 6px 12px; }
+        body[data-layout="topbar"] .app-layout { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+        body[data-layout="topbar"] .sidebar { flex-direction: row; flex-wrap: wrap; align-items: center; padding: 12px 16px; gap: 10px 14px; }
+        body[data-layout="topbar"] .brand-box, body[data-layout="topbar"] .sidebar-stats-card { width: auto; }
+        body[data-layout="topbar"] .nav-list { flex-direction: row; flex-wrap: wrap; flex: 1; }
+        body[data-layout="topbar"] .nav-item { width: auto; padding: 7px 11px; font-size: 12.5px; }
 
-        /* 3. Cột Phải (Editorial) */
-        body[data-layout="editorial"] .app-layout { grid-template-columns: 1fr 275px; }
+        body[data-layout="editorial"] .app-layout { grid-template-columns: minmax(0, 1fr) 260px; }
         body[data-layout="editorial"] .sidebar { order: 2; }
         body[data-layout="editorial"] .main-area { order: 1; }
 
-        /* 4. Tập Trung Đơn Cột (Zen Focus) */
-        body[data-layout="zen-focus"] .app-layout { grid-template-columns: 1fr; max-width: 840px; }
-        body[data-layout="zen-focus"] .sidebar { flex-direction: row; flex-wrap: wrap; align-items: center; border-radius: 0 0 18px 18px; padding: 12px 16px; }
-        body[data-layout="zen-focus"] .brand-box { border: none; padding: 0; text-align: left; }
-        body[data-layout="zen-focus"] .brand-box .small-cap, body[data-layout="zen-focus"] .brand-box .sub-cap { display: none; }
-        body[data-layout="zen-focus"] .nav-list { flex-direction: row; flex-wrap: wrap; gap: 4px; }
-        body[data-layout="zen-focus"] .nav-item { width: auto; padding: 6px 9px; font-size: 12px; }
+        body[data-layout="zen-focus"] .app-layout { grid-template-columns: minmax(0, 960px); justify-content: center; }
+        body[data-layout="zen-focus"] .sidebar { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 14px; }
+        body[data-layout="zen-focus"] .nav-list { flex-direction: row; flex-wrap: wrap; }
+        body[data-layout="zen-focus"] .nav-item { width: auto; padding: 6px 10px; font-size: 12px; }
         body[data-layout="zen-focus"] .sidebar-stats-card { display: none; }
-        body[data-layout="zen-focus"] .bento-grid,
-        body[data-layout="zen-focus"] .island-zones-grid,
-        body[data-layout="zen-focus"] .quests-grid { grid-template-columns: 1fr; }
 
-        /* 5. Dock Nổi Phía Dưới (Bottom Dock) */
-        body[data-layout="bottom-dock"] .app-layout { grid-template-columns: 1fr; padding-bottom: 84px; }
-        body[data-layout="bottom-dock"] .sidebar {
-            position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%);
-            width: min(96vw, 1120px); z-index: 900;
-            flex-direction: row; align-items: center; justify-content: space-between;
-            padding: 8px 14px; border-radius: 20px;
-            box-shadow: 0 14px 36px rgba(0,0,0,0.28);
-            border: 1px solid rgba(255,255,255,0.22);
-        }
-        body[data-layout="bottom-dock"] .brand-box,
-        body[data-layout="bottom-dock"] .sidebar-stats-card { display: none; }
-        body[data-layout="bottom-dock"] .nav-list { flex-direction: row; flex-wrap: wrap; gap: 4px; justify-content: center; flex: 1; }
-        body[data-layout="bottom-dock"] .nav-item { width: auto; padding: 7px 10px; font-size: 12px; }
+        body[data-layout="bottom-dock"] .app-layout { grid-template-columns: minmax(0, 1fr); padding-bottom: 92px; }
+        body[data-layout="bottom-dock"] .sidebar { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); width: min(960px, calc(100% - 24px)); z-index: 900; flex-direction: row; align-items: center; padding: 8px 12px; gap: 8px; overflow-x: auto; box-shadow: 0 12px 32px rgba(0,0,0,0.22); }
+        body[data-layout="bottom-dock"] .sidebar > div:not(.nav-list) { display: none; }
+        body[data-layout="bottom-dock"] .nav-list { flex-direction: row; gap: 6px; width: 100%; }
+        body[data-layout="bottom-dock"] .nav-item { width: auto; flex-shrink: 0; padding: 7px 11px; font-size: 12px; }
 
-        /* 6. Thanh Biểu Tượng Thu Gọn (Icon Rail) */
-        body[data-layout="icon-rail"] .app-layout { grid-template-columns: 76px 1fr; }
-        body[data-layout="icon-rail"] .sidebar { padding: 14px 8px; align-items: center; }
-        body[data-layout="icon-rail"] .brand-box h1 { font-size: 13px; }
-        body[data-layout="icon-rail"] .brand-box .small-cap,
-        body[data-layout="icon-rail"] .brand-box .sub-cap,
-        body[data-layout="icon-rail"] .panel-label,
-        body[data-layout="icon-rail"] .sidebar-stats-card { display: none; }
-        body[data-layout="icon-rail"] .nav-item { justify-content: center; padding: 10px 4px; font-size: 18px; overflow: hidden; white-space: nowrap; }
-        body[data-layout="icon-rail"] .nav-item span.nav-txt { display: none; }
-        body[data-layout="icon-rail"] .side-select { padding: 4px 2px; font-size: 11px; }
+        body[data-layout="icon-rail"] .app-layout { grid-template-columns: 76px minmax(0, 1fr); gap: 14px; }
+        body[data-layout="icon-rail"] .sidebar { padding: 12px 8px; align-items: center; }
+        body[data-layout="icon-rail"] .brand-box .small-cap, body[data-layout="icon-rail"] .brand-box .sub-cap, body[data-layout="icon-rail"] .panel-label, body[data-layout="icon-rail"] .nav-txt, body[data-layout="icon-rail"] .sidebar-stats-card { display: none; }
+        body[data-layout="icon-rail"] .brand-box h1 { font-size: 13px; text-align: center; }
+        body[data-layout="icon-rail"] .side-select { padding: 6px 4px; font-size: 11px; }
+        body[data-layout="icon-rail"] .nav-item { justify-content: center; padding: 10px 6px; font-size: 17px; }
 
-        /* 7. Chia Đôi Màn Hình (Split Screen) */
-        body[data-layout="split-screen"] #nhap-du-lieu {
-            display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start;
-        }
-        body[data-layout="split-screen"] .bento-grid { grid-template-columns: 1fr; }
-        body[data-layout="split-screen"] .island-zones-grid { grid-template-columns: 1fr 1fr; }
+        body[data-layout="split-screen"] .app-layout { grid-template-columns: 320px minmax(0, 1fr); gap: 0; padding: 0; max-width: 100%; }
+        body[data-layout="split-screen"] .sidebar { border-radius: 0; border-top: 0; border-bottom: 0; border-left: 0; min-height: 100vh; }
+        body[data-layout="split-screen"] .main-area { padding: 20px 24px; max-width: 1080px; }
 
-        /* 8. Lưới Gạch Bento Bất Đối Xứng (Bento Mosaic) */
-        body[data-layout="bento-mosaic"] .bento-grid {
-            grid-template-columns: repeat(4, 1fr);
-        }
-        body[data-layout="bento-mosaic"] .bento-grid > section:nth-child(1) { grid-column: span 2; }
-        body[data-layout="bento-mosaic"] .bento-grid > section:nth-child(2) { grid-column: span 2; }
-        body[data-layout="bento-mosaic"] .bento-grid > section:nth-child(3) { grid-column: span 4; }
+        body[data-layout="bento-mosaic"] .bento-grid { grid-template-columns: 1.35fr 1fr 0.9fr; }
+        body[data-layout="bento-mosaic"] .cozy-card { border-radius: 24px; }
 
-        /* 9. Thẻ Vuông Góc Kiểu Báo Chí (Sharp Grid) */
-        body[data-layout="sharp-grid"] { --radius: 2px; }
-        body[data-layout="sharp-grid"] .cozy-card,
-        body[data-layout="sharp-grid"] .flash-card,
-        body[data-layout="sharp-grid"] .cosmos-banner,
-        body[data-layout="sharp-grid"] .zone-card,
-        body[data-layout="sharp-grid"] .world-chip,
-        body[data-layout="sharp-grid"] button,
-        body[data-layout="sharp-grid"] input,
-        body[data-layout="sharp-grid"] textarea { border-radius: 2px !important; }
-        body[data-layout="sharp-grid"] .cozy-card { box-shadow: none; border-width: 1.5px; }
+        body[data-layout="sharp-grid"] .cozy-card, body[data-layout="sharp-grid"] .flash-card, body[data-layout="sharp-grid"] .sidebar, body[data-layout="sharp-grid"] .top-banner, body[data-layout="sharp-grid"] .cosmos-banner, body[data-layout="sharp-grid"] button, body[data-layout="sharp-grid"] select, body[data-layout="sharp-grid"] input, body[data-layout="sharp-grid"] textarea { border-radius: 4px !important; }
+        body[data-layout="sharp-grid"] .cozy-card { border-width: 2px; box-shadow: none; }
 
-        /* 10. Kính Mờ Hiện Đại (Glassmorphism) */
-        body[data-layout="glassmorphism"] .main-area {
-            background: radial-gradient(circle at 12% 18%, var(--accent-leaf) 0%, transparent 45%),
-                        radial-gradient(circle at 88% 22%, var(--accent-amber-soft) 0%, transparent 48%),
-                        var(--page-bg);
-        }
-        body[data-layout="glassmorphism"] .cozy-card,
-        body[data-layout="glassmorphism"] .flash-card,
-        body[data-layout="glassmorphism"] .meta-pill-box,
-        body[data-layout="glassmorphism"] .right-aside {
-            background: color-mix(in srgb, var(--card-bg) 74%, transparent);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-        }
+        body[data-layout="glassmorphism"] .sidebar, body[data-layout="glassmorphism"] .cozy-card, body[data-layout="glassmorphism"] .flash-card, body[data-layout="glassmorphism"] .top-banner { background: color-mix(in srgb, var(--card-bg) 78%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
 
-        /* 11. Bảng Điều Khiển 3 Cột (Three Column) */
-        body[data-layout="three-column"] .app-layout {
-            grid-template-columns: 245px 1fr 270px;
-            max-width: 1560px;
-        }
-        body[data-layout="three-column"] .right-aside {
-            display: flex; flex-direction: column; gap: 12px;
-            padding: 18px 14px;
-            border-left: 1px solid var(--border);
-            background: var(--sub-card);
-        }
+        body[data-layout="three-column"] .app-layout { grid-template-columns: 235px minmax(0, 1fr) 255px; max-width: 1520px; }
+        body[data-layout="three-column"] .right-aside { display: flex; flex-direction: column; gap: 12px; background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; box-shadow: var(--shadow); align-self: start; }
 
-        /* 12. Thẻ Nổi 3D (Elevated Cards) */
-        body[data-layout="elevated-cards"] .cozy-card,
-        body[data-layout="elevated-cards"] .flash-card,
-        body[data-layout="elevated-cards"] .zone-card,
-        body[data-layout="elevated-cards"] .world-chip {
-            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.11), 0 2px 6px rgba(0, 0, 0, 0.06);
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-        body[data-layout="elevated-cards"] .cozy-card:hover,
-        body[data-layout="elevated-cards"] .zone-card:hover,
-        body[data-layout="elevated-cards"] .world-chip:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 16px 32px rgba(0, 0, 0, 0.15);
-        }
+        body[data-layout="elevated-cards"] .cozy-card, body[data-layout="elevated-cards"] .flash-card, body[data-layout="elevated-cards"] .top-banner { box-shadow: 0 14px 32px rgba(0, 0, 0, 0.14), 0 2px 6px rgba(0, 0, 0, 0.06); transform: translateY(-1px); }
 
-        /* 13. Danh Sách Dọc Tối Giản (Compact List) */
-        body[data-layout="compact-list"] .worlds-wrap,
-        body[data-layout="compact-list"] .island-zones-grid {
-            grid-template-columns: 1fr;
-            gap: 6px;
-        }
-        body[data-layout="compact-list"] .world-chip,
-        body[data-layout="compact-list"] .zone-card {
-            display: flex; justify-content: space-between; align-items: center;
-            padding: 8px 13px;
-        }
-        body[data-layout="compact-list"] .world-chip span,
-        body[data-layout="compact-list"] .zone-desc { margin-top: 0; }
+        body[data-layout="compact-list"] .bento-grid, body[data-layout="compact-list"] .island-zones-grid, body[data-layout="compact-list"] .quests-grid { grid-template-columns: 1fr; }
 
-        body.compact-mode .main-area { padding: 12px 14px 32px; }
-        body.compact-mode .cozy-card { padding: 11px 13px; margin-bottom: 10px; }
-
-        @media (max-width: 960px) {
-            .app-layout,
-            body[data-layout="topbar"] .app-layout,
-            body[data-layout="editorial"] .app-layout,
-            body[data-layout="three-column"] .app-layout,
-            body[data-layout="icon-rail"] .app-layout {
-                grid-template-columns: 1fr !important;
-                grid-template-rows: auto auto;
+        @media (max-width: 980px) {
+            .app-layout, body[data-layout="editorial"] .app-layout, body[data-layout="three-column"] .app-layout, body[data-layout="split-screen"] .app-layout, body[data-layout="icon-rail"] .app-layout {
+                grid-template-columns: minmax(0, 1fr);
+                padding: 12px;
+                gap: 12px;
             }
-            body[data-layout="editorial"] .sidebar { order: 1; }
-            body[data-layout="editorial"] .main-area { order: 2; }
-            body[data-layout="three-column"] .right-aside { display: none; }
-            body[data-layout="split-screen"] #nhap-du-lieu,
-            body[data-layout="bento-mosaic"] .bento-grid { grid-template-columns: 1fr; }
-            body[data-layout="bento-mosaic"] .bento-grid > section { grid-column: span 1 !important; }
+            body[data-layout="split-screen"] .sidebar { min-height: auto; border-radius: var(--radius); border: 1px solid var(--border); }
+            body[data-layout="split-screen"] .main-area { padding: 0; }
+            body[data-layout="icon-rail"] .brand-box .small-cap, body[data-layout="icon-rail"] .brand-box .sub-cap, body[data-layout="icon-rail"] .panel-label, body[data-layout="icon-rail"] .nav-txt, body[data-layout="icon-rail"] .sidebar-stats-card { display: block; }
+            body[data-layout="icon-rail"] .nav-item { justify-content: flex-start; padding: 9px 11px; font-size: 13px; }
+            .right-aside { display: none !important; }
+            .sidebar { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px; padding: 12px; }
+            .brand-box { flex: 1 1 100%; display: flex; justify-content: space-between; align-items: center; }
+            .nav-list { flex-direction: row; flex-wrap: wrap; width: 100%; gap: 6px; }
+            .nav-item { width: auto; padding: 7px 10px; font-size: 12px; }
+            .sidebar-stats-card { width: 100%; }
         }
 
         .sidebar {
-            background: var(--sidebar-bg);
-            color: #f7f5ee;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
             padding: 16px 14px;
+            box-shadow: var(--shadow);
             display: flex;
             flex-direction: column;
-            gap: 11px;
+            gap: 14px;
+            align-self: start;
         }
-        .brand-box {
-            text-align: center;
-            padding-bottom: 10px;
-            border-bottom: 1px solid rgba(255,255,255,0.16);
-        }
-        .brand-box .small-cap { font-size: 11px; letter-spacing: 0.9px; opacity: 0.85; text-transform: uppercase; }
-        .brand-box h1 { margin: 2px 0; font-size: 21px; font-weight: 800; }
-        .brand-box .sub-cap { font-size: 12px; opacity: 0.85; }
+        .brand-box .small-cap { font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+        .brand-box h1 { margin: 2px 0; font-size: 20px; font-weight: 800; color: var(--title-ink); letter-spacing: -0.02em; }
+        .brand-box .sub-cap { font-size: 11.5px; color: var(--muted); font-weight: 600; }
 
-        .panel-label {
-            font-size: 10.5px;
-            font-weight: 800;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-            opacity: 0.84;
-            margin-bottom: 4px;
-        }
-
+        .panel-label { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 6px; }
         .side-select {
-            width: 100%;
-            padding: 7px 9px;
-            border-radius: 10px;
-            border: 1px solid rgba(255,255,255,0.24);
-            background: rgba(0,0,0,0.24);
-            color: #fff;
-            font-size: 12.5px;
-            font-weight: 700;
-            outline: none;
-            cursor: pointer;
-        }
-        .side-select option, .side-select optgroup {
-            background: #1f2430;
-            color: #f8fafc;
+            width: 100%; padding: 8px 10px; border-radius: 11px;
+            border: 1.5px solid var(--border); background: var(--sub-card);
+            color: var(--ink); font-size: 12.5px; font-weight: 700; outline: none;
         }
 
         .nav-list { display: flex; flex-direction: column; gap: 4px; }
         .nav-item {
-            display: flex; align-items: center; gap: 9px;
-            padding: 8px 11px; border-radius: 11px;
-            background: transparent; color: #f3f0e6;
-            font-size: 13.5px; font-weight: 700; text-align: left;
-            width: 100%; cursor: pointer; border: none;
+            width: 100%; text-align: left; background: transparent; color: var(--ink);
+            padding: 9px 11px; border-radius: 11px; font-size: 13px; font-weight: 700;
+            display: flex; align-items: center; gap: 8px; border: 1px solid transparent;
         }
-        .nav-item:hover { background: rgba(255,255,255,0.13); }
-        .nav-item.active { background: var(--card-bg); color: var(--ink); box-shadow: 0 3px 10px rgba(0,0,0,0.14); }
+        .nav-item:hover { background: var(--sub-card); }
+        .nav-item.active { background: var(--accent-leaf); color: var(--title-ink); border-color: var(--border); font-weight: 800; }
 
-        .sidebar-stats-card {
-            margin-top: auto;
-            background: var(--sidebar-card);
-            border: 1px solid rgba(255,255,255,0.18);
-            border-radius: 15px;
-            padding: 11px 12px;
-            font-size: 12px;
-        }
-        .stat-line { display: flex; justify-content: space-between; margin-bottom: 5px; font-weight: 700; }
-        .stat-line:last-child { margin-bottom: 0; }
-        .xp-track { height: 7px; background: rgba(0,0,0,0.25); border-radius: 999px; overflow: hidden; margin: 6px 0 8px; }
-        .xp-fill { height: 100%; background: #fde047; width: 0%; transition: width 0.3s; }
+        .sidebar-stats-card { background: var(--sub-card); border: 1px solid var(--border); border-radius: 14px; padding: 12px; }
+        .stat-line { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; margin-bottom: 5px; }
+        .xp-track { height: 7px; background: rgba(128,128,128,0.18); border-radius: 999px; overflow: hidden; margin-bottom: 7px; }
+        .xp-fill { height: 100%; background: var(--accent-green); width: 0%; transition: width 0.3s ease; }
 
-        .main-area {
-            padding: 18px 22px 44px;
-            background: linear-gradient(180deg, var(--page-grad) 0%, var(--page-bg) 180px);
-        }
-        @media (max-width: 600px) { .main-area { padding: 14px 10px 36px; } }
-
+        .main-area { min-width: 0; }
         .top-banner {
-            display: flex; justify-content: space-between; align-items: flex-start;
-            gap: 12px; flex-wrap: wrap; margin-bottom: 14px;
+            background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius);
+            padding: 15px 18px; box-shadow: var(--shadow); margin-bottom: 14px;
+            display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
         }
-        .welcome-title { margin: 0; font-size: 23px; font-weight: 800; color: var(--title-ink); }
-        .welcome-sub { margin: 3px 0 0; font-size: 13px; color: var(--muted); }
-        .top-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-        .meta-pill-box {
-            background: var(--card-bg); border: 1px solid var(--border);
-            border-radius: 13px; padding: 8px 13px;
-            font-size: 12px; font-weight: 700; color: var(--ink);
-            box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 2px;
-        }
+        .welcome-title { margin: 0; font-size: 19px; font-weight: 800; color: var(--title-ink); }
+        .welcome-sub { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
+        .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .meta-pill-box { background: var(--sub-card); border: 1px solid var(--border); border-radius: 12px; padding: 7px 12px; font-size: 12px; font-weight: 700; text-align: right; }
+        .meta-pill-box span { display: block; }
+        .meta-pill-box span:last-child { color: var(--accent-amber); font-size: 11px; }
 
-        button {
-            cursor: pointer; border: none; border-radius: 12px;
-            font-weight: 700; transition: transform 0.14s ease, background 0.2s ease;
-            -webkit-tap-highlight-color: transparent;
-        }
-        button:active { transform: scale(0.97); }
-
-        .cozy-card {
-            background: var(--card-bg);
-            border: 1.5px solid var(--border);
-            border-radius: var(--radius);
-            padding: 15px 17px;
-            box-shadow: var(--shadow);
-            margin-bottom: 14px;
-        }
-        .card-header-row {
-            display: flex; justify-content: space-between; align-items: center;
-            margin-bottom: 10px; gap: 8px; flex-wrap: wrap;
-        }
-        .card-header-row h2 { margin: 0; font-size: 15.5px; font-weight: 800; color: var(--ink); }
-        .mini-link { font-size: 11.5px; color: var(--accent-green); font-weight: 800; background: var(--accent-leaf); padding: 4px 10px; border-radius: 999px; }
+        button { font-family: inherit; font-weight: 700; border: none; border-radius: 11px; cursor: pointer; transition: transform 0.08s ease, opacity 0.15s ease; }
+        button:active { transform: scale(0.98); }
 
         .cosmos-banner {
-            background: linear-gradient(135deg, var(--sidebar-bg), var(--accent-green));
-            color: #fff;
-            border-radius: var(--radius);
-            padding: 15px 18px;
-            margin-bottom: 14px;
-            box-shadow: var(--shadow);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 12px;
-            flex-wrap: wrap;
+            background: linear-gradient(125deg, #24193d, #3b1d5e 52%, #1d3b59);
+            color: #fff; border-radius: var(--radius); padding: 18px 20px; margin-bottom: 14px;
+            display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;
+            box-shadow: 0 10px 24px rgba(36, 25, 61, 0.22);
         }
-        .cosmos-banner h2 { margin: 0; font-size: 17px; font-weight: 800; }
-        .cosmos-banner p { margin: 4px 0 0; font-size: 12.5px; opacity: 0.94; line-height: 1.4; }
-        .btn-cosmos {
-            background: #fde047; color: #241e14;
-            padding: 11px 16px; font-size: 13.5px; font-weight: 800;
-        }
+        .cosmos-banner h2 { margin: 0 0 4px; font-size: 17.5px; font-weight: 800; letter-spacing: -0.01em; }
+        .cosmos-banner p { margin: 0; font-size: 13px; color: rgba(255,255,255,0.88); max-width: 650px; }
+        .btn-cosmos { background: #fbbf24; color: #1c1917; padding: 11px 17px; border-radius: 13px; font-size: 13.5px; font-weight: 800; }
 
-        .island-zones-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 10px;
+        .cozy-card {
+            background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius);
+            padding: 16px; box-shadow: var(--shadow); margin-bottom: 14px;
         }
-        @media (max-width: 820px) { .island-zones-grid { grid-template-columns: repeat(2, 1fr); } }
-        .zone-card {
-            background: var(--sub-card);
-            border: 1.5px solid var(--border);
-            border-radius: 14px;
-            padding: 11px 12px;
-            text-align: left;
-            color: var(--ink);
-            width: 100%;
-        }
-        .zone-card.unlocked { border-color: var(--accent-green); background: var(--accent-leaf); }
-        .zone-card.unlocked:hover { filter: brightness(0.98); }
-        .zone-card.locked { opacity: 0.75; }
-        .zone-title { font-weight: 800; font-size: 13.5px; display: flex; justify-content: space-between; gap: 6px; }
-        .zone-desc { font-size: 11.5px; color: var(--muted); margin-top: 4px; line-height: 1.35; font-weight: 500; }
+        .card-header-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+        .card-header-row h2 { margin: 0; font-size: 15.5px; font-weight: 800; color: var(--title-ink); }
+        .mini-link { font-size: 12px; font-weight: 700; color: var(--accent-sky); }
+
+        .resume-card { background: var(--accent-amber-soft); border: 1.5px solid var(--accent-amber); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; display: none; }
+        .resume-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 9px; margin-top: 10px; }
+        .resume-item { background: var(--card-bg); border: 1px solid var(--border); border-radius: 13px; padding: 10px 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+        .resume-item-title { font-weight: 800; font-size: 13px; color: var(--title-ink); }
+        .resume-item-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; line-height: 1.35; }
+        .resume-item-btns { display: flex; flex-direction: column; gap: 5px; flex-shrink: 0; }
+
+        .island-zones-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+        @media (max-width: 900px) { .island-zones-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 520px) { .island-zones-grid { grid-template-columns: 1fr; } }
+        .zone-card { text-align: left; padding: 12px; border-radius: 14px; border: 1.5px solid var(--border); background: var(--sub-card); color: var(--ink); }
+        .zone-card.unlocked { background: var(--card-bg); border-color: var(--accent-green); }
+        .zone-card.locked { opacity: 0.72; }
+        .zone-title { font-size: 13.5px; font-weight: 800; display: flex; justify-content: space-between; gap: 6px; }
+        .zone-desc { font-size: 11.5px; color: var(--muted); margin-top: 4px; font-weight: 600; }
 
         .quests-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-        @media (max-width: 760px) { .quests-grid { grid-template-columns: 1fr; } }
-        .quest-item {
-            background: var(--sub-card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 10px 12px;
-            font-size: 12.5px;
-        }
-        .quest-item.done { border-color: #3a9259; background: rgba(58, 146, 89, 0.1); }
-        .quest-bar { height: 6px; background: rgba(128,128,128,0.2); border-radius: 99px; overflow: hidden; margin-top: 6px; }
-        .quest-fill { height: 100%; background: var(--accent-green); transition: width 0.3s; }
+        @media (max-width: 780px) { .quests-grid { grid-template-columns: 1fr; } }
+        .quest-item { background: var(--sub-card); border: 1px solid var(--border); border-radius: 13px; padding: 10px 12px; font-size: 12.5px; }
+        .quest-item.done { background: var(--accent-leaf); border-color: var(--accent-green); }
+        .quest-bar { height: 6px; background: rgba(128,128,128,0.16); border-radius: 999px; overflow: hidden; margin-top: 7px; }
+        .quest-fill { height: 100%; background: var(--accent-green); width: 0%; }
 
-        .bento-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 14px;
-        }
-        body[data-layout="editorial"] .bento-grid { grid-template-columns: 1fr 1fr; }
-        @media (max-width: 980px) { .bento-grid, body[data-layout="editorial"] .bento-grid { grid-template-columns: 1fr 1fr; } }
-        @media (max-width: 640px) { .bento-grid, body[data-layout="editorial"] .bento-grid { grid-template-columns: 1fr; } }
+        .bento-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px; }
+        @media (max-width: 980px) { .bento-grid { grid-template-columns: 1fr; } }
+        .bento-grid .cozy-card { margin-bottom: 0; }
 
-        .scenario-btn {
-            width: 100%; text-align: left;
-            background: var(--accent-amber-soft);
-            border: 1.5px solid var(--border);
-            border-radius: 13px; padding: 10px 12px;
-            color: var(--ink); margin-bottom: 7px;
-        }
-        .scenario-btn strong { display: block; font-size: 13.5px; color: var(--accent-amber); }
+        .scenario-btn { width: 100%; text-align: left; padding: 11px 13px; border-radius: 13px; background: var(--sub-card); border: 1.5px solid var(--border); color: var(--ink); margin-bottom: 8px; }
+        .scenario-btn:hover { border-color: var(--accent-green); background: var(--accent-leaf); }
+        .scenario-btn strong { display: block; font-size: 13.5px; }
         .scenario-btn span { display: block; font-size: 11.5px; color: var(--muted); font-weight: 500; margin-top: 2px; }
 
-        .btn-slang-inf {
-            width: 100%; text-align: center;
-            background: var(--sidebar-bg); color: #fff;
-            padding: 10px 12px; font-size: 13px; margin-top: 3px;
-        }
+        .btn-slang-inf { width: 100%; padding: 10px 12px; border-radius: 12px; background: var(--accent-amber-soft); color: var(--accent-amber); border: 1.5px solid var(--border); font-size: 12.5px; }
 
-        .mode-action-card {
-            width: 100%; text-align: left;
-            background: var(--sub-card); border: 1.5px solid var(--border);
-            border-radius: 12px; padding: 11px 12px; color: var(--ink);
-            margin-bottom: 9px;
-        }
-        .mode-action-card:hover { background: var(--accent-leaf); border-color: var(--accent-green); }
+        .mode-action-card { width: 100%; text-align: left; padding: 11px 13px; border-radius: 13px; background: var(--sub-card); border: 1.5px solid var(--border); color: var(--ink); margin-bottom: 8px; }
         .mode-action-card strong { display: block; font-size: 13px; }
-        .mode-action-card span { display: block; font-size: 11.5px; color: var(--muted); font-weight: 500; margin-top: 2px; }
+        .mode-action-card span { display: block; font-size: 11.5px; color: var(--muted); font-weight: 500; }
 
-        .topic-row { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 6px; }
-        .topic-input {
-            flex: 1; min-width: 150px;
-            padding: 9px 12px; font-size: 14.5px;
-            border: 1.5px solid var(--border); border-radius: 11px;
-            background: var(--card-bg); color: var(--ink); outline: none;
-        }
-        .btn-cozy-green { padding: 9px 13px; background: var(--accent-green); color: #fff; font-size: 13px; }
+        .topic-row { display: flex; gap: 7px; }
+        .topic-input { flex: 1; min-width: 0; padding: 9px 11px; border-radius: 11px; border: 1.5px solid var(--border); background: var(--card-bg); color: var(--ink); font-size: 13px; outline: none; }
+        .btn-cozy-green { padding: 9px 13px; background: var(--accent-green); color: #fff; font-size: 12.5px; border-radius: 11px; }
 
-        .boss-card-box {
-            background: linear-gradient(145deg, #2b2738, #1c1926);
-            color: #fff; border-radius: 15px; padding: 13px;
-            display: flex; flex-direction: column; gap: 9px;
-        }
-        .btn-boss-45 {
-            width: 100%; padding: 11px;
-            background: #e07a38; color: #fff; font-size: 13.5px;
-        }
+        .boss-card-box { background: linear-gradient(145deg, #282230, #1c1926); color: #fff; border-radius: 15px; padding: 13px; display: flex; flex-direction: column; gap: 9px; }
+        .btn-boss-45 { width: 100%; padding: 11px; background: #e07a38; color: #fff; font-size: 13.5px; }
 
         .worlds-wrap { display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 9px; }
-        .world-chip {
-            padding: 10px 12px; text-align: left;
-            background: var(--sub-card); border: 1.5px solid var(--border);
-            border-radius: 13px; color: var(--ink);
-        }
-        .world-chip.bloomed {
-            border-color: var(--accent-green);
-            background: var(--accent-leaf);
-        }
+        .world-chip { padding: 10px 12px; text-align: left; background: var(--sub-card); border: 1.5px solid var(--border); border-radius: 13px; color: var(--ink); }
+        .world-chip.bloomed { border-color: var(--accent-green); background: var(--accent-leaf); }
         .world-chip strong { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
         .world-chip span { display: block; font-size: 11.2px; color: var(--muted); font-weight: 500; margin-top: 2px; }
 
-        textarea {
-            width: 100%; height: 74px; padding: 10px 12px; font-size: 15px;
-            border: 1.5px solid var(--border); border-radius: 12px;
-            background: var(--card-bg); color: var(--ink); margin-bottom: 9px; outline: none;
-        }
+        textarea { width: 100%; height: 74px; padding: 10px 12px; font-size: 15px; border: 1.5px solid var(--border); border-radius: 12px; background: var(--card-bg); color: var(--ink); margin-bottom: 9px; outline: none; }
 
-        #boss-arena {
-            display: none;
-            background: linear-gradient(160deg, #1f1b24, #2d2436);
-            color: #f8f5f0;
-            border: 2.5px solid #f59e0b;
-            border-radius: var(--radius);
-            padding: 18px 20px;
-            margin-bottom: 16px;
-            box-shadow: 0 12px 30px rgba(0,0,0,0.35);
-            position: relative;
-            overflow: hidden;
-        }
-        .boss-forge-spark {
-            position: absolute; inset: 0; pointer-events: none;
-            background: radial-gradient(circle at center, rgba(251, 191, 36, 0.35), transparent 65%);
-            opacity: 0; transition: opacity 0.25s;
-        }
+        #boss-arena { display: none; background: linear-gradient(160deg, #1f1b24, #2d2436); color: #f8f5f0; border: 2.5px solid #f59e0b; border-radius: var(--radius); padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 12px 30px rgba(0,0,0,0.35); position: relative; overflow: hidden; }
+        .boss-forge-spark { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at center, rgba(251, 191, 36, 0.35), transparent 65%); opacity: 0; transition: opacity 0.25s; }
         .boss-forge-spark.flash { opacity: 1; }
         .boss-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
-        .timer-badge {
-            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-            background: #111; border: 1.5px solid #f59e0b;
-            color: #fbbf24; padding: 5px 13px; border-radius: 10px; font-weight: 800; font-size: 15px;
-        }
+        .timer-badge { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: #111; border: 1.5px solid #f59e0b; color: #fbbf24; padding: 5px 13px; border-radius: 10px; font-weight: 800; font-size: 15px; }
         .hp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
         @media (max-width: 600px) { .hp-grid { grid-template-columns: 1fr; } }
         .hp-box { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.16); border-radius: 12px; padding: 10px 12px; }
@@ -699,49 +275,21 @@
         .boss-prompt { font-size: 18px; font-weight: 800; text-align: center; margin: 12px 0 14px; color: #fde68a; line-height: 1.45; }
         .boss-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
         @media (max-width: 600px) { .boss-opts { grid-template-columns: 1fr; } }
-        .boss-opt {
-            padding: 12px 14px; text-align: left;
-            background: rgba(255,255,255,0.09); border: 1.5px solid rgba(255,255,255,0.22);
-            border-radius: 13px; color: #fff; font-size: 14px; line-height: 1.4;
-        }
+        .boss-opt { padding: 12px 14px; text-align: left; background: rgba(255,255,255,0.09); border: 1.5px solid rgba(255,255,255,0.22); border-radius: 13px; color: #fff; font-size: 14px; line-height: 1.4; }
         .boss-opt:hover { background: rgba(251, 191, 36, 0.2); border-color: #fbbf24; }
 
         #hoc-khu-vuc { display: none; }
-        .study-top-bar {
-            display: flex; justify-content: space-between; align-items: center;
-            gap: 8px; flex-wrap: wrap; margin-bottom: 12px;
-        }
-        .pill-tag {
-            background: var(--card-bg); border: 1px solid var(--border); color: var(--ink);
-            padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 700;
-        }
+        .study-top-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+        .pill-tag { background: var(--card-bg); border: 1px solid var(--border); color: var(--ink); padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 700; }
         .pill-streak { background: var(--accent-amber-soft); border-color: var(--border); color: var(--accent-amber); }
 
-        .mode-switch {
-            display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
-            background: var(--sub-card); border: 1px solid var(--border);
-            padding: 5px; border-radius: 14px; margin-bottom: 12px;
-        }
-        @media (max-width: 780px) { .mode-switch { grid-template-columns: 1fr 1fr; } }
+        .mode-switch { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; background: var(--sub-card); border: 1px solid var(--border); padding: 5px; border-radius: 14px; margin-bottom: 12px; }
         .mode-btn { padding: 9px 8px; background: transparent; color: var(--muted); font-size: 12.5px; border-radius: 10px; }
         .mode-btn.active { background: var(--card-bg); color: var(--ink); box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
 
-        .calm-bar {
-            display: flex; justify-content: space-between; align-items: center;
-            gap: 10px; flex-wrap: wrap; margin-bottom: 12px;
-            background: var(--sub-card); border: 1px solid var(--border);
-            border-radius: 12px; padding: 8px 12px; font-size: 12.5px;
-        }
+        .calm-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; background: var(--sub-card); border: 1px solid var(--border); border-radius: 12px; padding: 8px 12px; font-size: 12.5px; }
 
-        .flash-card {
-            background: var(--card-bg);
-            border: 1.5px solid var(--border);
-            border-left: 6px solid var(--accent-green);
-            border-radius: var(--radius);
-            padding: 18px;
-            box-shadow: var(--shadow);
-            margin-bottom: 12px;
-        }
+        .flash-card { background: var(--card-bg); border: 1.5px solid var(--border); border-left: 6px solid var(--accent-green); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); margin-bottom: 12px; }
         .flash-card.done { border-left-color: #2e8b57; }
 
         .card-meta-row { display: flex; justify-content: space-between; align-items: center; gap: 7px; flex-wrap: wrap; margin-bottom: 11px; }
@@ -760,75 +308,27 @@
         .btn-prev:disabled { opacity: 0.45; cursor: not-allowed; }
         .btn-flip { padding: 8px 11px; background: var(--accent-amber-soft); border: 1px solid var(--border); color: var(--accent-amber); font-size: 12.5px; }
 
-        .ipa-box {
-            margin-top: 11px; background: rgba(124, 58, 237, 0.08); border: 1px solid rgba(124, 58, 237, 0.25);
-            border-radius: 12px; padding: 9px 13px;
-            display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
-        }
+        .ipa-box { margin-top: 11px; background: rgba(124, 58, 237, 0.08); border: 1px solid rgba(124, 58, 237, 0.25); border-radius: 12px; padding: 9px 13px; display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
         .ipa-badge { background: rgba(124, 58, 237, 0.18); color: #6d28d9; font-size: 11.5px; font-weight: 800; padding: 3px 8px; border-radius: 6px; }
-        body[data-theme="midnight"] .ipa-badge,
-        body[data-theme="cyber"] .ipa-badge,
-        body[data-theme="galaxy"] .ipa-badge { color: #d8b4fe; }
+        body[data-theme="midnight"] .ipa-badge, body[data-theme="cyber"] .ipa-badge, body[data-theme="galaxy"] .ipa-badge { color: #d8b4fe; }
         .ipa-text { font-family: 'Lucida Sans Unicode', 'Arial Unicode MS', sans-serif; font-size: 17px; font-weight: 700; color: #5b21b6; }
-        body[data-theme="midnight"] .ipa-text,
-        body[data-theme="cyber"] .ipa-text,
-        body[data-theme="galaxy"] .ipa-text { color: #e9d5ff; }
+        body[data-theme="midnight"] .ipa-text, body[data-theme="cyber"] .ipa-text, body[data-theme="galaxy"] .ipa-text { color: #e9d5ff; }
         .ipa-guide-chips { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 7px; }
-        .ipa-chip {
-            padding: 3px 8px; font-size: 12px; border-radius: 7px;
-            background: var(--card-bg); border: 1px solid var(--border); color: var(--ink);
-        }
-        .ipa-tip-drawer {
-            display: none; margin-top: 7px; padding: 8px 11px;
-            background: var(--card-bg); border-radius: 9px; border: 1px dashed var(--accent-sky);
-            font-size: 12.5px; line-height: 1.45;
-        }
-
-        .choice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 12px; }
-        @media (max-width: 640px) { .choice-grid { grid-template-columns: 1fr; } }
-        .choice-btn {
-            padding: 12px 14px; text-align: left;
-            background: var(--sub-card); border: 1.5px solid var(--border);
-            border-radius: 13px; color: var(--ink); font-size: 14px; line-height: 1.4;
-        }
-        .choice-btn:hover { border-color: var(--accent-green); background: var(--accent-leaf); }
-        .choice-btn.ok { background: #dcfce7; border-color: #22c55e; color: #14532d; }
-        .choice-btn.bad { background: #fee2e2; border-color: #ef4444; color: #7f1d1d; }
-
-        #nuance-explain {
-            display: none; margin-top: 10px; padding: 10px 12px;
-            border-radius: 11px; background: var(--accent-amber-soft);
-            border: 1px solid var(--border); font-size: 13px; line-height: 1.45;
-        }
+        .ipa-chip { padding: 3px 8px; font-size: 12px; border-radius: 7px; background: var(--card-bg); border: 1px solid var(--border); color: var(--ink); }
+        .ipa-tip-drawer { display: none; margin-top: 7px; padding: 8px 11px; background: var(--card-bg); border-radius: 9px; border: 1px dashed var(--accent-sky); font-size: 12.5px; line-height: 1.45; }
 
         #goi-y-box { margin-top: 11px; padding-top: 11px; border-top: 1px dashed var(--border); font-size: 15.5px; line-height: 1.55; display: none; }
 
-        .cue-card {
-            margin-top: 11px; background: var(--sub-card); border: 1px solid var(--border);
-            border-radius: 12px; padding: 11px 13px; font-size: 13px; color: var(--ink); line-height: 1.5;
-        }
-        .cue-hidden {
-            margin-top: 8px; padding: 10px 12px; background: var(--card-bg);
-            border: 1px dashed var(--accent-amber); border-radius: 10px;
-            font-size: 13px; line-height: 1.55; display: none;
-        }
+        .cue-card { margin-top: 11px; background: var(--sub-card); border: 1px solid var(--border); border-radius: 12px; padding: 11px 13px; font-size: 13px; color: var(--ink); line-height: 1.5; }
+        .cue-hidden { margin-top: 8px; padding: 10px 12px; background: var(--card-bg); border: 1px dashed var(--accent-amber); border-radius: 10px; font-size: 13px; line-height: 1.55; display: none; }
 
-        #o-nhap {
-            width: 100%; font-size: 19px; padding: 14px 15px;
-            border: 2.5px solid var(--border); border-radius: 14px; outline: none;
-            background: var(--card-bg); color: var(--ink); -webkit-appearance: none;
-        }
+        #o-nhap { width: 100%; font-size: 19px; padding: 14px 15px; border: 2.5px solid var(--border); border-radius: 14px; outline: none; background: var(--card-bg); color: var(--ink); -webkit-appearance: none; }
         #o-nhap:focus { border-color: var(--accent-green); }
         .dung { background: #eaf7ee !important; border-color: #3a9259 !important; color: #1f5c35 !important; }
         .sai { background: #fdecea !important; border-color: #d65345 !important; color: #8c271d !important; }
         .calm-warn { background: #fef9c3 !important; border-color: #eab308 !important; }
 
-        #banner-enter {
-            display: none; margin-top: 12px;
-            background: #eaf7ee; border: 2px solid #59ad76;
-            border-radius: 14px; padding: 13px 15px;
-            justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
-        }
+        #banner-enter { display: none; margin-top: 12px; background: #eaf7ee; border: 2px solid #59ad76; border-radius: 14px; padding: 13px 15px; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
         .btn-next { padding: 10px 17px; background: #3a9259; color: #fff; font-size: 13.5px; }
         .shortcut-note { margin-top: 9px; font-size: 12px; color: var(--muted); text-align: right; }
 
@@ -842,12 +342,7 @@
         @media (max-width: 720px) { .tool-grid { grid-template-columns: 1fr; } }
         .tool-box { background: var(--sub-card); border: 1px solid var(--border); border-radius: 13px; padding: 12px; }
         .swatch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); gap: 6px; margin-bottom: 10px; }
-        .swatch-btn {
-            display: flex; align-items: center; gap: 6px;
-            padding: 6px 8px; font-size: 11.5px; text-align: left;
-            background: var(--card-bg); border: 1.5px solid var(--border); color: var(--ink);
-            border-radius: 9px;
-        }
+        .swatch-btn { display: flex; align-items: center; gap: 6px; padding: 6px 8px; font-size: 11.5px; text-align: left; background: var(--card-bg); border: 1.5px solid var(--border); color: var(--ink); border-radius: 9px; }
         .swatch-btn.active { border-color: var(--accent-green); background: var(--accent-leaf); font-weight: 800; }
         .swatch-dot { width: 13px; height: 13px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(0,0,0,0.18); }
     </style>
@@ -858,7 +353,7 @@
             <div class="brand-box">
                 <div class="small-cap">Vocab Studio</div>
                 <h1>Lexicon Lab</h1>
-                <div class="sub-cap">23 Themes • 13 Layouts</div>
+                <div class="sub-cap">Vô Hạn • Đa Phiên • 23 Màu • 13 Bố Cục</div>
             </div>
 
             <div>
@@ -916,16 +411,15 @@
             </div>
 
             <nav class="nav-list">
-                <button class="nav-item active" id="nav-home" onclick="veTrangChu()">🏡 <span class="nav-txt">Tổng quan</span></button>
-                <button class="nav-item" id="nav-cosmos" onclick="batDauVuTruVoHan()">🌌 <span class="nav-txt">Vũ trụ 18 Thế giới</span></button>
-                <button class="nav-item" id="nav-scene" onclick="batDauMicroScene()">🎬 <span class="nav-txt">Hội thoại nối tiếp</span></button>
-                <button class="nav-item" id="nav-nuance" onclick="batDauSpotNuance()">🎯 <span class="nav-txt">Sửa lỗi sắc thái</span></button>
-                <button class="nav-item" id="nav-office" onclick="batDauKichBan('office')">🏢 <span class="nav-txt">Công sở</span></button>
-                <button class="nav-item" id="nav-hangout" onclick="batDauKichBan('hangout')">🍻 <span class="nav-txt">Tụ tập cuối tuần</span></button>
-                <button class="nav-item" id="nav-shopping" onclick="batDauKichBan('shopping')">🛍️ <span class="nav-txt">Mua sắm & Sale</span></button>
+                <button class="nav-item active" id="nav-home" onclick="veTrangChu(false)">🏡 <span class="nav-txt">Tổng quan & Phiên dở</span></button>
+                <button class="nav-item" id="nav-cosmos" onclick="batDauVuTruVoHan()">🌌 <span class="nav-txt">Vũ trụ Vô hạn Toàn cảnh</span></button>
+                <button class="nav-item" id="nav-scene" onclick="batDauMicroScene(false)">🎬 <span class="nav-txt">Chuỗi hội thoại nối tiếp</span></button>
+                <button class="nav-item" id="nav-office" onclick="batDauKichBan('office')">🏢 <span class="nav-txt">Công sở & Sự nghiệp</span></button>
+                <button class="nav-item" id="nav-hangout" onclick="batDauKichBan('hangout')">🍻 <span class="nav-txt">Đời sống & Văn hóa</span></button>
+                <button class="nav-item" id="nav-shopping" onclick="batDauKichBan('shopping')">🛍️ <span class="nav-txt">Ẩm thực, Vật dụng & Sale</span></button>
                 <button class="nav-item" id="nav-history" onclick="moModalLichSu()">📜 <span class="nav-txt">Sổ tay từ (<span id="side-hist-cnt">0</span>)</span></button>
                 <button class="nav-item" id="nav-rank" onclick="moModalXepHang()">🏆 <span class="nav-txt">Xếp hạng</span></button>
-                <button class="nav-item" id="nav-tools" onclick="moModalCongCu()">⚙️ <span class="nav-txt">Tùy chỉnh & Sao lưu</span></button>
+                <button class="nav-item" id="nav-tools" onclick="moModalCongCu()">⚙️ <span class="nav-txt">Giao diện & Sao lưu</span></button>
             </nav>
 
             <div class="sidebar-stats-card">
@@ -944,12 +438,13 @@
         <main class="main-area">
             <div class="top-banner">
                 <div>
-                    <h2 class="welcome-title">✨ Không gian luyện từ & sắc thái</h2>
-                    <p class="welcome-sub">23 bảng màu ngọt ngào & hiện đại, 13 kiểu bố cục linh hoạt, 18 thế giới & Boss 45s.</p>
+                    <h2 class="welcome-title">✨ Không gian luyện từ vô hạn</h2>
+                    <p class="welcome-sub">Mọi chế độ đều chạy vô hạn đa biến thể, lưu riêng từng phiên làm dở & cho chọn giao diện khi về trang chủ.</p>
                 </div>
                 <div class="top-actions">
+                    <button class="pill-tag" id="btn-top-resume" style="display:none; background:var(--accent-amber-soft); border-color:var(--accent-amber); color:var(--accent-amber);" onclick="tiepTucPhienDo()">⏯️ Tiếp tục phiên dở gần nhất</button>
                     <button class="pill-tag" onclick="ngauNhienGiaoDien()">🎲 Đổi ngẫu nhiên Màu & Bố cục</button>
-                    <button class="pill-tag" onclick="moModalCongCu()">🎨 Bảng chọn Màu & Bố cục</button>
+                    <button class="pill-tag" onclick="moModalCongCu()">🎨 Chọn Màu & Bố cục</button>
                     <div class="meta-pill-box">
                         <span id="hud-top-meta">0 từ đã lưu • Bố cục: Sidebar Trái</span>
                         <span id="hud-top-badge">🥉 Tân binh Slang & Idioms</span>
@@ -959,13 +454,12 @@
 
             <section class="cosmos-banner">
                 <div>
-                    <h2>🌌 VŨ TRỤ VÔ HẠN TOÀN DIỆN (TRỘN CẢ 18 THẾ GIỚI)</h2>
-                    <p>Trộn ngẫu nhiên không giới hạn cả 18 thế giới giao tiếp & từ vựng — mỗi lượt là một tình huống tươi mới.</p>
+                    <h2>🌌 VŨ TRỤ VÔ HẠN TOÀN CẢNH (VĂN HÓA • ĐỜI SỐNG • KỲ QUAN • ẨM THỰC • CẢM XÚC...)</h2>
+                    <p>Tổ hợp đa khung câu vô tận — không dừng lại, không lặp một khuôn mẫu.</p>
                 </div>
-                <button class="btn-cosmos" onclick="batDauVuTruVoHan()">🚀 Vào Vũ trụ 18 Thế giới</button>
+                <button class="btn-cosmos" onclick="batDauVuTruVoHan()">🚀 Vào Vũ trụ Vô hạn</button>
             </section>
 
-            <!-- BOSS ARENA 45s -->
             <section id="boss-arena">
                 <div class="boss-forge-spark" id="boss-spark"></div>
                 <div class="boss-top">
@@ -995,8 +489,19 @@
                 <div class="boss-opts" id="boss-options"></div>
             </section>
 
-            <!-- HOME DASHBOARD -->
             <div id="nhap-du-lieu">
+                <section class="resume-card" id="resume-sessions-card">
+                    <div class="card-header-row" style="margin-bottom:4px;">
+                        <h2>⏯️ Các phiên đang làm dở theo từng chế độ / hệ thống (<span id="resume-cnt-pill">0</span>)</h2>
+                        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                            <button class="btn-prev" onclick="moModalCongCu()">🎨 Chọn giao diện</button>
+                            <button class="btn-prev" style="background:#fbe4e0; color:#993524;" onclick="xoaTatCaPhienDo()">🗑️ Xóa tất cả</button>
+                        </div>
+                    </div>
+                    <div style="font-size:12px; color:var(--muted);">Nhảy qua lại nhiều chế độ/hệ thống vẫn giữ từng phiên để bạn mở lại đúng câu đang làm dở.</div>
+                    <div class="resume-list" id="resume-sessions-list"></div>
+                </section>
+
                 <section class="cozy-card">
                     <div class="card-header-row">
                         <h2>🏝️ Vùng đất chuyên đề (Bấm vào để học ngay)</h2>
@@ -1016,43 +521,39 @@
                 <div class="bento-grid">
                     <section class="cozy-card">
                         <div class="card-header-row">
-                            <h2>🔥 Slang & Idioms</h2>
-                            <span class="mini-link">3 kịch bản + Vô hạn</span>
+                            <h2>🔥 Chế độ Vô hạn theo mảng</h2>
+                            <span class="mini-link">Xoay vòng không giới hạn</span>
                         </div>
                         <button class="scenario-btn" onclick="batDauKichBan('office')">
-                            <strong>🏢 1. Sinh tồn nơi công sở</strong>
-                            <span>burn the midnight oil • circle back • touch base • on the same page • call it a day</span>
+                            <strong>🏢 1. Công sở, Học tập & Sự nghiệp</strong>
+                            <span>Deadline, trường học, phản biện, thương lượng, định hướng</span>
                         </button>
                         <button class="scenario-btn" onclick="batDauKichBan('hangout')">
-                            <strong>🍻 2. Tụ tập bạn bè cuối tuần</strong>
-                            <span>rain check • spill the tea • no-brainer • ghost • down to earth</span>
+                            <strong>🍻 2. Đời sống, Văn hóa & Cảm xúc</strong>
+                            <span>Bạn bè, biểu cảm, ranh giới, sẻ chia, xoay trục</span>
                         </button>
                         <button class="scenario-btn" onclick="batDauKichBan('shopping')">
-                            <strong>🛍️ 3. Mua sắm & Săn Sale</strong>
-                            <span>break the bank • rip-off • window shopping • steal • impulse buy</span>
+                            <strong>🛍️ 3. Ẩm thực, Vật dụng & Chi tiêu</strong>
+                            <span>Hương vị, chất liệu, món hời, giá trị thật, cân nhắc ví tiền</span>
                         </button>
                         <button class="btn-slang-inf" onclick="batDauVoHanSlang('all')">
-                            ♾️ Slang & Idioms Vô hạn (Xoay vòng cả 15 cụm)
+                            ♾️ Slang & Idioms Vô hạn (Biến thể không dứt)
                         </button>
                     </section>
 
                     <section class="cozy-card">
                         <div class="card-header-row">
-                            <h2>✨ Chế độ Khác biệt</h2>
-                            <span class="mini-link">Không trùng lặp</span>
+                            <h2>✨ Chế độ Khác biệt Vô hạn</h2>
+                            <span class="mini-link">Mạch dài & Đổi cảnh liên tục</span>
                         </div>
-                        <button class="mode-action-card" onclick="batDauMicroScene()">
-                            <strong>🎬 Hội thoại nối tiếp</strong>
-                            <span>Luyện từng lượt theo mạch đối thoại thực tế</span>
+                        <button class="mode-action-card" onclick="batDauMicroScene(false)">
+                            <strong>🎬 Hội thoại nối tiếp vô tận (mỗi mạch 7 lượt & tự nối cảnh mới)</strong>
+                            <span>Đi qua mở lời, xử lý tình huống, đổi góc nhìn, chốt hạ và sang mạch kế tiếp</span>
                         </button>
-                        <button class="mode-action-card" onclick="batDauSpotNuance()">
-                            <strong>🎯 Sửa lỗi sắc thái</strong>
-                            <span>Nhận diện câu lệch tông / dùng sai ngữ cảnh idiom & slang</span>
-                        </button>
-                        <div style="font-size:12px; font-weight:800; margin-top:4px;">🧩 Sinh câu theo chủ đề tự do</div>
+                        <div style="font-size:12px; font-weight:800; margin-top:8px;">🧩 Sinh câu vô hạn theo chủ đề tự do</div>
                         <div class="topic-row">
-                            <input type="text" class="topic-input" id="o-chu-de-dong" placeholder="VD: phỏng vấn, trễ hẹn, săn sale...">
-                            <button class="btn-cozy-green" onclick="batDauChuDeDong()">Sinh câu</button>
+                            <input type="text" class="topic-input" id="o-chu-de-dong" placeholder="VD: ẩm thực, kỳ quan, mưa giông, phỏng vấn...">
+                            <button class="btn-cozy-green" onclick="batDauChuDeDong()">Sinh vô hạn</button>
                         </div>
                     </section>
 
@@ -1064,7 +565,7 @@
                             </div>
                             <div class="boss-card-box">
                                 <div style="font-size:13px; line-height:1.45;">
-                                    45s mỗi lượt • Trộn Slang/Idioms, 18 thế giới & từ bạn đã lưu, tránh lặp câu liên tiếp.
+                                    45s mỗi lượt • Trộn Slang/Idioms, 18+ mảng thế giới & từ bạn đã lưu, tránh lặp liên tiếp.
                                 </div>
                                 <button class="btn-boss-45" onclick="batDauBossBattle(1)">⚔️ Bắt đầu đấu Boss (45s)</button>
                             </div>
@@ -1079,10 +580,176 @@
 
                 <section class="cozy-card">
                     <div class="card-header-row">
-                        <h2>🗺️ 18 Thế giới chủ đề (Làm 3 câu ở thế giới nào sẽ đánh dấu hoàn thành 🌸)</h2>
-                        <button class="btn-cozy-green" onclick="batDauVuTruVoHan()">🌌 Trộn cả 18 Thế giới</button>
+                        <h2>🗺️ 18+ Thế giới vô hạn (Động/thực vật, Kỳ quan, Ẩm thực, Hiện tượng, Thời tiết, Cảm xúc...)</h2>
+                        <button class="btn-cozy-green" onclick="batDauVuTruVoHan()">🌌 Trộn vô hạn tất cả</button>
                     </div>
                     <div class="worlds-wrap" id="worlds-grid"></div>
+                </section>
+
+                <section class="cozy-card">
+                    <div class="card-header-row">
+                        <h2>📌 Ôn từ vựng đơn đã dán</h2>
+                        <span class="mini-link" id="single-word-count-pill">126 từ vựng đơn</span>
+                    </div>
+                    <textarea id="du-lieu-tu-don" style="height:105px; font-size:13px;">Anh chị em ruột	Sibling
+Truyện ngụ ngôn	Fable
+Hình minh họa	Illustration
+Thể hiện, hiện thân	Embody
+Câu châm ngôn	Epigram
+Hiếm, không phổ biến	Uncommon
+Danh tiếng	Fame
+Chắc chắn, vững chắc	Firm
+Nền tảng	Foundations
+Lẽ thường, sự hiểu biết thông thường	Common sense
+Sắc sảo, khôn ngoan	Shrewd
+Những phát bắn; ly rượu nhỏ	Shots
+Miêu tả, đặc trưng hóa	Characterise
+Nhân loại, lòng nhân ái	Humanity
+Cửa hàng bán đồ ăn chế biến sẵn	Deli
+Đặc biệt là	Especially
+Tuổi trẻ, thanh niên	Youth
+Rượu, cồn	Alcohol
+Mở rộng	Broaden
+Chân trời	Horizon
+Chiều dài	Length
+Tỉnh	Province
+Suốt, xuyên suốt	Throughout
+Điểm thu hút, sự hấp dẫn	Attraction
+Thuyền gondola	Gondola
+Kênh đào	Canal
+Trong suốt	During
+Ẩm thực	Cuisine
+Giao thông, sự vận chuyển	Transportation
+Phương thức	Mode
+Du lịch bụi	Backpacking
+Sinh viên năm nhất	Freshman
+Có lẽ	Probably
+Đáng tin cậy	Reliable
+Tuân theo	Obey
+Quy định	Regulation
+Phù hợp	Appropriate
+Tuổi thơ	Childhood
+Đau đầu	Headache
+Gây khó chịu	Annoying
+Sự giúp đỡ	Assistance
+Bộ com-lê; phù hợp	Suit
+Chưa trưởng thành	Immature
+Lố bịch, nực cười	Ridiculous
+Sở hữu	Possess
+Rắn, chắc chắn	Solid
+Trường cao đẳng, đại học	College
+Nhai	Chew
+Đuổi theo	Chase
+Lắc, rung	Shake
+Xương	Bone
+Liếm	Lick
+Bàn chân động vật	Paw
+Lông thú	Fur
+Cây gậy; dính	Stick
+Gầm gừ	Growl
+Con sóc	Squirrel
+Sống, chưa nấu chín	Raw
+Một tá (12)	Dozen
+Nhà kho, chuồng trại	Barn
+Gỗ	Wood
+Chà xát	Rub
+Giường tầng	Bunk
+Thanh chắn bảo vệ	Guard rail
+Đau nhức	Sore
+Chôn	Bury
+Gai	Thorn
+La hét	Yell
+Văn hóa	Culture
+Thói quen, công việc thường lệ	Routine
+Cuộc phiêu lưu	Adventure
+Khám phá	Explore
+Món ăn; cái đĩa	Dish
+Nhật ký, tạp chí	Journal
+Sự nỗ lực	Effort
+Cuộc tranh luận, lý lẽ	Argument
+Biết ơn	Grateful
+Mối liên kết	Bond
+Sức mạnh	Strength
+Mong muốn, khao khát	Desire
+Cuộc thi, sự cạnh tranh	Competition
+Diễn xuất trong các vở kịch	Acting in plays
+Khoa học vũ trụ	Space science
+Điêu khắc tượng	Sculpting statues
+Truyện kỳ ảo, sự tưởng tượng	Fantasy
+Trí tuệ nhân tạo	Artificial intelligence
+Động vật hoang dã	Wildlife
+Kỹ thuật số	Digital
+Võ thuật	Martial arts
+Kiến trúc	Architecture
+Văn học	Literature
+Thí nghiệm	Experiment
+Tâm lý học	Psychology
+Người cố vấn	Mentor
+Mùi; ngửi	Smell
+Kho báu; trân trọng	Treasure
+Dịu dàng	Gentle
+Hào phóng	Generous
+Giàu lòng trắc ẩn	Compassionate
+Chu đáo	Thoughtful
+Có trách nhiệm	Responsible
+Khiêm tốn	Humble
+Biết đồng cảm	Empathetic
+Vị tha	Selfless
+Chân thành	Sincere
+Đáng tin cậy	Trustworthy
+Biết quan tâm	Considerate
+Vui vẻ	Cheerful
+Tha thứ	Forgive
+Linh hồn, tâm hồn	Soul
+Bạn đồng hành	Companion
+Người cố vấn	Advisor
+Người chăm sóc	Caregiver
+Hùng vĩ, tráng lệ	Majestic
+Hoài niệm	Nostalgic
+Khôn ngoan	Wise
+Đạt được	Achieve
+Chuyên nghiệp	Professional
+Liên tục, thường xuyên	Constantly
+Một cách nhiệt tình	Enthusiastically
+Đều đặn, ổn định	Steadily
+Tham gia	Participate
+Bằng phẳng; căn hộ	Flat
+Điểm số, cấp lớp	Grade
+Thiền	Meditate
+Học kỳ	Semester
+Ngoại trừ	Except
+Lỏng, rộng	Loose
+Mảnh, miếng	Piece
+Phanh, thắng xe	Brake
+Bổ sung, làm hoàn thiện	Complement
+Lời khen	Compliment
+Một cách tích cực	Positively
+Kỳ lạ	Strange
+Giao lộ, ngã tư	Intersection
+Hình mẫu lý tưởng	Role model
+Định nghĩa	Definition
+Tạo động lực, thúc đẩy	Motivate
+cái đĩa	Plate
+lan rộng; trải ra; phết	Spread
+ngớ ngẩn; ngốc nghếch	Silly
+người nổi tiếng	Celebrity
+hơi; một chút	Slightly
+lớn; rộng	Large
+bản phác thảo; phác họa	Sketch
+thanh bình; yên tĩnh	Serene
+Phiên bản	Version
+Hoàn thành; đáp ứng	Fulfill
+Thuốc giảm đau	Painkiller
+Hoàn toàn	Totally
+Chuyên môn; đặc sản	Specialty
+Nửa chừng; giữa đường	Halfway
+Vấn đề; quan trọng	Matters
+Phô trương; hào nhoáng	Flashy
+Ngoại hình; vẻ bề ngoài	Appearances
+Gần đây	Lately
+Nhịp độ; tốc độ	Pace
+Sắp xếp lại; cải tổ	Reshuffle</textarea>
+                    <button class="btn-cozy-green" style="width:100%; padding:11px;" onclick="batDauTuVungDon()">📌 Bắt đầu ôn từ vựng đơn đã dán</button>
                 </section>
 
                 <section class="cozy-card">
@@ -1094,7 +761,6 @@
                 </section>
             </div>
 
-            <!-- KHU VỰC HỌC -->
             <div id="hoc-khu-vuc">
                 <div class="study-top-bar">
                     <div style="display:flex; gap:7px; align-items:center; flex-wrap:wrap;">
@@ -1104,14 +770,13 @@
                     <div style="display:flex; gap:7px; align-items:center; flex-wrap:wrap;">
                         <span class="pill-tag pill-streak" id="streak-text">🔥 Chuỗi đúng: 0</span>
                         <button class="pill-tag" onclick="moModalLichSu()">📜 Đã học: <span id="study-hist-cnt">0</span></button>
-                        <button class="btn-prev" onclick="veTrangChu()">⬅️ Về tổng quan</button>
+                        <button class="btn-prev" onclick="veTrangChu(true)">🎨 Về trang chủ & Chọn giao diện</button>
+                        <button class="btn-prev" onclick="veTrangChu(false)">⬅️ Về trang chủ</button>
                     </div>
                 </div>
 
                 <div class="mode-switch">
                     <button class="mode-btn active" id="btn-mode-de" onclick="doiCheDo('de')">💡 Việt / IPA → Gõ Anh</button>
-                    <button class="mode-btn" id="btn-mode-reverse" onclick="doiCheDo('reverse')">🔄 Nghe / IPA → Chọn nghĩa Việt</button>
-                    <button class="mode-btn" id="btn-mode-nuance" onclick="doiCheDo('nuance')">🎯 Sửa lỗi sắc thái</button>
                     <button class="mode-btn" id="btn-mode-mau" onclick="doiCheDo('mau')">⚡ Nhìn mẫu & gõ quen tay</button>
                 </div>
 
@@ -1120,7 +785,8 @@
                         <input type="checkbox" id="chk-calm-mode" onchange="toggleCalmMode(this.checked)">
                         🌿 Chế độ Chữa lành (Tắt đếm chuỗi, giảm áp lực báo đỏ)
                     </label>
-                    <div style="display:flex; gap:6px; align-items:center;">
+                    <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+                        <button class="btn-prev" id="btn-doi-mach-scene" style="display:none;" onclick="batDauMicroScene(true)">🔀 Đổi mạch hội thoại khác</button>
                         <span style="color:var(--muted); font-weight:700;">Nhịp độ:</span>
                         <select class="voice-sel" id="sel-pace" onchange="doiNhipDo(this.value)">
                             <option value="gentle">🐢 Nhẹ nhàng (Mở sẵn gợi nhớ)</option>
@@ -1176,8 +842,6 @@
                         <div class="ipa-tip-drawer" id="ipa-tip-drawer"></div>
                     </div>
 
-                    <div id="choice-zone" style="display:none;"></div>
-                    <div id="nuance-explain"></div>
                     <div id="goi-y-box"></div>
 
                     <div class="cue-card">
@@ -1197,7 +861,6 @@
             </div>
         </main>
 
-        <!-- CỘT PHẢI CHO BỐ CỤC 3 CỘT -->
         <aside class="right-aside">
             <div style="font-weight:800; font-size:14px; color:var(--title-ink);">📌 Bảng theo dõi nhanh</div>
             <div class="tool-box">
@@ -1212,7 +875,6 @@
         </aside>
     </div>
 
-    <!-- MODALS -->
     <div class="modal-bg" id="modal-lich-su" onclick="if(event.target===this) dongModalLichSu()">
         <div class="modal-box">
             <div class="modal-head">
@@ -1306,7 +968,7 @@
             { id: "topbar", label: "⬆️ Thanh Ngang Trên" },
             { id: "editorial", label: "📰 Cột Phải Tạp Chí" },
             { id: "zen-focus", label: "🧘 Tập Trung Đơn Cột" },
-            { id: "bottom-dock", label: "Dock Nổi Phía Dưới" },
+            { id: "bottom-dock", label: "Dock 5. Thanh Nổi Phía Dưới" },
             { id: "icon-rail", label: "📏 Thanh Icon Gọn" },
             { id: "split-screen", label: "🌓 Chia Đôi Màn Hình" },
             { id: "bento-mosaic", label: "🍱 Lưới Bento Đa Cỡ" },
@@ -1319,225 +981,72 @@
 
         const KICH_BAN_SLANG_IDIOMS = {
             office: {
-                ten: "🏢 Kịch bản 1: Sinh tồn nơi công sở",
+                ten: "🏢 Vô hạn: Công sở, Học tập & Sự nghiệp",
                 items: [
-                    {
-                        term: "burn the midnight oil", kind: "idiom", tone: "💼 Công sở / Đời thường",
-                        viet: "Mình đã thức khuya làm việc để kịp bản trình bày sáng nay.",
-                        anh: "I burned the midnight oil to get the deck ready for this morning",
-                        meaningVi: "Thức khuya làm việc / học bài.",
-                        cue: "Đốt đèn dầu tới nửa đêm = thức khuya cày việc/học bài.",
-                        extraEx: "She's been burning the midnight oil all week for finals.",
-                        collocations: "study late, pull an all-nighter",
-                        nuanceBad: "I burned the midnight oil to take a quick afternoon nap.",
-                        nuanceWhy: "'Burn the midnight oil' chỉ dùng khi thức khuya làm việc/học tập, không dùng cho việc ngủ.",
-                        tip: "<b>Idiom:</b> <code>burn the midnight oil</code> = thức khuya làm việc/học bài."
-                    },
-                    {
-                        term: "circle back", kind: "phrasal verb", tone: "💼 Công sở lịch sự",
-                        viet: "Chúng ta hãy quay lại bàn bạc vấn đề này sau khi có số liệu mới.",
-                        anh: "Let's circle back on this once we have the updated numbers",
-                        meaningVi: "Quay lại bàn bạc vấn đề này sau.",
-                        cue: "Vẽ vòng quay lại điểm cũ = quay lại bàn bạc sau.",
-                        extraEx: "Can we circle back to your proposal tomorrow morning?",
-                        collocations: "circle back on/to + topic, follow up",
-                        nuanceBad: "Let's circle back on this by never mentioning it again.",
-                        nuanceWhy: "'Circle back' nghĩa là hẹn quay lại trao đổi sau, không phải bỏ qua vĩnh viễn.",
-                        tip: "<b>Phrasal verb:</b> <code>circle back</code> = quay lại bàn bạc vấn đề này sau."
-                    },
-                    {
-                        term: "touch base", kind: "idiom", tone: "💼 Công sở lịch sự",
-                        viet: "Mình nhắn để liên lạc nhanh cập nhật tình hình dự án hôm nay.",
-                        anh: "Just touching base to see how the project is moving today",
-                        meaningVi: "Liên lạc nhanh để cập nhật tình hình.",
-                        cue: "Chạm nhanh rồi đi tiếp = hỏi thăm/cập nhật ngắn gọn.",
-                        extraEx: "I'll touch base with the design team before lunch.",
-                        collocations: "touch base with someone, quick check-in",
-                        nuanceBad: "Let's touch base for four hours to rewrite the entire strategy.",
-                        nuanceWhy: "'Touch base' dùng cho cuộc trao đổi ngắn gọn cập nhật nhanh, không dùng cho họp dài.",
-                        tip: "<b>Idiom:</b> <code>touch base</code> = liên lạc nhanh để cập nhật tình hình."
-                    },
-                    {
-                        term: "on the same page", kind: "idiom", tone: "💼 Công sở / Giao tiếp",
-                        viet: "Để tránh lệch ý, hãy đảm bảo cả nhóm đang cùng chung quan điểm.",
-                        anh: "Let's make sure we're all on the same page before moving ahead",
-                        meaningVi: "Cùng chung quan điểm, hiểu ý nhau.",
-                        cue: "Cùng nhìn chung một trang = đồng quan điểm, hiểu ý.",
-                        extraEx: "It took a quick call to get everyone on the same page.",
-                        collocations: "get/be on the same page, aligned",
-                        nuanceBad: "We are on the same page because we completely disagree on everything.",
-                        nuanceWhy: "'On the same page' mang nghĩa thống nhất và hiểu ý nhau.",
-                        tip: "<b>Idiom:</b> <code>on the same page</code> = cùng chung quan điểm, hiểu ý nhau."
-                    },
-                    {
-                        term: "call it a day", kind: "idiom", tone: "😊 Thân mật / Công sở",
-                        viet: "Xong mục này rồi thì kết thúc công việc trong ngày và nghỉ ngơi thôi.",
-                        anh: "Once this is wrapped up, let's call it a day and rest",
-                        meaningVi: "Kết thúc công việc trong ngày, nghỉ ngơi thôi.",
-                        cue: "Chốt hạ ngày làm việc = dừng việc, nghỉ ngơi.",
-                        extraEx: "We've been editing since nine — let's call it a day.",
-                        collocations: "wrap up, clock out",
-                        nuanceBad: "It's 8 AM and we haven't started yet, so let's call it a day.",
-                        nuanceWhy: "'Call it a day' dùng khi đã làm được một phần việc và quyết định dừng lại nghỉ.",
-                        tip: "<b>Idiom:</b> <code>call it a day</code> = kết thúc công việc trong ngày, nghỉ ngơi thôi."
-                    }
+                    { term: "burn the midnight oil", kind: "idiom", tone: "💼 Công sở / Học tập", viet: "Mình đã thức khuya làm việc để kịp bản trình bày sáng nay.", anh: "I burned the midnight oil to get the deck ready for this morning", meaningVi: "Thức khuya làm việc / học bài.", cue: "Đốt đèn dầu tới nửa đêm — thức khuya cày việc/học bài.", extraEx: "She's been burning the midnight oil all week for finals.", collocations: "study late, pull an all-nighter", tip: "<b>Nghĩa:</b> Thức khuya làm việc hoặc học bài." },
+                    { term: "circle back", kind: "phrasal verb", tone: "💼 Công sở lịch sự", viet: "Chúng ta hãy quay lại bàn bạc vấn đề này sau khi có số liệu mới.", anh: "Let's circle back on this once we have the updated numbers", meaningVi: "Quay lại bàn bạc vấn đề này sau.", cue: "Vẽ vòng quay lại điểm cũ — quay lại bàn bạc sau.", extraEx: "Can we circle back to your proposal tomorrow morning?", collocations: "circle back on/to + topic, follow up", tip: "<b>Nghĩa:</b> Quay lại bàn bạc vấn đề này sau." },
+                    { term: "touch base", kind: "idiom", tone: "💼 Công sở lịch sự", viet: "Mình nhắn để liên lạc nhanh cập nhật tình hình dự án hôm nay.", anh: "Just touching base to see how the project is moving today", meaningVi: "Liên lạc nhanh để cập nhật tình hình.", cue: "Chạm nhanh rồi đi tiếp — hỏi thăm/cập nhật ngắn gọn.", extraEx: "I'll touch base with the design team before lunch.", collocations: "touch base with someone, quick check-in", tip: "<b>Nghĩa:</b> Liên lạc nhanh để cập nhật tình hình." },
+                    { term: "on the same page", kind: "idiom", tone: "💼 Công sở / Giao tiếp", viet: "Để tránh lệch ý, hãy đảm bảo cả nhóm đang cùng chung quan điểm.", anh: "Let's make sure we're all on the same page before moving ahead", meaningVi: "Cùng chung quan điểm, hiểu ý nhau.", cue: "Cùng nhìn chung một trang — đồng quan điểm, hiểu ý.", extraEx: "It took a quick call to get everyone on the same page.", collocations: "get/be on the same page, aligned", tip: "<b>Nghĩa:</b> Cùng chung quan điểm, hiểu ý nhau." },
+                    { term: "call it a day", kind: "idiom", tone: "😊 Thân mật / Công sở", viet: "Xong mục này rồi thì kết thúc công việc trong ngày và nghỉ ngơi thôi.", anh: "Once this is wrapped up, let's call it a day and rest", meaningVi: "Kết thúc công việc trong ngày, nghỉ ngơi thôi.", cue: "Chốt hạ ngày làm việc — dừng việc, nghỉ ngơi.", extraEx: "We've been editing since nine — let's call it a day.", collocations: "wrap up, clock out", tip: "<b>Nghĩa:</b> Kết thúc công việc trong ngày, nghỉ ngơi thôi." }
                 ]
             },
             hangout: {
-                ten: "🍻 Kịch bản 2: Tụ tập bạn bè cuối tuần",
+                ten: "🍻 Vô hạn: Đời sống, Văn hóa & Cảm xúc",
                 items: [
-                    {
-                        term: "rain check", kind: "idiom", tone: "🌿 Nhẹ nhàng / Khéo léo",
-                        viet: "Tối nay mình bận mất rồi, xin hẹn dịp khác nhé.",
-                        anh: "Something came up tonight, so can we take a rain check",
-                        meaningVi: "Hẹn dịp khác nhé (từ chối khéo lời mời).",
-                        cue: "Phiếu dời lịch khi mưa = hẹn dịp khác cho khéo.",
-                        extraEx: "Mind if I take a rain check on dinner this Friday?",
-                        collocations: "take/get a rain check on something",
-                        nuanceBad: "I never want to see you again, so let's take a rain check.",
-                        nuanceWhy: "'Take a rain check' là cách từ chối khéo nhưng vẫn giữ thiện chí gặp lại dịp sau.",
-                        tip: "<b>Idiom:</b> <code>take a rain check</code> = hẹn dịp khác nhé."
-                    },
-                    {
-                        term: "spill the tea", kind: "slang", tone: "😜 Đùa vui / Slang",
-                        viet: "Cuối tuần gặp nhau kể chuyện hóng hớt đi, dạo này có tin gì hot không?",
-                        anh: "Come spill the tea this weekend — what's been going on lately",
-                        meaningVi: "Kể chuyện hóng hớt hoặc chia sẻ bí mật.",
-                        cue: "'Đổ trà' ra tám chuyện = kể chuyện hóng hớt, bí mật.",
-                        extraEx: "Come on, spill the tea! How did the first date go?",
-                        collocations: "dish the dirt, share gossip",
-                        nuanceBad: "Dear Board of Directors, please spill the tea on Q4 audit compliance.",
-                        nuanceWhy: "'Spill the tea' là slang suồng sã với bạn bè, không dùng trong văn bản trang trọng.",
-                        tip: "<b>Slang:</b> <code>spill the tea</code> = kể chuyện hóng hớt hoặc chia sẻ bí mật."
-                    },
-                    {
-                        term: "no-brainer", kind: "slang", tone: "😊 Thân mật / Đời thường",
-                        viet: "Quán cà phê yên tĩnh ngay gần nhà thì chọn đi luôn là quyết định quá dễ dàng.",
-                        anh: "Picking that quiet cafe nearby is a total no-brainer",
-                        meaningVi: "Quyết định quá dễ dàng, không cần suy nghĩ nhiều.",
-                        cue: "Không cần nghĩ ngợi nhiều = lựa chọn quá rõ ràng, dễ dàng.",
-                        extraEx: "At half price, buying the yearly pass was a no-brainer.",
-                        collocations: "a total/complete no-brainer, obvious choice",
-                        nuanceBad: "Choosing between two identical options took me three weeks — a total no-brainer.",
-                        nuanceWhy: "'No-brainer' chỉ quyết định dễ dàng đến mức không cần đắn đo.",
-                        tip: "<b>Slang:</b> <code>no-brainer</code> = quyết định quá dễ dàng, không cần suy nghĩ nhiều."
-                    },
-                    {
-                        term: "ghost", kind: "slang", tone: "😜 Đùa vui / Slang",
-                        viet: "Cậu ấy bỗng dưng biến mất cắt đứt liên lạc không lý do sau buổi hẹn.",
-                        anh: "They just ghosted out of nowhere after we made plans",
-                        meaningVi: "Bỗng dưng biến mất, cắt đứt liên lạc không lý do.",
-                        cue: "Biến thành 'bóng ma' lặn mất tăm = cắt đứt liên lạc không lý do.",
-                        extraEx: "He replied once and then completely ghosted me.",
-                        collocations: "ghost someone, vanish without a trace",
-                        nuanceBad: "She politely emailed me two days early to cancel, so she ghosted me.",
-                        nuanceWhy: "Nếu đã báo hủy lịch sự trước thì không gọi là 'ghost'.",
-                        tip: "<b>Slang:</b> <code>ghost</code> = bỗng dưng biến mất, cắt đứt liên lạc không lý do."
-                    },
-                    {
-                        term: "down to earth", kind: "idiom", tone: "😊 Thân mật / Lời khen",
-                        viet: "Ai cũng quý cô ấy vì tính cách rất thực tế, gần gũi và khiêm tốn.",
-                        anh: "Everyone likes her because she's so down to earth",
-                        meaningVi: "Thực tế, gần gũi, khiêm tốn.",
-                        cue: "Chân chạm mặt đất = thực tế, gần gũi, khiêm tốn.",
-                        extraEx: "Despite his success, he remains remarkably down to earth.",
-                        collocations: "humble, approachable, grounded",
-                        nuanceBad: "He brags about his luxury watches constantly — so down to earth.",
-                        nuanceWhy: "'Down to earth' mô tả người khiêm tốn, giản dị, không phô trương.",
-                        tip: "<b>Idiom:</b> <code>down to earth</code> = thực tế, gần gũi, khiêm tốn."
-                    }
+                    { term: "rain check", kind: "idiom", tone: "🌿 Nhẹ nhàng / Khéo léo", viet: "Tối nay mình bận mất rồi, xin hẹn dịp khác nhé.", anh: "Something came up tonight, so can we take a rain check", meaningVi: "Hẹn dịp khác nhé (từ chối khéo lời mời).", cue: "Phiếu dời lịch khi mưa — hẹn dịp khác cho khéo.", extraEx: "Mind if I take a rain check on dinner this Friday?", collocations: "take/get a rain check on something", tip: "<b>Nghĩa:</b> Hẹn dịp khác nhé (từ chối khéo lời mời)." },
+                    { term: "spill the tea", kind: "slang", tone: "😜 Đùa vui / Slang", viet: "Cuối tuần gặp nhau kể chuyện hóng hớt đi, dạo này có tin gì hot không?", anh: "Come spill the tea this weekend — what's been going on lately", meaningVi: "Kể chuyện hóng hớt hoặc chia sẻ bí mật.", cue: "Đổ trà ra tám chuyện — kể chuyện hóng hớt, bí mật.", extraEx: "Come on, spill the tea! How did the first date go?", collocations: "dish the dirt, share gossip", tip: "<b>Nghĩa:</b> Kể chuyện hóng hớt hoặc chia sẻ bí mật." },
+                    { term: "no-brainer", kind: "slang", tone: "😊 Thân mật / Đời thường", viet: "Quán cà phê yên tĩnh ngay gần nhà thì chọn đi luôn là quyết định quá dễ dàng.", anh: "Picking that quiet cafe nearby is a total no-brainer", meaningVi: "Quyết định quá dễ dàng, không cần suy nghĩ nhiều.", cue: "Không cần nghĩ ngợi nhiều — lựa chọn quá rõ ràng, dễ dàng.", extraEx: "At half price, buying the yearly pass was a no-brainer.", collocations: "a total/complete no-brainer, obvious choice", tip: "<b>Nghĩa:</b> Quyết định quá dễ dàng, không cần suy nghĩ nhiều." },
+                    { term: "ghost", kind: "slang", tone: "😜 Đùa vui / Slang", viet: "Cậu ấy bỗng dưng biến mất cắt đứt liên lạc không lý do sau buổi hẹn.", anh: "They just ghosted out of nowhere after we made plans", meaningVi: "Bỗng dưng biến mất, cắt đứt liên lạc không lý do.", cue: "Biến thành bóng ma lặn mất tăm — cắt đứt liên lạc không lý do.", extraEx: "He replied once and then completely ghosted me.", collocations: "ghost someone, vanish without a trace", tip: "<b>Nghĩa:</b> Bỗng dưng biến mất, cắt đứt liên lạc không lý do." },
+                    { term: "down to earth", kind: "idiom", tone: "😊 Thân mật / Lời khen", viet: "Ai cũng quý cô ấy vì tính cách rất thực tế, gần gũi và khiêm tốn.", anh: "Everyone likes her because she's so down to earth", meaningVi: "Thực tế, gần gũi, khiêm tốn.", cue: "Chân chạm mặt đất — thực tế, gần gũi, khiêm tốn.", extraEx: "Despite his success, he remains remarkably down to earth.", collocations: "humble, approachable, grounded", tip: "<b>Nghĩa:</b> Thực tế, gần gũi, khiêm tốn." }
                 ]
             },
             shopping: {
-                ten: "🛍️ Kịch bản 3: Mua sắm & Săn Sale",
+                ten: "🛍️ Vô hạn: Ẩm thực, Vật dụng & Chi tiêu",
                 items: [
-                    {
-                        term: "break the bank", kind: "idiom", tone: "😊 Thân mật / Đời thường",
-                        viet: "Mình muốn mua món đồ tốt nhưng cũng không tốn quá nhiều tiền cháy túi.",
-                        anh: "I want something decent without breaking the bank",
-                        meaningVi: "Tốn quá nhiều tiền, cháy túi.",
-                        cue: "Làm vỡ cả ngân hàng = tốn quá nhiều tiền, cháy túi.",
-                        extraEx: "You can decorate a cozy room without breaking the bank.",
-                        collocations: "cost a fortune, affordable",
-                        nuanceBad: "This free sample is going to break the bank.",
-                        nuanceWhy: "'Break the bank' chỉ khoản chi tiêu quá lớn làm cạn ví.",
-                        tip: "<b>Idiom:</b> <code>break the bank</code> = tốn quá nhiều tiền, cháy túi."
-                    },
-                    {
-                        term: "rip-off", kind: "slang", tone: "😊 Thân mật / Đời thường",
-                        viet: "Giá này mà không kèm gì cả thì đúng là bị chém giá vô lý.",
-                        anh: "Paying that much for a basic item feels like a total rip-off",
-                        meaningVi: "Bị chém giá, món đồ đắt một cách vô lý.",
-                        cue: "Bị 'xé' tiền vô lý = bị chém giá đắt một cách vô lý.",
-                        extraEx: "Ten pounds for a tiny bottle of water is a daylight rip-off.",
-                        collocations: "a total rip-off, overpriced, bargain",
-                        nuanceBad: "Getting a designer coat for 90% off is a total rip-off.",
-                        nuanceWhy: "Giảm giá sâu là 'steal/bargain', còn 'rip-off' là bị hét giá quá đắt.",
-                        tip: "<b>Slang:</b> <code>rip-off</code> = bị chém giá, món đồ đắt một cách vô lý."
-                    },
-                    {
-                        term: "window shopping", kind: "noun", tone: "😊 Thân mật / Đời thường",
-                        viet: "Chiều nay mình chỉ đi ngắm đồ cho vui mắt chứ không mua đâu.",
-                        anh: "I'm just doing some window shopping this afternoon, not buying anything",
-                        meaningVi: "Đi ngắm đồ cho vui mắt chứ không mua.",
-                        cue: "Ngắm tủ kính trưng bày = đi ngắm đồ cho vui mắt chứ không mua.",
-                        extraEx: "We spent Sunday afternoon window shopping along Regent Street.",
-                        collocations: "go window shopping, browse around",
-                        nuanceBad: "I bought five bags of groceries while window shopping.",
-                        nuanceWhy: "'Window shopping' là chỉ dạo xem chứ không có ý định mua.",
-                        tip: "<b>Noun:</b> <code>window shopping</code> = đi ngắm đồ cho vui mắt chứ không mua."
-                    },
-                    {
-                        term: "steal", kind: "slang", tone: "😊 Thân mật / Slang",
-                        viet: "Săn được chiếc áo khoác tốt thế này với giá giảm sâu đúng là món hời.",
-                        anh: "Getting a jacket this good at half price is a real steal",
-                        meaningVi: "Món hời, mua được đồ tốt với giá cực rẻ.",
-                        cue: "Giá hời như 'ăn cắp' được = món hời, mua được đồ tốt với giá cực rẻ.",
-                        extraEx: "At twenty quid, that vintage lamp was an absolute steal.",
-                        collocations: "a real/absolute steal, great bargain",
-                        nuanceBad: "Paying triple the retail price for a scratched phone was a real steal.",
-                        nuanceWhy: "'A steal' nghĩa là mua được món hời giá rẻ bất ngờ.",
-                        tip: "<b>Slang:</b> <code>steal</code> = món hời, mua được đồ tốt với giá cực rẻ."
-                    },
-                    {
-                        term: "impulse buy", kind: "noun", tone: "😊 Thân mật / Đời thường",
-                        viet: "Chiếc túi này là mua sắm bốc đồng theo cảm hứng lúc lướt mạng.",
-                        anh: "This bag was a classic impulse buy while scrolling late at night",
-                        meaningVi: "Mua sắm bốc đồng theo cảm hứng.",
-                        cue: "Bốc hứng mua ngay = mua sắm bốc đồng theo cảm hứng.",
-                        extraEx: "Snacks near the checkout counter are designed as impulse buys.",
-                        collocations: "make an impulse buy, spontaneous purchase",
-                        nuanceBad: "After researching laptops for six months, I made an impulse buy.",
-                        nuanceWhy: "'Impulse buy' là mua ngẫu hứng tức thì không lên kế hoạch trước.",
-                        tip: "<b>Noun:</b> <code>impulse buy</code> = mua sắm bốc đồng theo cảm hứng."
-                    }
+                    { term: "break the bank", kind: "idiom", tone: "😊 Thân mật / Đời thường", viet: "Mình muốn mua món đồ tốt nhưng cũng không tốn quá nhiều tiền cháy túi.", anh: "I want something decent without breaking the bank", meaningVi: "Tốn quá nhiều tiền, cháy túi.", cue: "Làm vỡ cả ngân hàng — tốn quá nhiều tiền, cháy túi.", extraEx: "You can decorate a cozy room without breaking the bank.", collocations: "cost a fortune, affordable", tip: "<b>Nghĩa:</b> Tốn quá nhiều tiền, cháy túi." },
+                    { term: "rip-off", kind: "slang", tone: "😊 Thân mật / Đời thường", viet: "Giá này mà không kèm gì cả thì đúng là bị chém giá vô lý.", anh: "Paying that much for a basic item feels like a total rip-off", meaningVi: "Bị chém giá, món đồ đắt một cách vô lý.", cue: "Bị xé tiền vô lý — bị chém giá đắt một cách vô lý.", extraEx: "Ten pounds for a tiny bottle of water is a daylight rip-off.", collocations: "a total rip-off, overpriced, bargain", tip: "<b>Nghĩa:</b> Bị chém giá, món đồ đắt một cách vô lý." },
+                    { term: "window shopping", kind: "noun", tone: "😊 Thân mật / Đời thường", viet: "Chiều nay mình chỉ đi ngắm đồ cho vui mắt chứ không mua đâu.", anh: "I'm just doing some window shopping this afternoon, not buying anything", meaningVi: "Đi ngắm đồ cho vui mắt chứ không mua.", cue: "Ngắm tủ kính trưng bày — đi ngắm đồ cho vui mắt chứ không mua.", extraEx: "We spent Sunday afternoon window shopping along Regent Street.", collocations: "go window shopping, browse around", tip: "<b>Nghĩa:</b> Đi ngắm đồ cho vui mắt chứ không mua." },
+                    { term: "steal", kind: "slang", tone: "😊 Thân mật / Slang", viet: "Săn được chiếc áo khoác tốt thế này với giá giảm sâu đúng là món hời.", anh: "Getting a jacket this good at half price is a real steal", meaningVi: "Món hời, mua được đồ tốt với giá cực rẻ.", cue: "Giá hời bất ngờ — món hời, mua được đồ tốt với giá cực rẻ.", extraEx: "At twenty quid, that vintage lamp was an absolute steal.", collocations: "a real/absolute steal, great bargain", tip: "<b>Nghĩa:</b> Món hời, mua được đồ tốt với giá cực rẻ." },
+                    { term: "impulse buy", kind: "noun", tone: "😊 Thân mật / Đời thường", viet: "Chiếc túi này là mua sắm bốc đồng theo cảm hứng lúc lướt mạng.", anh: "This bag was a classic impulse buy while scrolling late at night", meaningVi: "Mua sắm bốc đồng theo cảm hứng.", cue: "Bốc hứng mua ngay — mua sắm bốc đồng theo cảm hứng.", extraEx: "Snacks near the checkout counter are designed as impulse buys.", collocations: "make an impulse buy, spontaneous purchase", tip: "<b>Nghĩa:</b> Mua sắm bốc đồng theo cảm hứng." }
                 ]
             }
         };
 
         const MICRO_SCENES = [
             {
-                ten: "🎬 Hội thoại 1: Kiểm tra tiến độ & Chốt nghỉ ngơi",
+                ten: "🎬 Mạch 1 (7 lượt nối tiếp): Rà soát tiến độ, trường học & chốt nhịp",
                 steps: [
-                    { viet: "Mình nhắn nhanh để xem tiến độ bản báo cáo hôm nay tới đâu rồi.", anh: "Just touching base to see how the report is moving today", term: "touch base", kind: "idiom", tone: "💼 Công sở", cue: "Bước 1: Hỏi thăm tiến độ ngắn gọn.", tip: "<b>Lượt 1/3:</b> Mở đầu nhẹ nhàng bằng <code>touch base</code>." },
-                    { viet: "Để tránh lệch ý, hãy đảm bảo cả hai đang cùng chung quan điểm nhé.", anh: "Let's make sure we're on the same page before wrapping up", term: "on the same page", kind: "idiom", tone: "💼 Công sở", cue: "Bước 2: Xác nhận thống nhất đầu việc.", tip: "<b>Lượt 2/3:</b> Chốt sự đồng thuận với <code>on the same page</code>." },
-                    { viet: "Xong phần này rồi thì kết thúc công việc hôm nay và nghỉ ngơi thôi.", anh: "Once this is done, let's call it a day and get some rest", term: "call it a day", kind: "idiom", tone: "😊 Thân mật", cue: "Bước 3: Đề nghị dừng làm việc để nghỉ.", tip: "<b>Lượt 3/3:</b> Kết thúc nhịp làm việc bằng <code>call it a day</code>." }
+                    { viet: "Mình nhắn nhanh để xem tiến độ bản báo cáo hôm nay tới đâu rồi.", anh: "Just touching base to see how the report is moving today", term: "touch base", kind: "idiom", tone: "💼 Lượt 1/7 • Mở lời", cue: "Hỏi thăm tiến độ ngắn gọn, không gây áp lực.", tip: "<b>Lượt 1/7:</b> Liên lạc nhanh cập nhật tình hình." },
+                    { viet: "Mình đã thức khuya làm việc để kịp bản trình bày sáng nay.", anh: "I burned the midnight oil to get the deck ready for this morning", term: "burn the midnight oil", kind: "idiom", tone: "💼 Lượt 2/7 • Giải trình", cue: "Kể lại nỗ lực làm khuya để kịp mốc sáng.", tip: "<b>Lượt 2/7:</b> Thức khuya làm việc." },
+                    { viet: "Để tránh lệch ý, hãy đảm bảo cả nhóm đang cùng chung quan điểm.", anh: "Let's make sure we're all on the same page before moving ahead", term: "on the same page", kind: "idiom", tone: "💼 Lượt 3/7 • Thống nhất", cue: "Rà lại sự đồng thuận trước khi đi tiếp.", tip: "<b>Lượt 3/7:</b> Cùng chung quan điểm, hiểu ý nhau." },
+                    { viet: "Chúng ta hãy quay lại bàn bạc vấn đề này sau khi có số liệu mới.", anh: "Let's circle back on this once we have the updated numbers", term: "circle back", kind: "phrasal verb", tone: "💼 Lượt 4/7 • Điều phối", cue: "Dời phần chưa đủ dữ liệu sang nhịp sau.", tip: "<b>Lượt 4/7:</b> Quay lại bàn bạc sau khi có số liệu." },
+                    { viet: "Khoan đã, đổi góc nhìn một chút — thử cách đơn giản hơn xem sao!", anh: "Hold on, look at it another way — let's try a simpler approach instead", term: "look at it another way", kind: "phrase", tone: "⚡ Lượt 5/7 • Xoay trục", cue: "Ngắt nhịp để đề xuất cách làm gọn hơn.", tip: "<b>Lượt 5/7:</b> Đổi góc nhìn và thử cách đơn giản hơn." },
+                    { viet: "Mình đồng ý chốt phương án này, miễn là chúng ta có mốc rà soát rõ.", anh: "I'm good with going with this option, provided that we set clear checkpoints", term: "provided that", kind: "phrase", tone: "🗣️ Lượt 6/7 • Thương lượng", cue: "Đặt điều kiện rõ ràng trước khi chốt.", tip: "<b>Lượt 6/7:</b> Đồng ý có điều kiện kèm theo." },
+                    { viet: "Xong mục này rồi thì kết thúc công việc trong ngày và nghỉ ngơi thôi.", anh: "Once this is wrapped up, let's call it a day and rest", term: "call it a day", kind: "idiom", tone: "😊 Lượt 7/7 • Chốt ngày", cue: "Kết thúc ngày làm việc để nghỉ ngơi.", tip: "<b>Lượt 7/7:</b> Kết thúc công việc trong ngày." }
                 ]
             },
             {
-                ten: "🎬 Hội thoại 2: Rủ đi chơi & Từ chối khéo",
+                ten: "🎬 Mạch 2 (7 lượt nối tiếp): Văn hóa, cảm xúc, từ chối khéo & lời chúc",
                 steps: [
-                    { viet: "Cuối tuần gặp nhau kể chuyện hóng hớt đi, dạo này có gì mới không?", anh: "Come spill the tea this weekend — what's been going on lately", term: "spill the tea", kind: "slang", tone: "😜 Slang", cue: "Bước 1: Lời rủ rê thân mật.", tip: "<b>Lượt 1/3:</b> Rủ bạn gặp mặt bằng <code>spill the tea</code>." },
-                    { viet: "Tối nay mình bận mất rồi, xin hẹn dịp khác nhé.", anh: "Something came up tonight, so can we take a rain check", term: "rain check", kind: "idiom", tone: "🌿 Khéo léo", cue: "Bước 2: Từ chối lịch sự, giữ thiện chí.", tip: "<b>Lượt 2/3:</b> Hẹn lại khéo léo bằng <code>take a rain check</code>." },
-                    { viet: "Tuần sau ghé quán cà phê yên tĩnh gần nhà là lựa chọn quá dễ dàng luôn.", anh: "Picking that quiet cafe next week is a total no-brainer", term: "no-brainer", kind: "slang", tone: "😊 Thân mật", cue: "Bước 3: Chốt lại cuộc hẹn tuần sau.", tip: "<b>Lượt 3/3:</b> Chốt kèo vui vẻ với <code>no-brainer</code>." }
+                    { viet: "Cuối tuần gặp nhau kể chuyện hóng hớt đi, dạo này có tin gì hot không?", anh: "Come spill the tea this weekend — what's been going on lately", term: "spill the tea", kind: "slang", tone: "😜 Lượt 1/7 • Rủ rê", cue: "Mở lời rủ bạn tám chuyện cuối tuần.", tip: "<b>Lượt 1/7:</b> Kể chuyện hóng hớt cuối tuần." },
+                    { viet: "Tối nay mình bận mất rồi, xin hẹn dịp khác nhé.", anh: "Something came up tonight, so can we take a rain check", term: "rain check", kind: "idiom", tone: "🌿 Lượt 2/7 • Khéo léo", cue: "Từ chối khéo nhưng vẫn giữ thiện chí gặp lại.", tip: "<b>Lượt 2/7:</b> Hẹn dịp khác khéo léo." },
+                    { viet: "Cậu ấy bỗng dưng biến mất cắt đứt liên lạc không lý do sau buổi hẹn.", anh: "They just ghosted out of nowhere after we made plans", term: "ghost", kind: "slang", tone: "😜 Lượt 3/7 • Kể chuyện", cue: "Kể thêm tình tiết người quen bỗng lặn mất.", tip: "<b>Lượt 3/7:</b> Bỗng dưng biến mất cắt liên lạc." },
+                    { viet: "Ai cũng quý cô ấy vì tính cách rất thực tế, gần gũi và khiêm tốn.", anh: "Everyone likes her because she's so down to earth", term: "down to earth", kind: "idiom", tone: "💛 Lượt 4/7 • Nhận xét", cue: "Đổi sang nhận xét tích cực về một người khác.", tip: "<b>Lượt 4/7:</b> Thực tế, gần gũi, khiêm tốn." },
+                    { viet: "Nếu hôm nay hơi quá tải, cứ chậm lại một nhịp nhé — mình luôn ở đây hỗ trợ.", anh: "If today feels a bit overwhelming, feel free to take things slowly — I'm right here if you need", term: "feel free to", kind: "phrase", tone: "💛 Lượt 5/7 • Sẻ chia", cue: "Trao quyền tự nhiên và trấn an cảm xúc.", tip: "<b>Lượt 5/7:</b> Cứ tự nhiên chậm lại và nhờ hỗ trợ." },
+                    { viet: "Quán cà phê yên tĩnh ngay gần nhà thì chọn đi luôn là quyết định quá dễ dàng.", anh: "Picking that quiet cafe nearby is a total no-brainer", term: "no-brainer", kind: "slang", tone: "😊 Lượt 6/7 • Chốt kèo", cue: "Chốt địa điểm hợp lý không cần đắn đo.", tip: "<b>Lượt 6/7:</b> Quyết định quá dễ dàng." },
+                    { viet: "Chúc bạn mọi việc suôn sẻ và sự bình yên ở chặng sắp tới nhé!", anh: "Wishing you smooth sailing and peace of mind for the road ahead", term: "smooth sailing", kind: "idiom", tone: "💛 Lượt 7/7 • Chúc lời", cue: "Gửi lời chúc ấm áp khép lại mạch này.", tip: "<b>Lượt 7/7:</b> Chúc mọi việc suôn sẻ và bình yên." }
                 ]
             },
             {
-                ten: "🎬 Hội thoại 3: Săn sale & Cân nhắc ngân sách",
+                ten: "🎬 Mạch 3 (7 lượt nối tiếp): Ẩm thực, vật dụng, săn sale & cân nhắc ngân sách",
                 steps: [
-                    { viet: "Chiều nay mình chỉ đi ngắm đồ cho vui mắt chứ không mua đâu.", anh: "I'm just doing some window shopping this afternoon, not buying anything", term: "window shopping", kind: "noun", tone: "😊 Đời thường", cue: "Bước 1: Nói rõ ý định dạo xem.", tip: "<b>Lượt 1/3:</b> Dùng <code>window shopping</code> khi chỉ đi ngắm." },
-                    { viet: "Săn được chiếc áo khoác tốt thế này với giá giảm sâu đúng là món hời.", anh: "Getting a jacket this good at half price is a real steal", term: "steal", kind: "slang", tone: "😊 Slang", cue: "Bước 2: Khen món đồ giảm giá tốt.", tip: "<b>Lượt 2/3:</b> Dùng <code>a real steal</code> cho món hời." },
-                    { viet: "Mình muốn mua món đồ tốt nhưng cũng không tốn quá nhiều tiền cháy túi.", anh: "I want something decent without breaking the bank", term: "break the bank", kind: "idiom", tone: "😊 Đời thường", cue: "Bước 3: Giữ mức chi tiêu hợp lý.", tip: "<b>Lượt 3/3:</b> Dùng <code>without breaking the bank</code> để giữ ngân sách." }
+                    { viet: "Chiều nay mình chỉ đi ngắm đồ cho vui mắt chứ không mua đâu.", anh: "I'm just doing some window shopping this afternoon, not buying anything", term: "window shopping", kind: "noun", tone: "😊 Lượt 1/7 • Khởi động", cue: "Đặt ranh giới từ đầu là chỉ đi ngắm.", tip: "<b>Lượt 1/7:</b> Chỉ đi ngắm đồ cho vui mắt." },
+                    { viet: "Món xoài chín này có vị chua thanh dịu nhẹ, rất hợp để làm nước ép mát lạnh.", anh: "This ripe mango tastes mildly tangy, making it great for making a refreshing drink", term: "mildly tangy", kind: "phrase", tone: "🍎 Lượt 2/7 • Ẩm thực", cue: "Mô tả vị giác tự nhiên của món ăn/thức uống.", tip: "<b>Lượt 2/7:</b> Có vị chua thanh dịu nhẹ." },
+                    { viet: "Săn được chiếc áo khoác tốt thế này với giá giảm sâu đúng là món hời.", anh: "Getting a jacket this good at half price is a real steal", term: "steal", kind: "slang", tone: "🛍️ Lượt 3/7 • Phát hiện", cue: "Thấy món giảm giá hời bất ngờ.", tip: "<b>Lượt 3/7:</b> Món hời giá tốt bất ngờ." },
+                    { viet: "Giá này mà không kèm gì cả thì đúng là bị chém giá vô lý.", anh: "Paying that much for a basic item feels like a total rip-off", term: "rip-off", kind: "slang", tone: "🛍️ Lượt 4/7 • Đánh giá", cue: "So sánh với một món khác bị hét giá cao.", tip: "<b>Lượt 4/7:</b> Bị chém giá vô lý." },
+                    { viet: "Chiếc túi này là mua sắm bốc đồng theo cảm hứng lúc lướt mạng.", anh: "This bag was a classic impulse buy while scrolling late at night", term: "impulse buy", kind: "noun", tone: "🛍️ Lượt 5/7 • Tự nhận", cue: "Nhắc lại bài học mua ngẫu hứng lần trước.", tip: "<b>Lượt 5/7:</b> Mua sắm bốc đồng theo cảm hứng." },
+                    { viet: "Mình đồng ý chốt phương án này, miễn là chia đôi ngân sách.", anh: "I'm good with going with this option, provided that splitting the cost evenly", term: "provided that", kind: "phrase", tone: "🗣️ Lượt 6/7 • Thương lượng", cue: "Đặt điều kiện rõ ràng trước khi mua chung.", tip: "<b>Lượt 6/7:</b> Đồng ý miễn là chia đôi chi phí." },
+                    { viet: "Mình muốn mua món đồ tốt nhưng cũng không tốn quá nhiều tiền cháy túi.", anh: "I want something decent without breaking the bank", term: "break the bank", kind: "idiom", tone: "😊 Lượt 7/7 • Chốt ví", cue: "Chốt nguyên tắc chi tiêu vừa túi tiền.", tip: "<b>Lượt 7/7:</b> Không tốn quá nhiều tiền cháy túi." }
                 ]
             }
         ];
@@ -1545,43 +1054,86 @@
         const THE_GIOI_18 = [
             { id: 1, icon: "🐾", name: "1. Động vật & Hoang dã", sub: "Thú rừng, thú cưng & biển" },
             { id: 2, icon: "🌿", name: "2. Thực vật & Rừng cây", sub: "Hoa cỏ, cây lá & thiên nhiên" },
-            { id: 3, icon: "🍎", name: "3. Trái cây, Rau củ & Vị", sub: "Chua ngọt, tươi ngon & vị giác" },
-            { id: 4, icon: "🎨", name: "4. Màu sắc & Chất liệu", sub: "Sắc độ, bề mặt & đồ vật" },
-            { id: 5, icon: "⛈️", name: "5. Tự nhiên & Thời tiết", sub: "Sương mù, gió mưa & thủy triều" },
-            { id: 6, icon: "👩‍⚕️", name: "6. Nghề nghiệp & Xã hội", sub: "Chuyên môn, xưởng & đời sống" },
-            { id: 7, icon: "☕", name: "7. Giao tiếp & Hỏi thăm", sub: "Chào hỏi & trò chuyện tự nhiên" },
-            { id: 8, icon: "💐", name: "8. Lời khen tinh tế", sub: "Ghi nhận gu thẩm mỹ & nỗ lực" },
+            { id: 3, icon: "🍎", name: "3. Ẩm thực, Trái cây & Vị", sub: "Chua ngọt, tươi ngon & vị giác" },
+            { id: 4, icon: "🎨", name: "4. Màu sắc, Vật dụng & Chất liệu", sub: "Sắc độ, bề mặt & đồ vật" },
+            { id: 5, icon: "⛈️", name: "5. Thời tiết & Hiện tượng", sub: "Sương mù, gió mưa & thủy triều" },
+            { id: 6, icon: "🎓", name: "6. Học tập, Trường học & Nghề nghiệp", sub: "Chuyên môn, lớp học & đời sống" },
+            { id: 7, icon: "☕", name: "7. Giao tiếp & Văn hóa", sub: "Chào hỏi & trò chuyện tự nhiên" },
+            { id: 8, icon: "💐", name: "8. Lời khen & Sắc thái tinh tế", sub: "Ghi nhận gu thẩm mỹ & nỗ lực" },
             { id: 9, icon: "🥂", name: "9. Lời chúc & Động viên", sub: "Khởi đầu mới & bình an" },
             { id: 10, icon: "🙅", name: "10. Từ chối khéo & Ranh giới", sub: "Khước từ nhẹ nhàng" },
-            { id: 11, icon: "💛", name: "11. Quan tâm & An ủi", sub: "Sẻ chia lúc mệt & nghỉ ngơi" },
+            { id: 11, icon: "💛", name: "11. Cảm xúc, Quan tâm & An ủi", sub: "Sẻ chia lúc mệt & nghỉ ngơi" },
             { id: 12, icon: "⚡", name: "12. Phản xạ & Xoay trục", sub: "Chuyển ý linh hoạt" },
             { id: 13, icon: "🗣️", name: "13. Tranh luận & Thương lượng", sub: "Đặt điều kiện & nhượng bộ" },
             { id: 14, icon: "💼", name: "14. Công sở & Vận hành", sub: "Tiến độ & phối hợp" },
-            { id: 15, icon: "🎭", name: "15. Nghệ thuật & Góc nhìn", sub: "Nhịp điệu & cảm hứng" },
+            { id: 15, icon: "🏛️", name: "15. Cảnh quan, Kỳ quan & Nghệ thuật", sub: "Không gian, di sản & cảm hứng" },
             { id: 16, icon: "🧭", name: "16. Sự nghiệp & Bước ngoặt", sub: "Lựa chọn & chặng mới" },
-            { id: 17, icon: "🧳", name: "17. Di chuyển & Dịch vụ", sub: "Đổi lịch & đường vòng" },
-            { id: 18, icon: "🩺", name: "18. Sức khỏe & Đời sống", sub: "Nhịp sống cân bằng" }
+            { id: 17, icon: "🧳", name: "17. Di chuyển, Sự vật & Dịch vụ", sub: "Đổi lịch & đường vòng" },
+            { id: 18, icon: "🩺", name: "18. Sức khỏe & Nhịp sống", sub: "Nhịp sống cân bằng" }
         ];
 
         const BO_SINH_CAU = {
-            1: { ten: "🐾 1. Động vật & Hoang dã", tone: "🌿 Tự nhiên", khung: [{ v: "{1} thường {2} khi {3}.", e: "{1} tend to {2} when {3}", cue: "tend to + V: thói quen loài vật.", tip: "<b>Thế giới 1:</b> <code>tend to + V</code>." }], slots: [[["Cáo đỏ", "Red foxes"], ["Cá heo", "Dolphins"], ["Chim cú", "Owls"]], [["giữ khoảng cách cảnh giác", "keep a cautious distance"], ["kiếm ăn vào lúc chạng vạng", "forage at dusk"]], [["trời chuyển lạnh", "the weather turns cold"], ["thủy triều dâng cao", "the tide comes in"]]] },
-            2: { ten: "🌿 2. Thực vật & Rừng cây", tone: "🌿 Tự nhiên", khung: [{ v: "Dưới tán {1}, {2} mọc dày đặc và {3}.", e: "Beneath the {1}, {2} grow thickly and {3}", cue: "Beneath + danh từ: dưới tán cây.", tip: "<b>Thế giới 2:</b> <code>Beneath + N</code>." }], slots: [[["rừng sồi già", "old oak trees"], ["rặng thông", "pine groves"]], [["dương xỉ", "ferns"], ["nấm dại", "wild mushrooms"]], [["tỏa hương dịu nhẹ", "give off a gentle scent"], ["xanh mướt mắt", "look lush and vibrant"]]] },
-            3: { ten: "🍎 3. Trái cây, Rau củ & Vị", tone: "😊 Đời thường", khung: [{ v: "Món {1} này có vị {2}, rất hợp để {3}.", e: "This {1} tastes {2}, making it great for {3}", cue: "taste + tính từ chỉ vị.", tip: "<b>Thế giới 3:</b> <code>taste + adj</code>." }], slots: [[["xoài chín", "ripe mango"], ["chanh dây", "passionfruit"]], [["chua thanh dịu nhẹ", "mildly tangy"], ["ngọt đậm tự nhiên", "naturally sweet"]], [["làm nước ép mát lạnh", "making a refreshing drink"], ["trộn salad buổi trưa", "tossing a light lunch salad"]]] },
-            4: { ten: "🎨 4. Màu sắc & Chất liệu", tone: "💐 Tinh tế", khung: [{ v: "Chiếc {1} bằng {2} tông {3} trông rất {4}.", e: "That {1} in {3} {2} looks really {4}", cue: "in + màu + chất liệu.", tip: "<b>Thế giới 4:</b> <code>in + màu + chất liệu</code>." }], slots: [[["áo khoác", "jacket"], ["chiếc túi", "bag"]], [["da mềm", "soft leather"], ["vải lanh", "linen"]], [["xanh rêu", "moss green"], ["be ấm", "warm beige"]], [["nhã nhặn", "understated"], ["dễ phối đồ", "versatile"]]] },
-            5: { ten: "⛈️ 5. Tự nhiên & Thời tiết", tone: "😊 Đời thường", khung: [{ v: "Sáng nay {1}, nên {2} trước khi ra ngoài.", e: "It's {1} this morning, so {2} before heading out", cue: "before heading out: trước khi ra ngoài.", tip: "<b>Thế giới 5:</b> <code>before heading out</code>." }], slots: [[["sương mù giăng nhẹ", "a light mist rolling in"], ["mưa lất phất", "drizzling steadily"]], [["nhớ mang áo khoác chống gió", "grab a windproof layer"], ["cầm theo ô gấp gọn", "take a compact umbrella"]]] },
-            6: { ten: "👩‍⚕️ 6. Nghề nghiệp & Xã hội", tone: "💼 Chuyên môn", khung: [{ v: "Làm {1} đòi hỏi {2} và khả năng {3}.", e: "Working as a {1} calls for {2} and {3}", cue: "call for: đòi hỏi, yêu cầu.", tip: "<b>Thế giới 6:</b> <code>call for + N</code>." }], slots: [[["kiến trúc sư", "architect"], ["nhà thiết kế sản phẩm", "product designer"]], [["sự kiên nhẫn", "patience"], ["óc quan sát tinh tế", "a sharp eye for detail"]], [["giải quyết vấn đề linh hoạt", "adaptable problem-solving"], ["phối hợp nhịp nhàng", "smooth teamwork"]]] },
-            7: { ten: "☕ 7. Giao tiếp & Hỏi thăm", tone: "😊 Thân mật", khung: [{ v: "Lâu rồi không gặp, dạo này {1} thế nào rồi?", e: "Long time no see — how has {1} been treating you", cue: "How has X been treating you?", tip: "<b>Thế giới 7:</b> Hỏi thăm tự nhiên kiểu UK." }], slots: [[["công việc mới", "the new role"], ["cuộc sống dạo này", "life lately"]]] },
-            8: { ten: "💐 8. Lời khen tinh tế", tone: "💐 Tinh tế", khung: [{ v: "Mình rất thích cách bạn {1} — trông {2} lắm!", e: "I really like how you {1} — it looks {2}", cue: "Khen vào chi tiết cụ thể.", tip: "<b>Thế giới 8:</b> <code>I really like how you + V</code>." }], slots: [[["sắp xếp góc làm việc này", "set up this workspace"], ["chọn tông màu hài hòa", "balanced the colour palette"]], [["rất có gu", "so tasteful"], ["đầy cảm hứng", "really inspiring"]]] },
-            9: { ten: "🥂 9. Lời chúc & Động viên", tone: "💛 Ấm áp", khung: [{ v: "Chúc bạn {1} và {2} ở chặng sắp tới nhé!", e: "Wishing you {1} and {2} for the road ahead", cue: "for the road ahead: chặng đường phía trước.", tip: "<b>Thế giới 9:</b> <code>for the road ahead</code>." }], slots: [[["mọi việc suôn sẻ", "smooth sailing"], ["những bước tiến vững vàng", "steady progress"]], [["sự bình yên", "peace of mind"], ["sự tự tin", "every confidence"]]] },
-            10: { ten: "🙅 10. Từ chối khéo & Ranh giới", tone: "🌿 Khéo léo", khung: [{ v: "Cảm ơn bạn đã rủ, nhưng lần này {1} vì {2}.", e: "Thanks for the invite, though I'll have to {1} since {2}", cue: "Từ chối nhẹ nhàng mà rõ ràng.", tip: "<b>Thế giới 10:</b> <code>I'll have to pass since...</code>" }], slots: [[["xin khất dịp khác", "pass this time"], ["hẹn lại khi khác", "sit this one out"]], [["mình cần giữ buổi tối yên tĩnh", "I need a quiet evening"], ["lịch của mình đã kín", "my schedule is already packed"]]] },
-            11: { ten: "💛 11. Quan tâm & An ủi", tone: "💛 Ấm áp", khung: [{ v: "Nếu {1}, cứ {2} nhé — mình luôn {3}.", e: "If {1}, feel free to {2} — I'm right {3}", cue: "feel free to + V: cứ tự nhiên.", tip: "<b>Thế giới 11:</b> <code>feel free to + V</code>." }], slots: [[["hôm nay hơi quá tải", "today feels a bit overwhelming"], ["cần một khoảng nghỉ ngắn", "you need a short breather"]], [["chậm lại một nhịp", "take things slowly"], ["nhắn cho mình bất cứ lúc nào", "drop me a line anytime"]], [["ở đây hỗ trợ", "here if you need"], ["ủng hộ bạn", "in your corner"]]] },
-            12: { ten: "⚡ 12. Phản xạ & Xoay trục", tone: "⚡ Linh hoạt", khung: [{ v: "Khoan đã, {1} — thử {2} xem sao!", e: "Hold on, {1} — let's try {2} instead", cue: "let's try X instead: thử cách khác.", tip: "<b>Thế giới 12:</b> <code>let's try X instead</code>." }], slots: [[["đổi góc nhìn một chút", "look at it another way"], ["đừng vội chốt sớm", "let's not rush that"]], [["cách đơn giản hơn", "a simpler approach"], ["làm từng bước nhỏ", "taking it step by step"]]] },
-            13: { ten: "🗣️ 13. Tranh luận & Thương lượng", tone: "💼 Lịch sự", khung: [{ v: "Mình đồng ý {1}, miễn là {2}.", e: "I'm good with {1}, provided that {2}", cue: "provided that: miễn là.", tip: "<b>Thế giới 13:</b> <code>provided that</code>." }], slots: [[["chốt phương án này", "going with this option"], ["chia đôi ngân sách", "splitting the cost evenly"]], [["chúng ta có mốc rà soát rõ", "we set clear checkpoints"], ["mọi người đều thống nhất", "everyone is on board"]]] },
-            14: { ten: "💼 14. Công sở & Vận hành", tone: "💼 Công sở", khung: [{ v: "Hiện tại {1}, nên {2}.", e: "Where things stand right now, {1}, so {2}", cue: "Where things stand right now.", tip: "<b>Thế giới 14:</b> Cập nhật tình hình." }], slots: [[["vài đầu mục đang chờ duyệt", "a few items are still pending"], ["nhịp làm việc khá ổn", "progress is fairly steady"]], [["mình sẽ báo lại cuối ngày", "I'll send an update by end of day"], ["chúng ta rà lại trước khi gửi", "we'll do a quick check first"]]] },
-            15: { ten: "🎭 15. Nghệ thuật & Góc nhìn", tone: "💐 Tinh tế", khung: [{ v: "Điều khiến tác phẩm này cuốn hút là {1} và {2}.", e: "What makes this piece stand out is {1} and {2}", cue: "stand out: nổi bật.", tip: "<b>Thế giới 15:</b> <code>What makes X stand out</code>." }], slots: [[["nhịp điệu kể chuyện rất riêng", "its distinct narrative rhythm"], ["cách dùng ánh sáng tiết chế", "how restrained the lighting is"]], [["cảm xúc để lại dư âm", "the lingering mood"], ["sự chân thật trong từng chi tiết", "honesty in the details"]]] },
-            16: { ten: "🧭 16. Sự nghiệp & Bước ngoặt", tone: "💼 Định hướng", khung: [{ v: "Đây là lúc tốt để {1} và {2}.", e: "It's a good moment to {1} and {2}", cue: "It's a good moment to + V.", tip: "<b>Thế giới 16:</b> <code>It's a good moment to + V</code>." }], slots: [[["tích lũy thêm kỹ năng cốt lõi", "build core skills"], ["mở rộng mạng lưới chuyên môn", "broaden your network"]], [["chọn hướng đi phù hợp lâu dài", "pick a path that fits long term"], ["lắng nghe nhịp điệu của chính mình", "follow your own pace"]]] },
-            17: { ten: "🧳 17. Di chuyển & Dịch vụ", tone: "😊 Đời thường", khung: [{ v: "Chuyến này {1}, nên mình phải {2}.", e: "This trip {1}, so I had to {2}", cue: "Dùng quá khứ đơn khi kể sự việc.", tip: "<b>Thế giới 17:</b> Quá khứ đơn." }], slots: [[["bị đổi giờ phút chót", "got pushed back at short notice"], ["đông hơn dự kiến", "was much busier than expected"]], [["tìm đường vòng khác", "find a detour"], ["sắp xếp lại lịch trình", "reshuffle the schedule"]]] },
-            18: { ten: "🩺 18. Sức khỏe & Đời sống", tone: "🌿 Cân bằng", khung: [{ v: "Duy trì {1} mỗi ngày giúp {2} rõ rệt.", e: "Keeping up {1} each day helps {2} noticeably", cue: "Keeping up + N + helps + V.", tip: "<b>Thế giới 18:</b> Thói quen lành mạnh." }], slots: [[["giấc ngủ đều đặn", "a steady sleep routine"], ["một cuốc đi bộ ngắn", "a short daily walk"]], [["tinh thần minh mẫn hơn", "clear your head"], ["giảm bớt căng thẳng", "ease tension"]]] }
+            1: { ten: "🐾 1. Động vật & Hoang dã", tone: "🌿 Tự nhiên", khung: [
+                { v: "{1} thường {2} khi {3}.", e: "{1} tend to {2} when {3}", cue: "Diễn tả thói quen tự nhiên của loài vật.", tip: "<b>Thế giới 1:</b> Thói quen tự nhiên của loài vật." },
+                { v: "Quan sát {1} {2} giữa {3} mang lại cảm giác rất yên bình.", e: "Watching {1} {2} amid {3} brings a quiet sense of calm", cue: "Khung câu miêu tả cảnh quan thiên nhiên yên bình.", tip: "<b>Thế giới 1:</b> Miêu tả cảnh quan thiên nhiên yên bình." }
+            ], slots: [[["Cáo đỏ", "Red foxes"], ["Cá heo", "Dolphins"], ["Chim cú", "Owls"]], [["giữ khoảng cách cảnh giác", "keep a cautious distance"], ["kiếm ăn vào lúc chạng vạng", "forage at dusk"]], [["trời chuyển lạnh", "the weather turns cold"], ["thủy triều dâng cao", "the tide comes in"]]] },
+            2: { ten: "🌿 2. Thực vật & Rừng cây", tone: "🌿 Tự nhiên", khung: [
+                { v: "Dưới tán {1}, {2} mọc dày đặc và {3}.", e: "Beneath the {1}, {2} grow thickly and {3}", cue: "Miêu tả thảm thực vật mọc bên dưới tán cây.", tip: "<b>Thế giới 2:</b> Miêu tả thảm thực vật bên dưới tán cây." },
+                { v: "Sau cơn mưa, {1} quanh {2} {3}.", e: "After the rain, {1} around the {2} {3}", cue: "Miêu tả thực vật sau mưa.", tip: "<b>Thế giới 2:</b> Cụm tính từ mô tả sau mưa." }
+            ], slots: [[["rừng sồi già", "old oak trees"], ["rặng thông", "pine groves"]], [["dương xỉ", "ferns"], ["nấm dại", "wild mushrooms"]], [["tỏa hương dịu nhẹ", "give off a gentle scent"], ["xanh mướt mắt", "look lush and vibrant"]]] },
+            3: { ten: "🍎 3. Ẩm thực, Trái cây & Vị", tone: "😊 Ẩm thực", khung: [
+                { v: "Món {1} này có vị {2}, rất hợp để {3}.", e: "This {1} tastes {2}, making it great for {3}", cue: "Miêu tả hương vị và cách dùng của món ăn/thức uống.", tip: "<b>Thế giới 3:</b> Miêu tả vị và cách dùng." },
+                { v: "Hương vị {1} của {2} khiến ai nếm thử cũng nhớ mãi.", e: "The {1} flavour of {2} lingers with anyone who tries it", cue: "Dư vị đọng lại sau khi nếm thử.", tip: "<b>Thế giới 3:</b> Dư vị đọng lại lâu." }
+            ], slots: [[["xoài chín", "ripe mango"], ["chanh dây", "passionfruit"], ["bánh mì nướng bơ", "buttered toast"]], [["chua thanh dịu nhẹ", "mildly tangy"], ["ngọt đậm tự nhiên", "naturally sweet"], ["thơm béo hài hòa", "rich and balanced"]], [["làm nước ép mát lạnh", "making a refreshing drink"], ["trộn salad buổi trưa", "tossing a light lunch salad"]]] },
+            4: { ten: "🎨 4. Màu sắc, Vật dụng & Chất liệu", tone: "💐 Tinh tế", khung: [
+                { v: "Chiếc {1} bằng {2} tông {3} trông rất {4}.", e: "That {1} in {3} {2} looks really {4}", cue: "Mô tả đồ vật theo chất liệu, màu sắc và cảm nhận.", tip: "<b>Thế giới 4:</b> Mô tả đồ vật, chất liệu và màu sắc." },
+                { v: "Vật dụng {1} này tuy {2} nhưng {3} trong sử dụng hằng ngày.", e: "This {1} item may seem {2}, yet it proves {3} in daily use", cue: "Tương phản giữa ấn tượng ban đầu và tính ứng dụng.", tip: "<b>Thế giới 4:</b> Tính ứng dụng trong đời sống." }
+            ], slots: [[["áo khoác", "jacket"], ["chiếc túi", "bag"], ["đèn bàn", "desk lamp"]], [["da mềm", "soft leather"], ["vải lanh", "linen"], ["gốm men mờ", "matte ceramic"]], [["xanh rêu", "moss green"], ["be ấm", "warm beige"], ["xám khói", "soft slate"]], [["nhã nhặn", "understated"], ["dễ phối đồ", "versatile"], ["bền bỉ", "durable"]]] },
+            5: { ten: "⛈️ 5. Thời tiết & Hiện tượng", tone: "😊 Thời tiết", khung: [
+                { v: "Sáng nay {1}, nên {2} trước khi ra ngoài.", e: "It's {1} this morning, so {2} before heading out", cue: "Nhắc nhở chuẩn bị đồ trước khi ra ngoài.", tip: "<b>Thế giới 5:</b> Chuẩn bị trước khi ra ngoài." },
+                { v: "Hiện tượng {1} khiến {2} trở nên khác hẳn thường lệ.", e: "The {1} made {2} look completely different from usual", cue: "Sự thay đổi khung cảnh do thời tiết/hiện tượng.", tip: "<b>Thế giới 5:</b> Khung cảnh thay đổi khác thường." }
+            ], slots: [[["sương mù giăng nhẹ", "a light mist rolling in"], ["mưa lất phất", "drizzling steadily"], ["gió lộng ven sông", "a brisk breeze blowing"]], [["nhớ mang áo khoác chống gió", "grab a windproof layer"], ["cầm theo ô gấp gọn", "take a compact umbrella"]], [["bầu trời buổi chiều", "the afternoon sky"], ["cả con phố", "the whole street"]]] },
+            6: { ten: "🎓 6. Học tập, Trường học & Nghề nghiệp", tone: "💼 Học tập & Nghề", khung: [
+                { v: "Làm {1} đòi hỏi {2} và khả năng {3}.", e: "Working as a {1} calls for {2} and {3}", cue: "Nói về yêu cầu của một nghề nghiệp.", tip: "<b>Thế giới 6:</b> Yêu cầu của một nghề nghiệp." },
+                { v: "Trong {1}, việc {2} giúp {3} rõ ràng hơn.", e: "In {1}, {2} helps {3} much more clearly", cue: "Hiệu quả của cách làm trong học tập/thực hành.", tip: "<b>Thế giới 6:</b> Giúp mọi thứ rõ ràng hơn." }
+            ], slots: [[["kiến trúc sư", "architect"], ["nhà thiết kế sản phẩm", "product designer"], ["giảng viên", "lecturer"]], [["sự kiên nhẫn", "patience"], ["óc quan sát tinh tế", "a sharp eye for detail"]], [["giải quyết vấn đề linh hoạt", "adaptable problem-solving"], ["phối hợp nhịp nhàng", "smooth teamwork"]], [["giờ thảo luận nhóm", "group seminars"], ["lớp thực hành", "practical workshops"]]] },
+            7: { ten: "☕ 7. Giao tiếp & Văn hóa", tone: "😊 Thân mật", khung: [
+                { v: "Lâu rồi không gặp, dạo này {1} thế nào rồi?", e: "Long time no see — how has {1} been treating you", cue: "Hỏi thăm tự nhiên khi lâu ngày gặp lại.", tip: "<b>Thế giới 7:</b> Hỏi thăm tự nhiên kiểu Anh–Anh." },
+                { v: "Trong văn hóa {1}, {2} thường được xem là {3}.", e: "In {1} culture, {2} is often seen as {3}", cue: "Nói về nét văn hóa thường gặp.", tip: "<b>Thế giới 7:</b> Nét văn hóa thường gặp." }
+            ], slots: [[["công việc mới", "the new role"], ["cuộc sống dạo này", "life lately"], ["việc học", "your studies"]], [["địa phương", "local"], ["đời sống", "everyday"]], [["mời trà đón khách", "offering tea to guests"], ["giữ lời đúng hẹn", "showing up right on time"]], [["cử chỉ hiếu khách", "a warm gesture"], ["sự tôn trọng", "a sign of respect"]]] },
+            8: { ten: "💐 8. Lời khen & Sắc thái tinh tế", tone: "💐 Tinh tế", khung: [
+                { v: "Mình rất thích cách bạn {1} — trông {2} lắm!", e: "I really like how you {1} — it looks {2}", cue: "Khen vào chi tiết cụ thể một cách tinh tế.", tip: "<b>Thế giới 8:</b> Khen vào chi tiết cụ thể." }
+            ], slots: [[["sắp xếp góc làm việc này", "set up this workspace"], ["chọn tông màu hài hòa", "balanced the colour palette"]], [["rất có gu", "so tasteful"], ["đầy cảm hứng", "really inspiring"]]] },
+            9: { ten: "🥂 9. Lời chúc & Động viên", tone: "💛 Ấm áp", khung: [
+                { v: "Chúc bạn {1} và {2} ở chặng sắp tới nhé!", e: "Wishing you {1} and {2} for the road ahead", cue: "Gửi lời chúc cho chặng đường phía trước.", tip: "<b>Thế giới 9:</b> Lời chúc cho chặng phía trước." }
+            ], slots: [[["mọi việc suôn sẻ", "smooth sailing"], ["những bước tiến vững vàng", "steady progress"]], [["sự bình yên", "peace of mind"], ["sự tự tin", "every confidence"]]] },
+            10: { ten: "🙅 10. Từ chối khéo & Ranh giới", tone: "🌿 Khéo léo", khung: [
+                { v: "Cảm ơn bạn đã rủ, nhưng lần này {1} vì {2}.", e: "Thanks for the invite, though I'll have to {1} since {2}", cue: "Từ chối nhẹ nhàng mà rõ ràng.", tip: "<b>Thế giới 10:</b> Từ chối khéo kèm lý do." }
+            ], slots: [[["xin khất dịp khác", "pass this time"], ["hẹn lại khi khác", "sit this one out"]], [["mình cần giữ buổi tối yên tĩnh", "I need a quiet evening"], ["lịch của mình đã kín", "my schedule is already packed"]]] },
+            11: { ten: "💛 11. Cảm xúc, Quan tâm & An ủi", tone: "💛 Cảm xúc", khung: [
+                { v: "Nếu {1}, cứ {2} nhé — mình luôn {3}.", e: "If {1}, feel free to {2} — I'm right {3}", cue: "Trấn an và sẵn sàng hỗ trợ khi cần.", tip: "<b>Thế giới 11:</b> Sẻ chia và động viên." }
+            ], slots: [[["hôm nay hơi quá tải", "today feels a bit overwhelming"], ["cần một khoảng nghỉ ngắn", "you need a short breather"]], [["chậm lại một nhịp", "take things slowly"], ["nhắn cho mình bất cứ lúc nào", "drop me a line anytime"]], [["ở đây hỗ trợ", "here if you need"], ["ủng hộ bạn", "in your corner"]]] },
+            12: { ten: "⚡ 12. Phản xạ & Xoay trục", tone: "⚡ Linh hoạt", khung: [
+                { v: "Khoan đã, {1} — thử {2} xem sao!", e: "Hold on, {1} — let's try {2} instead", cue: "Đề xuất đổi hướng hoặc thử cách khác.", tip: "<b>Thế giới 12:</b> Đề xuất thử cách khác." }
+            ], slots: [[["đổi góc nhìn một chút", "look at it another way"], ["đừng vội chốt sớm", "let's not rush that"]], [["cách đơn giản hơn", "a simpler approach"], ["làm từng bước nhỏ", "taking it step by step"]]] },
+            13: { ten: "🗣️ 13. Tranh luận & Thương lượng", tone: "💼 Lịch sự", khung: [
+                { v: "Mình đồng ý {1}, miễn là {2}.", e: "I'm good with {1}, provided that {2}", cue: "Đồng ý có điều kiện rõ ràng.", tip: "<b>Thế giới 13:</b> Đồng ý kèm điều kiện." }
+            ], slots: [[["chốt phương án này", "going with this option"], ["chia đôi ngân sách", "splitting the cost evenly"]], [["chúng ta có mốc rà soát rõ", "we set clear checkpoints"], ["mọi người đều thống nhất", "everyone is on board"]]] },
+            14: { ten: "💼 14. Công sở & Vận hành", tone: "💼 Công sở", khung: [
+                { v: "Hiện tại {1}, nên {2}.", e: "Where things stand right now, {1}, so {2}", cue: "Cập nhật tình hình hiện tại và bước tiếp theo.", tip: "<b>Thế giới 14:</b> Cập nhật tình hình và bước kế tiếp." }
+            ], slots: [[["vài đầu mục đang chờ duyệt", "a few items are still pending"], ["nhịp làm việc khá ổn", "progress is fairly steady"]], [["mình sẽ báo lại cuối ngày", "I'll send an update by end of day"], ["chúng ta rà lại trước khi gửi", "we'll do a quick check first"]]] },
+            15: { ten: "🏛️ 15. Cảnh quan, Kỳ quan & Nghệ thuật", tone: "💐 Cảnh quan & Kỳ quan", khung: [
+                { v: "Điều khiến {1} này cuốn hút là {2} và {3}.", e: "What makes this {1} stand out is {2} and {3}", cue: "Nêu điểm nổi bật tạo sức hút của tác phẩm/cảnh quan.", tip: "<b>Thế giới 15:</b> Điểm nổi bật tạo sức hút." }
+            ], slots: [[["kỳ quan", "landmark"], ["tác phẩm", "piece"], ["khung cảnh", "scenery"]], [["nhịp điệu kể chuyện rất riêng", "its distinct narrative rhythm"], ["quy mô kiến trúc ấn tượng", "its striking scale"]], [["cảm xúc để lại dư âm", "the lingering mood"], ["sự chân thật trong từng chi tiết", "honesty in the details"]]] },
+            16: { ten: "🧭 16. Sự nghiệp & Bước ngoặt", tone: "💼 Định hướng", khung: [
+                { v: "Đây là lúc tốt để {1} và {2}.", e: "It's a good moment to {1} and {2}", cue: "Nhận định thời điểm phù hợp để phát triển.", tip: "<b>Thế giới 16:</b> Thời điểm phù hợp để phát triển." }
+            ], slots: [[["tích lũy thêm kỹ năng cốt lõi", "build core skills"], ["mở rộng mạng lưới chuyên môn", "broaden your network"]], [["chọn hướng đi phù hợp lâu dài", "pick a path that fits long term"], ["lắng nghe nhịp điệu của chính mình", "follow your own pace"]]] },
+            17: { ten: "🧳 17. Di chuyển, Sự vật & Dịch vụ", tone: "😊 Đời thường", khung: [
+                { v: "Chuyến này {1}, nên mình phải {2}.", e: "This trip {1}, so I had to {2}", cue: "Kể sự thay đổi chuyến đi và cách xoay xở.", tip: "<b>Thế giới 17:</b> Xoay xở khi chuyến đi thay đổi." }
+            ], slots: [[["bị đổi giờ phút chót", "got pushed back at short notice"], ["đông hơn dự kiến", "was much busier than expected"]], [["tìm đường vòng khác", "find a detour"], ["sắp xếp lại lịch trình", "reshuffle the schedule"]]] },
+            18: { ten: "🩺 18. Sức khỏe & Nhịp sống", tone: "🌿 Cân bằng", khung: [
+                { v: "Duy trì {1} mỗi ngày giúp {2} rõ rệt.", e: "Keeping up {1} each day helps {2} noticeably", cue: "Thói quen hằng ngày giúp cải thiện nhịp sống.", tip: "<b>Thế giới 18:</b> Thói quen hằng ngày tốt cho nhịp sống." }
+            ], slots: [[["giấc ngủ đều đặn", "a steady sleep routine"], ["một cuốc đi bộ ngắn", "a short daily walk"]], [["tinh thần minh mẫn hơn", "clear your head"], ["giảm bớt căng thẳng", "ease tension"]]] }
         };
 
         const IPA_GUIDES = {
@@ -1640,7 +1192,48 @@
             "half": "hɑːf", "price": "praɪs", "real": "rɪəl", "bag": "bæɡ", "classic": "ˈklæsɪk",
             "scrolling": "ˈskrəʊlɪŋ", "late": "leɪt", "night": "naɪt", "report": "rɪˈpɔːt", "done": "dʌn",
             "next": "nekst", "week": "wiːk", "honestly": "ˈɒnɪstli", "moment": "ˈməʊmənt",
-            "fair": "feə", "way": "weɪ", "talking": "ˈtɔːkɪŋ", "use": "juːz", "naturally": "ˈnætʃrəli"
+            "fair": "feə", "way": "weɪ", "talking": "ˈtɔːkɪŋ", "use": "juːz", "naturally": "ˈnætʃrəli",
+            "sibling": "ˈsɪblɪŋ", "fable": "ˈfeɪbl", "illustration": "ˌɪləˈstreɪʃn", "embody": "ɪmˈbɒdi",
+            "epigram": "ˈepɪɡræm", "uncommon": "ʌnˈkɒmən", "fame": "feɪm", "firm": "fɜːm",
+            "foundations": "faʊnˈdeɪʃnz", "common": "ˈkɒmən", "sense": "sens", "shrewd": "ʃruːd",
+            "shots": "ʃɒts", "characterise": "ˈkærəktəraɪz", "humanity": "hjuːˈmænəti", "deli": "ˈdeli",
+            "especially": "ɪˈspeʃəli", "youth": "juːθ", "alcohol": "ˈælkəhɒl", "broaden": "ˈbrɔːdn",
+            "horizon": "həˈraɪzn", "length": "leŋθ", "province": "ˈprɒvɪns", "throughout": "θruːˈaʊt",
+            "attraction": "əˈtrækʃn", "gondola": "ˈɡɒndələ", "canal": "kəˈnæl", "during": "ˈdjʊərɪŋ",
+            "cuisine": "kwɪˈziːn", "transportation": "ˌtrænspɔːˈteɪʃn", "mode": "məʊd", "backpacking": "ˈbækˌpækɪŋ",
+            "freshman": "ˈfreʃmən", "probably": "ˈprɒbəbli", "reliable": "rɪˈlaɪəbl", "obey": "əˈbeɪ",
+            "regulation": "ˌreɡjəˈleɪʃn", "appropriate": "əˈprəʊpriət", "childhood": "ˈtʃaɪldhʊd", "headache": "ˈhederk",
+            "annoying": "əˈnɔɪɪŋ", "assistance": "əˈsɪstəns", "suit": "suːt", "immature": "ˌɪməˈtʃʊə",
+            "ridiculous": "rɪˈdɪkjələs", "possess": "pəˈzes", "solid": "ˈsɒlɪd", "college": "ˈkɒlɪdʒ",
+            "chew": "tʃuː", "chase": "tʃeɪs", "shake": "ʃeɪk", "bone": "bəʊn", "lick": "lɪk",
+            "paw": "pɔː", "fur": "fɜː", "stick": "stɪk", "growl": "ɡraʊl", "squirrel": "ˈskwɪrəl",
+            "raw": "rɔː", "dozen": "ˈdʌzn", "barn": "bɑːn", "wood": "wʊd", "rub": "rʌb",
+            "bunk": "bʌŋk", "guard": "ɡɑːd", "rail": "reɪl", "sore": "sɔː", "bury": "ˈberi",
+            "thorn": "θɔːn", "yell": "jel", "culture": "ˈkʌltʃə", "routine": "ruːˈtiːn",
+            "adventure": "ədˈventʃə", "explore": "ɪkˈsplɔː", "dish": "dɪʃ", "journal": "ˈdʒɜːnl",
+            "effort": "ˈefət", "argument": "ˈɑːɡjumənt", "grateful": "ˈɡreɪtfl", "bond": "bɒnd",
+            "strength": "streŋθ", "desire": "dɪˈzaɪə", "competition": "ˌkɒmpəˈtɪʃn", "acting": "ˈæktɪŋ",
+            "plays": "pleɪz", "space": "speɪs", "science": "ˈsaɪəns", "sculpting": "ˈskʌlptɪŋ",
+            "statues": "ˈstætʃuːz", "fantasy": "ˈfæntəsi", "artificial": "ˌɑːtɪˈfɪʃl", "intelligence": "ɪnˈtelɪdʒəns",
+            "wildlife": "ˈwaɪldlaɪf", "digital": "ˈdɪdʒɪtl", "martial": "ˈmɑːʃl", "arts": "ɑːts",
+            "architecture": "ˈɑːkɪtektʃə", "literature": "ˈlɪtrətʃə", "experiment": "ɪkˈsperɪmənt", "psychology": "saɪˈkɒlədʒi",
+            "mentor": "ˈmentɔː", "smell": "smel", "treasure": "ˈtreʒə", "gentle": "ˈdʒentl",
+            "generous": "ˈdʒenərəs", "compassionate": "kəmˈpæʃənət", "thoughtful": "ˈθɔːtfl", "responsible": "rɪˈspɒnsəbl",
+            "humble": "ˈhʌmbl", "empathetic": "ˌempəˈθetɪk", "selfless": "ˈselfləs", "sincere": "sɪnˈsɪə",
+            "trustworthy": "ˈtrʌstwɜːði", "considerate": "kənˈsɪdərət", "cheerful": "ˈtʃɪəfl", "forgive": "fəˈɡɪv",
+            "soul": "səʊl", "companion": "kəmˈpænjən", "advisor": "ədˈvaɪzə", "caregiver": "ˈkeəɡɪvə",
+            "majestic": "məˈdʒestɪk", "nostalgic": "nɒsˈtældʒɪk", "wise": "waɪz", "achieve": "əˈtʃiːv",
+            "professional": "prəˈfeʃənl", "constantly": "ˈkɒnstəntli", "enthusiastically": "ɪnˌθjuːziˈæstɪkli", "steadily": "ˈstedəli",
+            "participate": "pɑːˈtɪsɪpeɪt", "flat": "flæt", "grade": "ɡreɪd", "meditate": "ˈmedɪteɪt",
+            "semester": "sɪˈmestə", "except": "ɪkˈsept", "loose": "luːs", "piece": "piːs",
+            "brake": "breɪk", "complement": "ˈkɒmplɪment", "compliment": "ˈkɒmplɪment", "positively": "ˈpɒzətɪvli",
+            "strange": "streɪndʒ", "intersection": "ˌɪntəˈsekʃn", "role": "rəʊl", "model": "ˈmɒdl",
+            "definition": "ˌdefɪˈnɪʃn", "motivate": "ˈməʊtɪveɪt", "plate": "pleɪt", "spread": "spred",
+            "silly": "ˈsɪli", "celebrity": "səˈlebrəti", "slightly": "ˈslaɪtli", "large": "lɑːdʒ",
+            "sketch": "sketʃ", "serene": "səˈriːn", "version": "ˈvɜːʃn", "fulfill": "fʊlˈfɪl",
+            "painkiller": "ˈpeɪnkɪlə", "totally": "ˈtəʊtəli", "specialty": "ˈspeʃəlti", "halfway": "ˌhɑːfˈweɪ",
+            "matters": "ˈmætəz", "flashy": "ˈflæʃi", "appearances": "əˈpɪərənsɪz", "pace": "peɪs",
+            "reshuffle": "ˌriːˈʃʌfl"
         };
 
         let ipaCache = {};
@@ -1785,18 +1378,23 @@
         ];
 
         const TOPIC_ZONES = [
-            { id: "garden", icon: "🌐", name: "Vũ trụ 18 Thế giới", req: "Mở sẵn từ đầu", check: a => true, action: () => batDauVuTruVoHan() },
-            { id: "harbor", icon: "🎬", name: "Hội thoại nối tiếp", req: "Đạt 45 XP", check: a => (a.xp || 0) >= 45, action: () => batDauMicroScene() },
-            { id: "teahouse", icon: "♾️", name: "Kho Slang & Idioms", req: "Lưu 5 cụm vào sổ tay", check: a => (a.history || []).length >= 5, action: () => batDauVoHanSlang('all') },
+            { id: "garden", icon: "🌐", name: "Vũ trụ Vô hạn Toàn cảnh", req: "Mở sẵn từ đầu", check: a => true, action: () => batDauVuTruVoHan() },
+            { id: "harbor", icon: "🎬", name: "Chuỗi hội thoại nối tiếp", req: "Đạt 45 XP", check: a => (a.xp || 0) >= 45, action: () => batDauMicroScene(false) },
+            { id: "teahouse", icon: "♾️", name: "Kho Slang & Idioms Vô hạn", req: "Lưu 5 cụm vào sổ tay", check: a => (a.history || []).length >= 5, action: () => batDauVoHanSlang('all') },
             { id: "clocktower", icon: "⚔️", name: "Đấu trường Boss 45s", req: "Thắng 1 lượt Boss", check: a => (a.bossWins || 0) >= 1, action: () => batDauBossBattle(1) }
         ];
 
         let vocabApp = {
             xp: 0, dayStreak: 1, lastActiveDate: new Date().toISOString().slice(0, 10),
             bossWins: 0, history: [], worldCounts: {},
+            unfinishedSessions: [],
             daily: { date: new Date().toISOString().slice(0, 10), slangCount: 0, bossCount: 0, worldsSet: [] },
             prefs: { theme: "strawberry-milk", layout: "left", fontSize: "15px", compact: false, calm: false, pace: "balanced" }
         };
+
+        function sanitizeCheDo(m) {
+            return m === "mau" ? "mau" : "de";
+        }
 
         function luuApp() { try { localStorage.setItem("vocabApp", JSON.stringify(vocabApp)); } catch (e) {} capNhatHUD(); }
         function taiApp() {
@@ -1804,8 +1402,15 @@
                 const raw = localStorage.getItem("vocabApp");
                 if (raw) {
                     const parsed = JSON.parse(raw);
+                    const rawSessions = Array.isArray(parsed.unfinishedSessions)
+                        ? parsed.unfinishedSessions
+                        : (parsed.unfinishedSession ? [parsed.unfinishedSession] : []);
+                    const cleanSessions = rawSessions
+                        .filter(s => s && s.heThongVoHan !== "nuance_inf")
+                        .map(s => ({ ...s, cheDoXem: sanitizeCheDo(s.cheDoXem) }));
                     vocabApp = {
                         ...vocabApp, ...parsed,
+                        unfinishedSessions: cleanSessions,
                         daily: { ...vocabApp.daily, ...(parsed.daily || {}) },
                         prefs: { ...vocabApp.prefs, ...(parsed.prefs || {}) }
                     };
@@ -1918,6 +1523,158 @@
             z.action();
         }
 
+        function getSessionKey() {
+            if (cheDoVoHan) {
+                if (heThongVoHan === "topic") return `topic:${(chuDeDong || "").toLowerCase()}`;
+                if (heThongVoHan === "worlds") return `worlds:${stageSel || 0}`;
+                return `infinite:${heThongVoHan}`;
+            }
+            return `lesson:${tenBaiHoc}`;
+        }
+
+        function luuPhienDangDo() {
+            const inStudy = document.getElementById("hoc-khu-vuc").style.display === "block";
+            if (!inStudy || !danhSach.length) return;
+
+            let nextIdx = cauHienTai;
+            let nextList = danhSach;
+            const inpVal = document.getElementById("o-nhap")?.value || "";
+            const key = getSessionKey();
+
+            if (dangChoEnter) {
+                if (danhSach[cauHienTai]) {
+                    lichSuPhien.push(danhSach[cauHienTai]);
+                    if (lichSuPhien.length > 50) lichSuPhien.shift();
+                }
+                if (cheDoVoHan) {
+                    let nx = sinhVoHan(), g = 0;
+                    while (nx.anh === dapAnChuan && g++ < 10) nx = sinhVoHan();
+                    nextList = [nx];
+                    nextIdx = 0;
+                } else {
+                    nextIdx = cauHienTai + 1;
+                    if (nextIdx >= danhSach.length) {
+                        if (tenBaiHoc.includes("Mạch")) {
+                            nextList = layMachSceneTiepTheo(true);
+                            nextIdx = 0;
+                        } else {
+                            vocabApp.unfinishedSessions = (vocabApp.unfinishedSessions || []).filter(s => s.key !== key);
+                            luuApp();
+                            return;
+                        }
+                    }
+                }
+            }
+
+            const curItem = nextList[nextIdx] || danhSach[cauHienTai];
+            if (!curItem) return;
+
+            const entry = {
+                key,
+                tenBaiHoc,
+                danhSach: nextList,
+                cauHienTai: nextIdx,
+                cheDoXem: sanitizeCheDo(cheDoXem),
+                kieuCauHienTai,
+                cheDoVoHan,
+                heThongVoHan,
+                chuDeDong,
+                stageSel,
+                chuoiDung,
+                lichSuPhien,
+                dapAnChuan: curItem.anh,
+                typedText: dangChoEnter ? "" : inpVal,
+                thoiGian: new Date().toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })
+            };
+
+            const rest = (vocabApp.unfinishedSessions || []).filter(s => s.key !== key);
+            vocabApp.unfinishedSessions = [entry, ...rest].slice(0, 15);
+            luuApp();
+        }
+
+        function tiepTucPhienDo(key = null) {
+            const list = vocabApp.unfinishedSessions || [];
+            const s = key ? list.find(x => x.key === key) : list[0];
+            if (!s || !s.danhSach || !s.danhSach.length) return;
+            unlockIOS();
+            tenBaiHoc = s.tenBaiHoc || "Phiên đang học";
+            danhSach = s.danhSach;
+            cauHienTai = Math.min(s.cauHienTai || 0, danhSach.length - 1);
+            cheDoXem = sanitizeCheDo(s.cheDoXem);
+            kieuCauHienTai = s.kieuCauHienTai || "viet";
+            cheDoVoHan = !!s.cheDoVoHan;
+            heThongVoHan = s.heThongVoHan || "worlds";
+            chuDeDong = s.chuDeDong || "";
+            stageSel = s.stageSel || 0;
+            chuoiDung = s.chuoiDung || 0;
+            lichSuPhien = Array.isArray(s.lichSuPhien) ? s.lichSuPhien : [];
+            dapAnChuan = danhSach[cauHienTai].anh;
+            dangChoEnter = false;
+
+            capNhatModeUI();
+            moKhuHoc();
+            loadCau(true, false);
+
+            if (s.typedText) {
+                const inp = document.getElementById("o-nhap");
+                inp.value = s.typedText;
+                inp.dispatchEvent(new Event("input"));
+            }
+        }
+
+        function xoaMotPhienDo(key) {
+            vocabApp.unfinishedSessions = (vocabApp.unfinishedSessions || []).filter(s => s.key !== key);
+            luuApp();
+        }
+
+        function xoaTatCaPhienDo() {
+            vocabApp.unfinishedSessions = [];
+            luuApp();
+        }
+
+        function renderResumeCard() {
+            const card = document.getElementById("resume-sessions-card");
+            const listEl = document.getElementById("resume-sessions-list");
+            const cntPill = document.getElementById("resume-cnt-pill");
+            const topBtn = document.getElementById("btn-top-resume");
+            const sessions = (vocabApp.unfinishedSessions || []).filter(s => s && Array.isArray(s.danhSach) && s.danhSach.length && s.danhSach[Math.min(s.cauHienTai || 0, s.danhSach.length - 1)]);
+
+            if (!sessions.length) {
+                card.style.display = "none";
+                if (topBtn) topBtn.style.display = "none";
+                return;
+            }
+
+            card.style.display = "block";
+            if (cntPill) cntPill.innerText = `${sessions.length} phiên`;
+            if (topBtn) {
+                topBtn.style.display = "inline-block";
+                topBtn.innerText = `⏯️ Tiếp tục (${sessions[0].tenBaiHoc.slice(0, 22)}${sessions[0].tenBaiHoc.length > 22 ? "…" : ""})`;
+            }
+
+            listEl.innerHTML = sessions.map((s, idx) => {
+                const safeIdx = Math.min(s.cauHienTai || 0, s.danhSach.length - 1);
+                const item = s.danhSach[safeIdx];
+                const posText = s.cheDoVoHan ? "Vô hạn" : `Câu ${safeIdx + 1}/${s.danhSach.length}`;
+                return `
+                    <div class="resume-item">
+                        <div>
+                            <div class="resume-item-title">${idx === 0 ? "⭐ " : ""}${esc(s.tenBaiHoc)} • <span style="color:var(--accent-amber);">${posText}</span></div>
+                            <div class="resume-item-sub">
+                                ${esc(item.viet || "")}
+                                ${s.typedText ? `<br><span style="color:var(--accent-green); font-weight:700;">✍️ Đang gõ: "${esc(s.typedText)}"</span>` : ""}
+                                ${s.thoiGian ? `<br><span>🕒 Lưu lúc ${esc(s.thoiGian)}</span>` : ""}
+                            </div>
+                        </div>
+                        <div class="resume-item-btns">
+                            <button class="btn-cozy-green" style="padding:6px 10px; font-size:12px;" onclick="tiepTucPhienDo('${esc(s.key).replace(/'/g, "\\'")}')">▶ Vào tiếp</button>
+                            <button class="btn-prev" style="padding:6px 8px; font-size:11.5px; background:#fbe4e0; color:#993524;" onclick="xoaMotPhienDo('${esc(s.key).replace(/'/g, "\\'")}')">✖</button>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
         function capNhatHUD() {
             const lv = layCapDo();
             const c = (vocabApp.history || []).length;
@@ -1938,6 +1695,11 @@
             document.getElementById("side-hist-cnt").innerText = c;
             document.getElementById("study-hist-cnt").innerText = c;
             document.getElementById("home-summary-txt").innerText = `Đã lưu ${c} từ trong sổ tay • ${lv.xp} XP (${lv.title})`;
+
+            const swRaw = document.getElementById("du-lieu-tu-don")?.value || "";
+            const swCnt = swRaw.split("\n").filter(l => l.includes("\t") && l.split("\t")[0].trim() && l.split("\t")[1].trim()).length;
+            const swPill = document.getElementById("single-word-count-pill");
+            if (swPill) swPill.innerText = `${swCnt} từ vựng đơn`;
 
             const asideProg = document.getElementById("aside-progress-txt");
             if (asideProg) asideProg.innerText = `${lv.xp} XP • ${c} từ đã lưu • ${vocabApp.dayStreak || 1} ngày`;
@@ -1991,11 +1753,11 @@
                     </button>
                 `;
             }).join("");
+
+            renderResumeCard();
         }
 
-        // ============================================================
         // BOSS ARENA 45s
-        // ============================================================
         let bossLevel = 1, bossMaxHp = 100, bossHp = 100, playerHp = 100, bossTimer = null, bossLeft = 45.0, bossTarget = null, bossBusy = false;
         let recentBossKeys = [];
 
@@ -2004,21 +1766,9 @@
             const worldSamples = [];
             for (let id = 1; id <= 18; id++) {
                 const sample = sinhCauTheGioi(id);
-                worldSamples.push({
-                    term: sample.anh,
-                    kind: BO_SINH_CAU[id].ten,
-                    meaningVi: sample.viet,
-                    isSentence: true
-                });
+                worldSamples.push({ term: sample.anh, kind: BO_SINH_CAU[id].ten, meaningVi: sample.viet, isSentence: true });
             }
-            const learned = (vocabApp.history || [])
-                .filter(x => x.viet && x.anh)
-                .map(x => ({
-                    term: x.term || x.anh,
-                    kind: x.kind || "Sổ tay",
-                    meaningVi: x.viet,
-                    isSentence: !x.term
-                }));
+            const learned = (vocabApp.history || []).filter(x => x.viet && x.anh).map(x => ({ term: x.term || x.anh, kind: x.kind || "Sổ tay", meaningVi: x.viet, isSentence: !x.term }));
             return [...slang, ...worldSamples, ...learned];
         }
 
@@ -2030,7 +1780,7 @@
             bossMaxHp = 100 + (bossLevel - 1) * 35;
             bossHp = bossMaxHp;
             playerHp = 100;
-            const bossNames = ["👹 Boss Idioms & Slang", "🐉 Rồng 18 Thế Giới", "🧙‍♂️ Phù Thủy Sắc Thái", "👑 Chúa Tể Vô Hạn"];
+            const bossNames = ["👹 Boss Idioms & Slang", "🐉 Rồng 18+ Thế Giới", "🧙‍♂️ Phù Thủy Từ Vựng", "👑 Chúa Tể Vô Hạn"];
             document.getElementById("boss-title-label").innerText = `⚔️ BOSS FORGE — CẤP ${bossLevel} (45 GIÂY / LƯỢT)`;
             document.getElementById("boss-name-tag").innerText = bossNames[(bossLevel - 1) % bossNames.length];
             capNhatHP();
@@ -2092,8 +1842,7 @@
 
             const others = pool.filter(x => x.term !== target.term);
             shuffle(others);
-            const distractors = others.slice(0, 3);
-            const opts = [target, ...distractors];
+            const opts = [target, ...others.slice(0, 3)];
             shuffle(opts);
 
             oBox.innerHTML = opts.map((o, i) => {
@@ -2138,12 +1887,16 @@
             setTimeout(luotBoss, 1300);
         }
 
-        // ============================================================
         // LUỒNG HỌC CHÍNH
-        // ============================================================
         let danhSach = [], tenBaiHoc = "", cauHienTai = 0, dapAnChuan = "";
         let cheDoXem = "de", kieuCauHienTai = "", cheDoVoHan = false, heThongVoHan = "worlds";
-        let chuDeDong = "", stageSel = 0, chuoiDung = 0, dangChoEnter = false, lichSuPhien = [];
+        let chuDeDong = "", stageSel = 0, chuoiDung = 0, dangChoEnter = false, lichSuPhien = [], lastSceneIdx = -1;
+        let recentKeys = [];
+
+        function markRecent(key) {
+            if (!key) return;
+            recentKeys = [key, ...recentKeys.filter(k => k !== key)].slice(0, 14);
+        }
 
         function setNavActive(id) {
             document.querySelectorAll(".nav-item").forEach(n => n.classList.remove("active"));
@@ -2151,33 +1904,14 @@
             if (el) el.classList.add("active");
         }
 
-        function veTrangChu() {
+        function veTrangChu(moChonGiaoDien = false) {
+            luuPhienDangDo();
             stopAudio();
             document.getElementById("hoc-khu-vuc").style.display = "none";
             document.getElementById("nhap-du-lieu").style.display = "";
             setNavActive("nav-home");
             capNhatHUD();
-        }
-
-        function batDauKichBan(key) {
-            unlockIOS();
-            const kb = KICH_BAN_SLANG_IDIOMS[key];
-            cheDoVoHan = false; lichSuPhien = []; tenBaiHoc = kb.ten;
-            danhSach = kb.items.map(x => ({ ...x, ipa: "" }));
-            shuffle(danhSach);
-            cauHienTai = 0; chuoiDung = 0; cheDoXem = "de";
-            setNavActive("nav-" + key);
-            capNhatModeUI(); moKhuHoc(); loadCau(false, true);
-        }
-
-        function batDauMicroScene() {
-            unlockIOS();
-            const sc = MICRO_SCENES[Math.floor(Math.random() * MICRO_SCENES.length)];
-            cheDoVoHan = false; lichSuPhien = []; tenBaiHoc = sc.ten;
-            danhSach = sc.steps.map(x => ({ ...x, ipa: "" }));
-            cauHienTai = 0; chuoiDung = 0; cheDoXem = "de";
-            setNavActive("nav-scene");
-            capNhatModeUI(); moKhuHoc(); loadCau(false, true);
+            if (moChonGiaoDien) moModalCongCu();
         }
 
         function layPoolSlang(sub) {
@@ -2186,36 +1920,75 @@
             return [...KICH_BAN_SLANG_IDIOMS.office.items, ...KICH_BAN_SLANG_IDIOMS.hangout.items, ...KICH_BAN_SLANG_IDIOMS.shopping.items];
         }
 
-        function batDauSpotNuance() {
-            unlockIOS();
-            cheDoVoHan = false; lichSuPhien = []; tenBaiHoc = "🎯 Luyện Sửa lỗi Sắc thái";
-            danhSach = layPoolSlang("all").map(x => ({ ...x, ipa: "" }));
-            shuffle(danhSach);
-            cauHienTai = 0; chuoiDung = 0; cheDoXem = "nuance";
-            setNavActive("nav-nuance");
-            capNhatModeUI(); moKhuHoc(); loadCau(false, true);
-        }
-
         function sinhCauSlang(sub) {
             const pool = layPoolSlang(sub);
-            const base = pool[Math.floor(Math.random() * pool.length)];
+            const candidates = pool.filter(x => !recentKeys.includes("slang:" + x.term));
+            const base = (candidates.length ? candidates : pool)[Math.floor(Math.random() * (candidates.length ? candidates.length : pool.length))];
+            markRecent("slang:" + base.term);
+
             const pre = [
                 { v: "", e: "" },
                 { v: "Thực ra thì, ", e: "Honestly, " },
                 { v: "Trong tình huống này, ", e: "In a moment like this, " },
-                { v: "Nói thật lòng là, ", e: "To be fair, " }
+                { v: "Nói thật lòng là, ", e: "To be fair, " },
+                { v: "Nhìn từ góc độ đời thường, ", e: "Looking at it day to day, " }
+            ];
+            const suf = [
+                { v: "", e: "" },
+                { v: " — bạn thấy thế nào?", e: " — how does that sound to you" },
+                { v: " nghe rất tự nhiên.", e: " which feels super natural" }
             ];
             const p = pre[Math.floor(Math.random() * pre.length)];
+            const sf = (p.v === "" && Math.random() < 0.35) ? suf[Math.floor(Math.random() * suf.length)] : { v: "", e: "" };
+
             return {
                 ...base,
-                viet: p.v ? p.v + base.viet.charAt(0).toLowerCase() + base.viet.slice(1) : base.viet,
-                anh: p.e ? p.e + base.anh.charAt(0).toLowerCase() + base.anh.slice(1) : base.anh,
+                viet: (p.v ? p.v + base.viet.charAt(0).toLowerCase() + base.viet.slice(1) : base.viet) + sf.v,
+                anh: (p.e ? p.e + base.anh.charAt(0).toLowerCase() + base.anh.slice(1) : base.anh) + sf.e,
                 ipa: "",
-                tip: `${base.tip} • <b>Nghĩa:</b> <i>${base.meaningVi}</i>`
+                tip: `<b>Nghĩa cụm:</b> <i>${base.meaningVi}</i>`
             };
         }
 
+        function batDauKichBan(key) {
+            luuPhienDangDo();
+            unlockIOS();
+            const kb = KICH_BAN_SLANG_IDIOMS[key];
+            cheDoVoHan = true;
+            heThongVoHan = `kb_${key}`;
+            lichSuPhien = [];
+            tenBaiHoc = kb.ten;
+            danhSach = [sinhCauSlang(key)];
+            cauHienTai = 0; chuoiDung = 0; cheDoXem = "de";
+            setNavActive("nav-" + key);
+            capNhatModeUI(); moKhuHoc(); loadCau(false, true);
+        }
+
+        function layMachSceneTiepTheo(forceNext = false) {
+            let idx = Math.floor(Math.random() * MICRO_SCENES.length);
+            if (forceNext && MICRO_SCENES.length > 1 && idx === lastSceneIdx) {
+                idx = (idx + 1) % MICRO_SCENES.length;
+            }
+            lastSceneIdx = idx;
+            const sc = MICRO_SCENES[idx];
+            tenBaiHoc = sc.ten;
+            return sc.steps.map(x => ({ ...x, ipa: "" }));
+        }
+
+        function batDauMicroScene(forceNext = false) {
+            luuPhienDangDo();
+            unlockIOS();
+            cheDoVoHan = false;
+            heThongVoHan = "scene";
+            lichSuPhien = [];
+            danhSach = layMachSceneTiepTheo(forceNext);
+            cauHienTai = 0; chuoiDung = 0; cheDoXem = "de";
+            setNavActive("nav-scene");
+            capNhatModeUI(); moKhuHoc(); loadCau(false, true);
+        }
+
         function batDauVoHanSlang(sub) {
+            luuPhienDangDo();
             unlockIOS();
             cheDoVoHan = true;
             heThongVoHan = "slang_all";
@@ -2230,21 +2003,37 @@
             const topic = (raw || "đời sống hằng ngày").trim();
             const pick = layPoolSlang("all")[Math.floor(Math.random() * layPoolSlang("all").length)];
             const w = THE_GIOI_18[Math.floor(Math.random() * THE_GIOI_18.length)];
+            const patterns = [
+                {
+                    v: `Khi nói về "${topic}", mình diễn đạt ý: ${pick.meaningVi.toLowerCase()}`,
+                    e: `When talking about ${topic}, I'd use ${pick.term} to express ${pick.meaningVi.toLowerCase().replace(/\.$/, "")}`
+                },
+                {
+                    v: `Nếu gắn "${topic}" vào tình huống thực tế, cụm từ này giúp câu nghe tự nhiên hơn.`,
+                    e: `Bringing ${topic} into a real situation, ${pick.term} makes the line sound much more natural`
+                },
+                {
+                    v: `Điểm thú vị ở chủ đề "${topic}" là bạn có thể nhấn mạnh ý: ${pick.meaningVi.toLowerCase()}`,
+                    e: `What's interesting about ${topic} is that you can highlight the tone with ${pick.term}`
+                }
+            ];
+            const pat = patterns[Math.floor(Math.random() * patterns.length)];
             return {
                 ...pick,
-                viet: `Khi nói về "${topic}", mình dùng "${pick.term}" để diễn đạt ý: ${pick.meaningVi.toLowerCase()}`,
-                anh: `When talking about ${topic}, I'd say ${pick.term} to mean ${pick.meaningVi.toLowerCase().replace(/\.$/, "")}`,
+                viet: pat.v,
+                anh: pat.e,
                 ipa: "",
-                cue: `Gắn cụm "${pick.term}" vào ngữ cảnh "${topic}" (${w.name}).`,
-                tip: `<b>Chủ đề "${esc(topic)}":</b> Dùng <code>${pick.term}</code> (${pick.kind}) — ${pick.meaningVi}`
+                cue: `Gắn ý "${pick.meaningVi}" vào ngữ cảnh "${topic}" (${w.name}).`,
+                tip: `<b>Chủ đề "${esc(topic)}":</b> ${esc(pick.meaningVi)}`
             };
         }
 
         function batDauChuDeDong() {
+            luuPhienDangDo();
             unlockIOS();
-            chuDeDong = document.getElementById("o-chu-de-dong").value.trim() || "giao tiếp đời sống";
+            chuDeDong = document.getElementById("o-chu-de-dong").value.trim() || "đời sống & văn hóa";
             cheDoVoHan = true; heThongVoHan = "topic"; lichSuPhien = [];
-            tenBaiHoc = `🧩 Chủ đề: ${chuDeDong}`;
+            tenBaiHoc = `🧩 Vô hạn chủ đề: ${chuDeDong}`;
             danhSach = [sinhCauChuDe(chuDeDong)];
             cauHienTai = 0; chuoiDung = 0; cheDoXem = "de";
             capNhatModeUI(); moKhuHoc(); loadCau(false, true);
@@ -2255,33 +2044,72 @@
             const pack = BO_SINH_CAU[worldId];
             const m = pack.khung[Math.floor(Math.random() * pack.khung.length)];
             let v = m.v, e = m.e;
-            pack.slots.forEach((opts, idx) => {
+            const maxSlots = Math.max(...pack.khung.map(k => (k.v.match(/\{\d+\}/g) || []).length));
+            for (let s = 0; s < maxSlots; s++) {
+                const opts = pack.slots[s % pack.slots.length];
                 const c = opts[Math.floor(Math.random() * opts.length)];
-                v = v.replace(`{${idx + 1}}`, c[0]);
-                e = e.replace(`{${idx + 1}}`, c[1]);
-            });
+                v = v.replace(`{${s + 1}}`, c[0]);
+                e = e.replace(`{${s + 1}}`, c[1]);
+            }
             return {
-                viet: v, anh: e, term: pack.ten, kind: "18 thế giới", tone: pack.tone || "🌿 Giao tiếp",
+                viet: v, anh: e, term: "", kind: "Vô hạn", tone: pack.tone || "🌿 Giao tiếp",
                 worldId, ipa: "", cue: m.cue, tip: `${m.tip} • <i>${pack.ten}</i>`
             };
         }
 
         function batDauVuTruVoHan() {
+            luuPhienDangDo();
             unlockIOS();
             setNavActive("nav-cosmos");
             batDauVoHan(0);
         }
 
         function batDauVoHan(id) {
+            luuPhienDangDo();
             unlockIOS();
             cheDoVoHan = true; heThongVoHan = "worlds"; stageSel = id; lichSuPhien = [];
-            tenBaiHoc = (id === 0 || !BO_SINH_CAU[id]) ? "🌌 Vũ trụ Vô hạn Toàn diện (18 Thế giới)" : `♾️ ${BO_SINH_CAU[id].ten}`;
+            tenBaiHoc = (id === 0 || !BO_SINH_CAU[id]) ? "🌌 Vũ trụ Vô hạn Toàn cảnh" : `♾️ ${BO_SINH_CAU[id].ten}`;
             danhSach = [sinhCauTheGioi(id)];
             cauHienTai = 0; chuoiDung = 0; cheDoXem = "de";
             capNhatModeUI(); moKhuHoc(); loadCau(false, true);
         }
 
+        // CHẾ ĐỘ: ÔN TỪ VỰNG ĐƠN ĐÃ DÁN
+        function batDauTuVungDon() {
+            luuPhienDangDo();
+            unlockIOS();
+            const raw = (document.getElementById("du-lieu-tu-don")?.value || "").trim();
+            if (!raw) { alert("Hãy dán danh sách từ vựng đơn (Việt [Tab] Anh) vào nhé."); return; }
+            danhSach = [];
+            raw.split("\n").forEach(line => {
+                const p = line.split("\t");
+                if (p.length >= 2 && p[0].trim() && p[1].trim()) {
+                    const viet = p[0].trim();
+                    const anh = p[1].trim();
+                    danhSach.push({
+                        viet,
+                        anh,
+                        term: anh,
+                        kind: "Từ đơn",
+                        tone: "📌 Ôn từ đơn",
+                        ipa: "",
+                        cue: `Nghĩa tiếng Việt: "${viet}".`,
+                        tip: `<b>Gợi nhớ:</b> Nghĩa tiếng Việt là <i>${esc(viet)}</i>.`
+                    });
+                }
+            });
+            if (!danhSach.length) { alert("Cần có dấu Tab giữa nghĩa tiếng Việt và từ tiếng Anh."); return; }
+            cheDoVoHan = false;
+            heThongVoHan = "single_word";
+            lichSuPhien = [];
+            tenBaiHoc = `📌 Ôn từ vựng đơn (${danhSach.length} từ)`;
+            shuffle(danhSach);
+            cauHienTai = 0; chuoiDung = 0; cheDoXem = "de";
+            capNhatModeUI(); moKhuHoc(); loadCau(false, true);
+        }
+
         function batDauTuExcel() {
+            luuPhienDangDo();
             unlockIOS();
             const raw = document.getElementById("du-lieu-excel").value.trim();
             if (!raw) { alert("Hãy dán danh sách Việt [Tab] Anh vào nhé."); return; }
@@ -2293,7 +2121,7 @@
                 }
             });
             if (!danhSach.length) { alert("Cần có dấu Tab giữa nghĩa Việt và câu Anh."); return; }
-            cheDoVoHan = false; lichSuPhien = []; tenBaiHoc = `📝 Danh sách riêng (${danhSach.length} câu)`;
+            cheDoVoHan = false; heThongVoHan = "custom_excel"; lichSuPhien = []; tenBaiHoc = `📝 Danh sách riêng (${danhSach.length} câu)`;
             shuffle(danhSach);
             cauHienTai = 0; chuoiDung = 0; cheDoXem = "de";
             capNhatModeUI(); moKhuHoc(); loadCau(false, true);
@@ -2303,18 +2131,23 @@
             document.getElementById("nhap-du-lieu").style.display = "none";
             document.getElementById("hoc-khu-vuc").style.display = "block";
             document.getElementById("ten-bai-hoc").innerText = tenBaiHoc;
+            const btnScene = document.getElementById("btn-doi-mach-scene");
+            if (btnScene) {
+                btnScene.style.display = tenBaiHoc.includes("Mạch") ? "inline-block" : "none";
+            }
         }
 
         function doiCheDo(m) {
             unlockIOS();
             if (dangChoEnter) return;
-            cheDoXem = m; capNhatModeUI(); renderCau();
+            cheDoXem = sanitizeCheDo(m); capNhatModeUI(); renderCau();
             const inp = document.getElementById("o-nhap");
             if (inp.style.display !== "none") { inp.value = ""; inp.className = ""; inp.focus(); }
         }
 
         function capNhatModeUI() {
-            ["de", "reverse", "nuance", "mau"].forEach(m => {
+            cheDoXem = sanitizeCheDo(cheDoXem);
+            ["de", "mau"].forEach(m => {
                 const b = document.getElementById("btn-mode-" + m);
                 if (b) b.classList.toggle("active", cheDoXem === m);
             });
@@ -2323,75 +2156,6 @@
         function latTheGoiNho() {
             const b = document.getElementById("cue-reveal-box");
             b.style.display = b.style.display === "block" ? "none" : "block";
-        }
-
-        function layItemCoNuance(item) {
-            if (item.nuanceBad) return item;
-            const pool = layPoolSlang("all");
-            return pool[Math.floor(Math.random() * pool.length)];
-        }
-
-        function renderChoiceMode(item) {
-            const cZone = document.getElementById("choice-zone");
-            const nExplain = document.getElementById("nuance-explain");
-            const inp = document.getElementById("o-nhap");
-            cZone.style.display = "block";
-            nExplain.style.display = "none";
-            inp.style.display = "none";
-            const pool = layPoolSlang("all");
-
-            if (cheDoXem === "reverse") {
-                document.getElementById("nhan-kieu-bai").innerText = "🔄 NGHE / IPA → CHỌN NGHĨA VIỆT";
-                document.getElementById("cau-hoi").innerHTML = `<span style="color:var(--accent-sky);">🔊 Nghe câu UK & đọc IPA bên dưới, chọn nghĩa Việt sát sắc thái:</span>`;
-                document.getElementById("goi-y-box").style.display = "none";
-                const others = pool.filter(x => x.viet !== item.viet);
-                shuffle(others);
-                const opts = [item.viet, ...others.slice(0, 3).map(o => o.viet)];
-                shuffle(opts);
-                cZone.innerHTML = `<div class="choice-grid">${opts.map(opt => `
-                    <button class="choice-btn" onclick="chonDapAnTracNghiem(${opt === item.viet}, this, '')">🇻🇳 ${esc(opt)}</button>
-                `).join("")}</div>`;
-            } else {
-                const nItem = layItemCoNuance(item);
-                dapAnChuan = nItem.anh;
-                document.getElementById("nhan-kieu-bai").innerText = `🎯 SỬA LỖI SẮC THÁI • ${nItem.term.toUpperCase()}`;
-                document.getElementById("cau-hoi").innerHTML = `
-                    <div style="font-size:15px; color:#dc2626;">⚠️ Câu lệch sắc thái: <i>"${esc(nItem.nuanceBad)}"</i></div>
-                    <div style="margin-top:6px;">Chọn câu dùng <b>${esc(nItem.term)}</b> đúng sắc thái:</div>
-                `;
-                document.getElementById("goi-y-box").style.display = "none";
-                const others = pool.filter(x => x.anh !== nItem.anh);
-                shuffle(others);
-                const opts = [nItem.anh, ...others.slice(0, 3).map(o => o.anh)];
-                shuffle(opts);
-                cZone.innerHTML = `<div class="choice-grid">${opts.map(opt => `
-                    <button class="choice-btn" onclick="chonDapAnTracNghiem(${opt === nItem.anh}, this, ${JSON.stringify(nItem.nuanceWhy)})">🇬🇧 ${esc(opt)}</button>
-                `).join("")}</div>`;
-            }
-        }
-
-        function chonDapAnTracNghiem(ok, btn, why) {
-            if (dangChoEnter) return;
-            if (ok) {
-                btn.classList.add("ok");
-                if (why) {
-                    const ex = document.getElementById("nuance-explain");
-                    ex.style.display = "block";
-                    ex.innerHTML = `💡 <b>Giải thích sắc thái:</b> ${esc(why)}`;
-                }
-                xongCau();
-            } else {
-                btn.classList.add("bad");
-                if (why) {
-                    const ex = document.getElementById("nuance-explain");
-                    ex.style.display = "block";
-                    ex.innerHTML = `⚠️ <b>Gợi ý sửa lỗi:</b> ${esc(why)}`;
-                }
-                if (!vocabApp.prefs.calm) {
-                    chuoiDung = 0;
-                    document.getElementById("streak-text").innerText = "🔥 Chuỗi đúng: 0";
-                }
-            }
         }
 
         async function renderCau() {
@@ -2404,26 +2168,29 @@
             const iEl = document.getElementById("ipa-fixed-text");
             const rev = document.getElementById("cue-reveal-box");
             const inp = document.getElementById("o-nhap");
-            const cZone = document.getElementById("choice-zone");
-            const nExplain = document.getElementById("nuance-explain");
             const pace = vocabApp.prefs.pace || "balanced";
 
-            nExplain.style.display = "none";
-
-            if (item.kind) { kBadge.style.display = "inline-block"; kBadge.innerText = `${item.kind.toUpperCase()}${item.term ? " • " + item.term : ""}`; }
-            else kBadge.style.display = "none";
+            if (item.kind) {
+                kBadge.style.display = "inline-block";
+                const showTerm = dangChoEnter || cheDoXem === "mau";
+                kBadge.innerText = showTerm && item.term ? `${item.kind.toUpperCase()} • ${item.term}` : item.kind.toUpperCase();
+            } else {
+                kBadge.style.display = "none";
+            }
 
             if (item.tone) { tBadge.style.display = "inline-block"; tBadge.innerText = item.tone; }
             else tBadge.style.display = "none";
 
-            document.getElementById("tip-main-text").innerHTML = pace === "fast" ? "⚡ <b>Nhịp thử thách:</b> Bấm <i>Hồ sơ & Gợi nhớ</i> nếu cần trợ giúp." : (item.tip || "<b>Mẹo ghi nhớ:</b> Gắn từ với tình huống quen thuộc.");
+            const safeTip = (dangChoEnter || cheDoXem === "mau")
+                ? (item.tip || "<b>Mẹo ghi nhớ:</b> Gắn từ với tình huống quen thuộc.")
+                : (item.tip || `<b>Mẹo ghi nhớ:</b> Nghĩa tiếng Việt là <i>${esc(item.viet)}</i>.`);
+            document.getElementById("tip-main-text").innerHTML = pace === "fast" ? "⚡ <b>Nhịp thử thách:</b> Bấm <i>Hồ sơ & Gợi nhớ</i> nếu cần trợ giúp." : safeTip;
 
             rev.style.display = pace === "gentle" ? "block" : "none";
             rev.innerHTML = `
                 <div>🃏 <b>Mẹo nhớ:</b> ${esc(item.cue || item.viet)}</div>
-                ${item.extraEx ? `<div>📌 <b>Ví dụ thêm:</b> <i>${esc(item.extraEx)}</i></div>` : ""}
-                ${item.collocations ? `<div>🔗 <b>Cụm đi kèm:</b> ${esc(item.collocations)}</div>` : ""}
-                ${item.nuanceWhy ? `<div>🎯 <b>Lưu ý sắc thái:</b> ${esc(item.nuanceWhy)}</div>` : ""}
+                ${(dangChoEnter || cheDoXem === "mau") && item.extraEx ? `<div>📌 <b>Ví dụ thêm:</b> <i>${esc(item.extraEx)}</i></div>` : ""}
+                ${(dangChoEnter || cheDoXem === "mau") && item.collocations ? `<div>🔗 <b>Cụm đi kèm:</b> ${esc(item.collocations)}</div>` : ""}
             `;
 
             if (item.ipa) iEl.innerText = item.ipa;
@@ -2438,12 +2205,6 @@
                 });
             }
 
-            if (cheDoXem === "reverse" || cheDoXem === "nuance") {
-                renderChoiceMode(item);
-                return;
-            }
-
-            cZone.style.display = "none";
             inp.style.display = "block";
 
             if (cheDoXem === "mau") {
@@ -2451,7 +2212,7 @@
                 cEl.innerText = item.viet;
                 gBox.style.display = "block";
                 gBox.innerHTML = `<div style="color:var(--accent-green); font-weight:800;">${esc(dapAnChuan)}</div>`;
-                inp.placeholder = "Gõ lại câu mẫu ở trên (không cần dấu câu)...";
+                inp.placeholder = "Gõ lại từ/cụm tiếng Anh mẫu ở trên (không cần dấu câu)...";
                 return;
             }
 
@@ -2459,13 +2220,13 @@
                 nEl.innerText = "💡 NGHĨA TIẾNG VIỆT → TIẾNG ANH";
                 cEl.innerText = item.viet;
                 gBox.style.display = "none";
-                inp.placeholder = "Gõ câu tiếng Anh tương ứng...";
+                inp.placeholder = "Gõ từ hoặc câu tiếng Anh tương ứng...";
             } else {
                 nEl.innerText = "🗣️ PHIÊN ÂM IPA UK → TIẾNG ANH";
                 gBox.style.display = pace === "fast" ? "none" : "block";
                 gBox.innerHTML = `<span style="font-size:14.5px; color:var(--muted);">🇻🇳 Gợi ý: <b>${esc(item.viet)}</b></span>`;
                 cEl.innerHTML = item.ipa ? `<span style="color:#5b21b6;">${item.ipa}</span>` : "Đang tạo phiên âm IPA Anh–Anh...";
-                inp.placeholder = "Đọc phiên âm IPA UK ở trên và gõ câu tiếng Anh...";
+                inp.placeholder = "Đọc phiên âm IPA UK ở trên và gõ từ/cụm tiếng Anh...";
             }
         }
 
@@ -2505,6 +2266,10 @@
 
             document.getElementById("box-cau-hoi").classList.add("done");
             document.getElementById("nhan-kieu-bai").innerText = "✅ HOÀN THÀNH (+15 XP)";
+            if (item.kind && item.term) {
+                document.getElementById("badge-loai-tu").style.display = "inline-block";
+                document.getElementById("badge-loai-tu").innerText = `${item.kind.toUpperCase()} • ${item.term}`;
+            }
             document.getElementById("cau-hoi").innerHTML = `<span style="color:#2e7d4b;">${esc(dapAnChuan)}</span>`;
             const gBox = document.getElementById("goi-y-box");
             gBox.style.display = "block";
@@ -2538,6 +2303,7 @@
 
         function sinhVoHan() {
             if (heThongVoHan === "slang_all") return sinhCauSlang("all");
+            if (heThongVoHan && heThongVoHan.startsWith("kb_")) return sinhCauSlang(heThongVoHan.slice(3));
             if (heThongVoHan === "topic") return sinhCauChuDe(chuDeDong);
             return sinhCauTheGioi(stageSel);
         }
@@ -2558,10 +2324,21 @@
                 document.getElementById("tien-do").innerText = `♾️ Vô hạn • ${vocabApp.xp || 0} XP`;
             } else {
                 if (cauHienTai >= danhSach.length) {
-                    alert("🎉 Hoàn thành chặng này! Bạn có thể đấu Boss 45s hoặc tiếp tục khám phá 18 thế giới nhé.");
-                    veTrangChu(); return;
+                    if (tenBaiHoc.includes("Mạch")) {
+                        danhSach = layMachSceneTiepTheo(true);
+                        cauHienTai = 0;
+                        document.getElementById("ten-bai-hoc").innerText = tenBaiHoc;
+                    } else {
+                        const key = getSessionKey();
+                        vocabApp.unfinishedSessions = (vocabApp.unfinishedSessions || []).filter(s => s.key !== key);
+                        luuApp();
+                        alert("🎉 Hoàn thành danh sách này! Bạn có thể sang chế độ vô hạn hoặc đấu Boss 45s nhé.");
+                        veTrangChu(false); return;
+                    }
                 }
-                document.getElementById("tien-do").innerText = `Câu ${cauHienTai + 1} / ${danhSach.length}`;
+                document.getElementById("tien-do").innerText = tenBaiHoc.includes("Mạch")
+                    ? `🎬 Lượt ${cauHienTai + 1}/${danhSach.length} (Tự nối mạch kế)`
+                    : `Câu ${cauHienTai + 1} / ${danhSach.length}`;
             }
 
             dapAnChuan = danhSach[cauHienTai].anh;
@@ -2638,6 +2415,8 @@
                 alert("✅ Đã khôi phục tiến độ thành công!");
             } catch (e) { alert("Mã lưu trữ chưa hợp lệ, hãy kiểm tra lại nhé."); }
         }
+
+        window.addEventListener("beforeunload", luuPhienDangDo);
 
         document.addEventListener("keydown", e => {
             if (e.key === "Escape") { dongModalLichSu(); dongModalXepHang(); dongModalCongCu(); }
